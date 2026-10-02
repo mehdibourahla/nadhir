@@ -1,9 +1,11 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 
 import {
   readSituation,
   type SituationDependencies,
 } from "@/lib/text-sources/dgpc-situation.server";
+import type { OpenRouterRequest } from "@/lib/text-sources/extract-llm.server";
+import tarikiPosts from "./fixtures/tariki-posts.json";
 
 const situationPost = `🚨🚨 الحالة العامة إثر التقلبات الجوية على الساعة 20سا00د – 19/09/2026
 ◀️◀️ ولايــــــــــــــــــــــة سيدي بلعباس
@@ -146,5 +148,73 @@ describe("readSituation", () => {
         apiKey: undefined,
       }),
     ).rejects.toThrow(/no api key/);
+  });
+
+  describe("on a Facebook post", () => {
+    const flooding = tarikiPosts[2]!.text;
+    const road = (evidence: string) => ({
+      ...empty,
+      disposition: "situation_report",
+      items: [
+        {
+          hazard: "road",
+          wilaya: "إليزي",
+          commune: "إليزي",
+          place: "الطريق الوطني رقم 03",
+          state: "ongoing",
+          evidence,
+        },
+      ],
+    });
+
+    it("names its source to the model and strips tatweel from the post", async () => {
+      const complete = vi.fn(async (_request: OpenRouterRequest) => ({
+        content: JSON.stringify({ ...empty, disposition: "other" }),
+      }));
+      await readSituation(
+        "الطريـــق الوطني رقم 03 مقطوع",
+        { apiKey: "key", model: "google/gemini-2.5-pro", complete },
+        "Gendarmerie Nationale (Tariki)",
+      );
+      const request = complete.mock.calls[0]![0];
+      expect(request.model).toBe("google/gemini-2.5-pro");
+      expect(request.messages[0]!.content).toContain(
+        "You read posts from Gendarmerie Nationale (Tariki)",
+      );
+      expect(request.messages[1]!.content).toContain(
+        "الطريق الوطني رقم 03 مقطوع",
+      );
+    });
+
+    it.each([
+      [
+        "hashtags and underscores dropped",
+        flooding,
+        "صعوبة في السير بالوطني رقم 03 الرابط بين ولايتي إليزي و جانت",
+      ],
+      [
+        "emoji dropped",
+        tarikiPosts[0]!.text,
+        "طريق مغلق الطريق الوطني رقم 01 في شطره الرابط بين قرية أراك وعين امقل",
+      ],
+      [
+        "tatweel dropped",
+        "#إليزي الطريـــق الوطني رقم 03 مقطوع",
+        "الطريق الوطني رقم 03 مقطوع",
+      ],
+    ])("accepts a faithful quote with %s", async (_case, post, evidence) => {
+      const result = await readSituation(post, answering(road(evidence)));
+      expect(result.items).toHaveLength(1);
+      expect(result.rejected).toBe(0);
+    });
+
+    it("rejects a quote whose letters lost their dots", async () => {
+      const result = await readSituation(
+        flooding,
+        answering(road("صعوبه فى السير بالوطنى رقم 03 الرابط بين ولايتى إليزى")),
+      );
+      expect(result.items).toEqual([]);
+      expect(result.rejected).toBe(1);
+    });
   });
 });

@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 
 import {
   runTextSourceWith,
@@ -11,6 +11,7 @@ import { isFireKind, type OpenIncident } from "@/lib/text-sources/merge";
 import type { Situation } from "@/lib/text-sources/dgpc-situation.server";
 import type { TelegramPost } from "@/lib/text-sources/telegram-public";
 import recoveryPosts from "./fixtures/dgpc-recovery-posts.json";
+import tarikiPosts from "./fixtures/tariki-posts.json";
 
 const SKIKDA = "w-skikda";
 const OTHER = "w-other";
@@ -68,6 +69,7 @@ function memoryStore() {
     loadSource: async (key) => ({
       id: "src-dgpc",
       key,
+      label: "Protection Civile (DGPC) Telegram",
       kind: "telegram_public",
       url: "https://t.me/s/DGPCDZ",
       authority_tier: "national",
@@ -195,7 +197,7 @@ function deps(
 ): TextSourcePipelineDependencies {
   return {
     store,
-    fetchPosts: async () => posts,
+    fetchPosts: async () => ({ posts, complete: true }),
     extractLlm: llm,
     readSituation: async () => ({
       disposition: "other",
@@ -281,8 +283,10 @@ describe("runTextSource", () => {
     );
     const input = {
       ...deps([p], f.store, llmWith(mention({}))),
-      fetchPosts: async (_source: unknown, known: Set<string>) =>
-        known.has(p.externalId) ? [] : [p],
+      fetchPosts: async (_source: unknown, known: Set<string>) => ({
+        posts: known.has(p.externalId) ? [] : [p],
+        complete: true,
+      }),
     };
     await expect(runTextSourceWith("dgpc_telegram", input)).rejects.toThrow(
       "gazetteer unavailable",
@@ -1551,5 +1555,151 @@ describe("Protection Civile posts beyond fire", () => {
     });
     expect(result.llmFailed).toBe(1);
     expect(memory.retry.size).toBe(1);
+  });
+});
+
+describe("Gendarmerie road posts (Tariki)", () => {
+  const TAM = "w-tamanrasset";
+  const AIN_AMGUEL = "c-ain-amguel";
+  const [closurePost] = tarikiPosts;
+  const closure: TelegramPost = {
+    externalId: closurePost!.postId,
+    url: closurePost!.url,
+    publishedAt: closurePost!.time,
+    text: closurePost!.text,
+  };
+  const roadClosure: Situation = {
+    disposition: "situation_report",
+    items: [
+      {
+        hazard: "road",
+        wilaya: "تامنغست",
+        commune: "عين امقل",
+        place: "الطريق الوطني رقم 01",
+        state: "ongoing",
+        evidence:
+          "طريق مغلق الطريق الوطني رقم 01 في شطره الرابط بين قرية أراك وعين امقل",
+      },
+    ],
+    advice: null,
+    rejected: 0,
+  };
+
+  function tariki() {
+    const memory = memoryStore();
+    const gazetteer = memory.store.loadGazetteer;
+    memory.store.loadSource = async (key) => ({
+      id: "src-tariki",
+      key,
+      label: "Gendarmerie Nationale (Tariki)",
+      kind: "facebook",
+      url: "https://www.facebook.com/tariki.GN",
+      authority_tier: "national",
+      language: "ar",
+      wilaya_id: null,
+      template: null,
+    });
+    memory.store.loadGazetteer = async () => {
+      const g = await gazetteer();
+      g.wilayas.push({ id: TAM, name_ar: "تامنغست" });
+      g.communesByWilaya.set(TAM, [
+        { id: AIN_AMGUEL, name_ar: "عين امقل", aliases: [] },
+      ]);
+      return g;
+    };
+    const fireExtractor = vi.fn(llmWith(mention({})));
+    return { memory, fireExtractor };
+  }
+
+  it("reads every post with the situation reader under its own label and model", async () => {
+    const { memory, fireExtractor } = tariki();
+    const readSituation = vi.fn(async () => roadClosure);
+    const result = await runTextSourceWith("tariki_facebook", {
+      ...deps([closure], memory.store, fireExtractor),
+      readSituation,
+    });
+    expect(readSituation).toHaveBeenCalledWith(closure.text, {
+      label: "Gendarmerie Nationale (Tariki)",
+      model: "google/gemini-2.5-pro",
+    });
+    expect(fireExtractor).not.toHaveBeenCalled();
+    expect(result).toMatchObject({ incidentsCreated: 1, complete: true });
+    expect([...memory.incidents.values()]).toEqual([
+      expect.objectContaining({
+        kind: "road",
+        status: "ongoing",
+        commune_id: AIN_AMGUEL,
+        authority_tier: "national",
+      }),
+    ]);
+    expect(memory.confirmed).toEqual([]);
+    expect(memory.retry.size).toBe(0);
+  });
+
+  it("never hands a post the reader calls a fire to the fire extractor", async () => {
+    const { memory, fireExtractor } = tariki();
+    const result = await runTextSourceWith("tariki_facebook", {
+      ...deps([closure], memory.store, fireExtractor),
+      readSituation: async () => ({
+        ...roadClosure,
+        disposition: "fire",
+        items: [],
+      }),
+    });
+    expect(fireExtractor).not.toHaveBeenCalled();
+    expect(result).toMatchObject({ skippedPosts: 1, incidentsCreated: 0 });
+    expect(memory.confirmed).toEqual([]);
+    expect(memory.retry.size).toBe(0);
+  });
+
+  it("keeps no advice from a weather relay, which would be shown as Protection Civile's", async () => {
+    const { memory } = tariki();
+    const result = await runTextSourceWith("tariki_facebook", {
+      ...deps([closure], memory.store),
+      readSituation: async () => ({
+        ...roadClosure,
+        disposition: "weather_relay",
+        items: [],
+        advice: {
+          text: "ننصح مستعملي الطريق بتوخي الحيطة والحذر",
+          wilayas: ["تامنغست"],
+          validFrom: null,
+          validTo: null,
+        },
+      }),
+    });
+    expect(memory.advice).toEqual([]);
+    expect(result.skippedPosts).toBe(1);
+  });
+
+  it("reports an incomplete window and a rejected item from the fetch", async () => {
+    const { memory } = tariki();
+    const result = await runTextSourceWith("tariki_facebook", {
+      ...deps([], memory.store),
+      fetchPosts: async () => ({
+        posts: [],
+        complete: false,
+        error: "Facebook feed rejected 1 posts",
+      }),
+    });
+    expect(result).toMatchObject({
+      complete: false,
+      error: "Facebook feed rejected 1 posts",
+    });
+  });
+
+  it("leaves Protection Civile on its default reader", async () => {
+    const memory = memoryStore();
+    const readSituation = vi.fn(async () => ({
+      ...roadClosure,
+      disposition: "other" as const,
+      items: [],
+    }));
+    const text = "🚨🚨 الحالة العامة إثر التقلبات الجوية";
+    await runTextSourceWith("dgpc_telegram", {
+      ...deps([post("30", "2026-09-02T19:00:00Z", text)], memory.store),
+      readSituation,
+    });
+    expect(readSituation).toHaveBeenCalledWith(text, undefined);
   });
 });

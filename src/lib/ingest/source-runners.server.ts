@@ -522,7 +522,7 @@ export async function textSourceRunner(
     });
     if (recovery.error)
       throw new Error(`text recovery: ${recovery.error.message}`);
-    const run = await runTextSource(contractKey).catch(
+    const run = await runTextSource(contractKey, job.data_from).catch(
       (error: unknown): TextSourceRun => ({
         fetched: 0,
         stored: 0,
@@ -542,11 +542,14 @@ export async function textSourceRunner(
         adviceStored: 0,
         rejectedSpans: 0,
         pending: 0,
+        complete: false,
         error: error instanceof Error ? error.message : "text source failed",
       }),
     );
+    const accepted = run.resolved + run.skippedPosts;
     const health = adapterHealth({
-      accepted: run.resolved + run.skippedPosts,
+      accepted,
+      expected: run.complete ? null : accepted + 1,
       error: run.error,
     });
     return {

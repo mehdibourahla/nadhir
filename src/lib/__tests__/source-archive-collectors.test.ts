@@ -146,7 +146,7 @@ it("archives DGPC preview HTML before the pure parser filters it", async () => {
     return query;
   });
   archivedFetch.mockResolvedValue(new Response("<html>No posts</html>"));
-  await runTextSource("dgpc_telegram");
+  await runTextSource("dgpc_telegram", "2026-09-02T12:00:00Z");
   expect(archivedFetch.mock.calls[0]?.slice(0, 3)).toEqual([
     "dgpc_telegram",
     "public_preview",

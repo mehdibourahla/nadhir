@@ -34,11 +34,13 @@ import {
   type CommuneCandidate,
 } from "./normalize";
 import { fetchNewTelegramPosts, type TelegramPost } from "./telegram-public";
+import { facebookWindow, fetchFacebookPosts } from "./facebook-apify";
 
 export type TextSource = {
   id: string;
   key: string;
-  kind: "telegram_public";
+  label: string;
+  kind: "telegram_public" | "facebook";
   url: string;
   authority_tier: AuthorityTier;
   language: string;
@@ -139,9 +141,12 @@ export type TextSourcePipelineDependencies = {
   fetchPosts: (
     source: TextSource,
     known: Set<string>,
-  ) => Promise<TelegramPost[]>;
+  ) => Promise<{ posts: TelegramPost[]; complete: boolean; error?: string }>;
   extractLlm: (input: LlmExtractionInput) => Promise<LlmExtractionResult>;
-  readSituation: (text: string) => Promise<Situation>;
+  readSituation: (
+    text: string,
+    reader?: { label: string; model: string },
+  ) => Promise<Situation>;
 };
 
 export type TextSourceRun = {
@@ -163,7 +168,13 @@ export type TextSourceRun = {
   adviceStored: number;
   rejectedSpans: number;
   pending: number;
+  complete: boolean;
   error?: string;
+};
+
+// sources that report dangers only, read with their own model; they never reach the fire extractor
+const SITUATION_MODELS: Partial<Record<string, string>> = {
+  tariki_facebook: "google/gemini-2.5-pro",
 };
 
 const AGRICULTURAL = /محاصيل|تبن|أشجار مثمرة|نخيل|حبوب|قش|بساتين|زيتون/;
@@ -412,6 +423,7 @@ export async function runTextSourceWith(
     adviceStored: 0,
     rejectedSpans: 0,
     pending: 0,
+    complete: true,
   };
   const now = (deps.now?.() ?? new Date()).getTime();
   let lastLlmError: string | null = null;
@@ -419,8 +431,11 @@ export async function runTextSourceWith(
   if (!source) return { ...run, error: `text source ${key} is not registered` };
 
   const known = await deps.store.knownExternalIds(source.id);
-  const posts = await deps.fetchPosts(source, known);
+  const fetched = await deps.fetchPosts(source, known);
+  const posts = fetched.posts;
   run.fetched = posts.length;
+  run.complete = fetched.complete;
+  if (fetched.error) run.error = fetched.error;
   const retryable = await deps.store.retryableDocuments(source.id);
   run.retried = retryable.length;
   if (!posts.length && !retryable.length) {
@@ -447,6 +462,7 @@ export async function runTextSourceWith(
   const inserts: MentionInsert[] = [];
   const retriedOk: string[] = [];
   const bulletins: { asOf: string; areaIds: Set<string> }[] = [];
+  const situationModel = SITUATION_MODELS[source.key];
   for (const doc of documents) {
     const parsed =
       source.template === "dgpc_bulletin"
@@ -459,10 +475,18 @@ export async function runTextSourceWith(
     }
     const asOf = parsed?.asOf ?? doc.published_at;
     // the regex router knows only fire formats; the model reads everything else
-    if (parsed && parsed.kind !== "bulletin" && parsed.kind !== "incident") {
+    if (
+      situationModel ||
+      (parsed && parsed.kind !== "bulletin" && parsed.kind !== "incident")
+    ) {
       let situation: Situation;
       try {
-        situation = await deps.readSituation(doc.body);
+        situation = await deps.readSituation(
+          doc.body,
+          situationModel
+            ? { label: source.label, model: situationModel }
+            : undefined,
+        );
       } catch (error) {
         run.llmFailed += 1;
         lastLlmError = error instanceof Error ? error.message : String(error);
@@ -470,7 +494,9 @@ export async function runTextSourceWith(
         continue;
       }
       run.rejectedSpans += situation.rejected;
-      if (situation.disposition !== "fire") {
+      // advice is displayed as Protection Civile's own words
+      const advice = situationModel ? null : situation.advice;
+      if (situation.disposition !== "fire" || situationModel) {
         const unresolved: string[] = [];
         for (const item of situation.items) {
           const draft = resolveLlmMention(
@@ -498,10 +524,10 @@ export async function runTextSourceWith(
             text_source_id: source.id,
           });
         }
-        if (situation.advice) {
+        if (advice) {
           const wilayaIds = [
             ...new Set(
-              situation.advice.wilayas.flatMap((name) => {
+              advice.wilayas.flatMap((name) => {
                 const id = resolveWilaya(name, gazetteer.wilayas);
                 return id ? [id] : [];
               }),
@@ -510,15 +536,15 @@ export async function runTextSourceWith(
           if (wilayaIds.length) {
             await deps.store.insertAdvice({
               documentId: doc.id,
-              advice: situation.advice.text,
+              advice: advice.text,
               wilayaIds,
-              validFrom: situation.advice.validFrom,
-              validTo: situation.advice.validTo,
+              validFrom: advice.validFrom,
+              validTo: advice.validTo,
             });
             run.adviceStored += 1;
-          } else unresolved.push(...situation.advice.wilayas);
+          } else unresolved.push(...advice.wilayas);
         }
-        if (!situation.items.length && !situation.advice) run.skippedPosts += 1;
+        if (!situation.items.length && !advice) run.skippedPosts += 1;
         if (unresolved.length) {
           run.unresolved += unresolved.length;
           await deps.store.recordExtractionFailure(
@@ -680,10 +706,12 @@ export async function runTextSourceWith(
     );
   }
 
-  if (run.llmFailed || run.llmSkipped || run.unresolved || run.gated)
-    run.error = run.llmSkipped
+  if (run.llmFailed || run.llmSkipped || run.unresolved || run.gated) {
+    const llmError = run.llmSkipped
       ? "LLM credentials missing"
       : `incomplete llm extraction: ${lastLlmError ?? "unresolved or gated mentions"}`;
+    run.error = run.error ? `${run.error}; ${llmError}` : llmError;
+  }
   const rows = inserts.length ? await deps.store.insertMentions(inserts) : [];
   run.mentions = rows.filter((row) => row.inserted).length;
   run.resolved = rows.length;
@@ -742,7 +770,7 @@ function createSupabaseStore(key: string): TextSourceStore {
       const { data, error } = await supabaseAdmin
         .from("text_sources")
         .select(
-          "id, key, kind, url, authority_tier, language, wilaya_id, template",
+          "id, key, label, kind, url, authority_tier, language, wilaya_id, template",
         )
         .eq("key", key)
         .eq("enabled", true)
@@ -895,24 +923,68 @@ function createSupabaseStore(key: string): TextSourceStore {
   };
 }
 
-export function runTextSource(key: string): Promise<TextSourceRun> {
+const APIFY_TASK_ENV: Partial<Record<string, string>> = {
+  tariki_facebook: "APIFY_TARIKI_TASK_ID",
+};
+
+async function fetchFacebookSource(source: TextSource, dataFrom: string) {
+  const window = facebookWindow(dataFrom, Date.now());
+  const taskEnv = APIFY_TASK_ENV[source.key];
+  const token = process.env["APIFY_TOKEN"];
+  const taskId = taskEnv ? process.env[taskEnv] : undefined;
+  if (!token || !taskId)
+    throw new Error(
+      `APIFY_TOKEN or ${taskEnv ?? "an Apify task"} not configured for ${source.key}`,
+    );
+  const batch = await fetchFacebookPosts(
+    { taskId, token, lookbackMinutes: window.minutes },
+    (input, init) =>
+      archivedFetch(source.key, "apify_posts", input, init, {
+        requestParams: { lookback_minutes: window.minutes, results_limit: 20 },
+      }),
+  );
+  return {
+    posts: batch.posts,
+    complete: !window.truncated && !batch.saturated,
+    ...(batch.rejected
+      ? { error: `Facebook feed rejected ${batch.rejected} posts` }
+      : {}),
+  };
+}
+
+export function runTextSource(
+  key: string,
+  dataFrom: string,
+): Promise<TextSourceRun> {
   return runTextSourceWith(key, {
     store: createSupabaseStore(key),
-    fetchPosts: (source, known) =>
-      fetchNewTelegramPosts(source.url, known, (input, init) =>
-        archivedFetch(
-          source.key,
-          "public_preview",
-          input,
-          { ...init, signal: AbortSignal.timeout(20_000) },
-          {
-            requestParams: {
-              before: new URL(String(input)).searchParams.get("before"),
-            },
+    fetchPosts: async (source, known) =>
+      source.kind === "facebook"
+        ? fetchFacebookSource(source, dataFrom)
+        : {
+            posts: await fetchNewTelegramPosts(source.url, known, (input, init) =>
+              archivedFetch(
+                source.key,
+                "public_preview",
+                input,
+                { ...init, signal: AbortSignal.timeout(20_000) },
+                {
+                  requestParams: {
+                    before: new URL(String(input)).searchParams.get("before"),
+                  },
+                },
+              ),
+            ),
+            complete: true,
           },
-        ),
-      ),
     extractLlm: extractMentionsWithLlm,
-    readSituation: (text) => readSituation(text, defaultSituationReader()),
+    readSituation: (text, reader) =>
+      reader
+        ? readSituation(
+            text,
+            { ...defaultSituationReader(), model: reader.model },
+            reader.label,
+          )
+        : readSituation(text, defaultSituationReader()),
   });
 }
