@@ -15,6 +15,8 @@ select is(
 select is((select count(*)::integer from source_health where key='tariki_facebook'),1,'Tariki appears on the health surface');
 
 select public.enqueue_due_source_jobs(now(),'database');
+-- an hourly slot outlives its 30-minute retry window for half of every hour
+update source_jobs set retry_until=now()+interval '30 minutes' where contract_key='tariki_facebook' and state='queued';
 select set_config('tariki.job',id::text,true),set_config('tariki.attempt',attempt_count::text,true)
   from public.claim_source_job('tariki-test','cloudflare','tariki_facebook');
 select isnt(current_setting('tariki.job',true),null,'the scheduler hands Tariki to the cloudflare worker');
