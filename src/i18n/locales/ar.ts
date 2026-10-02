@@ -491,7 +491,7 @@ export const ar: Translation = {
     },
     hazard: "الخطر",
     disclaimerHazard:
-      "منقول عن الحماية المدنية بدقة البلاغ: المنطقة المظللة هي البلدية وليست المكان الدقيق. لا يضيف نذير شيئًا إلى النص.",
+      "منقول عن {{source}} بدقة البلاغ: المنطقة المظللة هي البلدية وليست المكان الدقيق. لا يضيف نذير شيئًا إلى النص.",
   },
   shareCard: {
     open: "مشاركة",
@@ -834,7 +834,7 @@ export const ar: Translation = {
     saveZone: "حفظ المنطقة",
     follows: "التنبيهات التي تتابعها هذه المنطقة",
     notifyWeather: "تحذيرات الطقس (الديوان الوطني للأرصاد الجوية)",
-    notifyOfficial: "تحذيرات رسمية (الحماية المدنية)",
+    notifyOfficial: "تحذيرات رسمية (الحماية المدنية، الدرك الوطني)",
     notifyRoad: "حوادث الطرق",
     notifyCitizen: "بلاغات مواطنين أكّدها أشخاص في المكان",
     notifyEarthquake: "زلازل بقوة 4 فأكثر على بعد أقل من 100 كم",
@@ -900,10 +900,9 @@ export const ar: Translation = {
     zoneSaveFailed: "تعذر حفظ هذه المنطقة. تحقق من اتصالك وأعد المحاولة.",
     zonesLoadFailed: "تعذر تحميل مناطقك. تحقق من اتصالك وأعد المحاولة.",
     zoneNowWeather: "تنبيه الأرصاد الجوية: {{level}}، {{event}}، حتى {{time}}",
-    zoneNowOfficial: "{{count}} بلاغات من الحماية المدنية خلال آخر 72 ساعة",
-    zoneNowOfficial_one: "بلاغ واحد من الحماية المدنية خلال آخر 72 ساعة",
-    zoneNowOfficial_other:
-      "{{count}} بلاغًا من الحماية المدنية خلال آخر 72 ساعة",
+    zoneNowOfficial: "{{count}} بلاغات رسمية خلال آخر 72 ساعة",
+    zoneNowOfficial_one: "بلاغ رسمي واحد خلال آخر 72 ساعة",
+    zoneNowOfficial_other: "{{count}} بلاغًا رسميًا خلال آخر 72 ساعة",
     zoneNowRoad: "الطريق: {{summary}}",
     zoneNowCitizen: "بلاغ مواطن مؤكَّد في المكان: {{hazard}}",
     zoneNowSandstorm: "عاصفة رملية مقيسة في {{airport}}، مدى الرؤية {{m}} م",

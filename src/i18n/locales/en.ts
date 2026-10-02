@@ -494,7 +494,7 @@ export const en = {
     },
     hazard: "Hazard",
     disclaimerHazard:
-      "Relayed from Protection Civile, shown at the precision of the report: the shaded area is the commune, not the exact spot. Nadhir adds nothing to the wording.",
+      "Relayed from {{source}}, shown at the precision of the report: the shaded area is the commune, not the exact spot. Nadhir adds nothing to the wording.",
   },
   shareCard: {
     open: "Share",
@@ -850,7 +850,7 @@ export const en = {
     saveZone: "Save zone",
     follows: "Alerts this zone follows",
     notifyWeather: "Weather warnings (ONM)",
-    notifyOfficial: "Official warnings (Protection Civile)",
+    notifyOfficial: "Official warnings (Protection Civile, Gendarmerie)",
     notifyRoad: "Road incidents",
     notifyCitizen: "Citizen reports confirmed by people nearby",
     notifyEarthquake: "Earthquakes of magnitude 4 or more within 100 km",
@@ -927,10 +927,9 @@ export const en = {
     zonesLoadFailed:
       "Your zones could not be loaded. Check your connection and try again.",
     zoneNowWeather: "ONM warning: {{level}}, {{event}}, until {{time}}",
-    zoneNowOfficial: "{{count}} Civil Protection reports in the last 72 hours",
-    zoneNowOfficial_one: "1 Civil Protection report in the last 72 hours",
-    zoneNowOfficial_other:
-      "{{count}} Civil Protection reports in the last 72 hours",
+    zoneNowOfficial: "{{count}} official reports in the last 72 hours",
+    zoneNowOfficial_one: "1 official report in the last 72 hours",
+    zoneNowOfficial_other: "{{count}} official reports in the last 72 hours",
     zoneNowRoad: "Road: {{summary}}",
     zoneNowCitizen: "Citizen report confirmed nearby: {{hazard}}",
     zoneNowSandstorm: "Sandstorm measured at {{airport}}, visibility {{m}} m",

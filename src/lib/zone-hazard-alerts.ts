@@ -50,6 +50,7 @@ export type HazardContext = {
     wilaya_id: string | null;
     place_text: string | null;
     last_reported_at: string;
+    source: string | null;
   }[];
   authority: {
     id: string;
@@ -126,8 +127,8 @@ const FR: Copy = {
   weatherTitle: "Vigilance ONM pour {{zone}}",
   weatherBody: "ONM : « {{text}} »",
   weatherAdvice: " Protection civile : « {{advice}} »",
-  officialTitle: "Signalement de la Protection civile pour {{zone}}",
-  officialBody: "Signalement de la Protection civile, {{place}} : {{hazard}}.",
+  officialTitle: "Signalement de {{source}} pour {{zone}}",
+  officialBody: "Signalement de {{source}}, {{place}} : {{hazard}}.",
   authorityTitle: "Avertissement officiel pour {{zone}}",
   authorityBody: "{{source}} : « {{text}} »",
   roadTitle: "Incident routier près de {{zone}}",
@@ -149,8 +150,8 @@ const COPY: Record<string, Copy> = {
     weatherTitle: "ONM warning for {{zone}}",
     weatherBody: "ONM: “{{text}}”",
     weatherAdvice: " Protection Civile: “{{advice}}”",
-    officialTitle: "Protection Civile report for {{zone}}",
-    officialBody: "Protection Civile report, {{place}}: {{hazard}}.",
+    officialTitle: "{{source}} report for {{zone}}",
+    officialBody: "{{source}} report, {{place}}: {{hazard}}.",
     authorityTitle: "Official warning for {{zone}}",
     authorityBody: "{{source}}: “{{text}}”",
     roadTitle: "Road incident near {{zone}}",
@@ -172,8 +173,8 @@ const COPY: Record<string, Copy> = {
     weatherTitle: "تحذير الديوان الوطني للأرصاد الجوية لـ {{zone}}",
     weatherBody: "الديوان الوطني للأرصاد الجوية: «{{text}}»",
     weatherAdvice: " الحماية المدنية: «{{advice}}»",
-    officialTitle: "بلاغ الحماية المدنية بخصوص {{zone}}",
-    officialBody: "بلاغ الحماية المدنية، {{place}}: {{hazard}}.",
+    officialTitle: "بلاغ {{source}} بخصوص {{zone}}",
+    officialBody: "بلاغ {{source}}، {{place}}: {{hazard}}.",
     authorityTitle: "تحذير رسمي بخصوص {{zone}}",
     authorityBody: "{{source}}: «{{text}}»",
     roadTitle: "حادث مروري قرب {{zone}}",
@@ -195,6 +196,13 @@ const HAZARD_NAMES: Record<string, Translation["reports"]["hazardName"]> = {
   en: en.reports.hazardName,
   fr: fr.reports.hazardName,
   kab: kab.reports.hazardName,
+};
+
+const SOURCE_FALLBACK: Record<string, string> = {
+  ar: ar.official.sourceFallback,
+  en: en.official.sourceFallback,
+  fr: fr.official.sourceFallback,
+  kab: kab.official.sourceFallback,
 };
 
 const OFFICIAL_HAZARD_NAME: Partial<
@@ -237,6 +245,7 @@ export function hazardAlerts(
     const threshold = Math.max(zone.min_danger_level, minLevel);
     const copy = COPY[locale] ?? COPY["ar"]!;
     const hazardNames = HAZARD_NAMES[locale] ?? HAZARD_NAMES["ar"]!;
+    const sourceFallback = SOURCE_FALLBACK[locale] ?? SOURCE_FALLBACK["ar"]!;
     const commune = zone.commune_id
       ? context.communes.get(zone.commune_id)
       : undefined;
@@ -301,13 +310,15 @@ export function hazardAlerts(
     if (zone.notify_official) {
       for (const incident of context.official) {
         if (!officialConcernsZone(area, incident)) continue;
+        const source = incident.source ?? sourceFallback;
         add(
           {
             kind: "official",
             severity: 4,
             dedupe_key: `official:${incident.id}`,
-            title: fill(copy.officialTitle, { zone: zone.name }),
+            title: fill(copy.officialTitle, { zone: zone.name, source }),
             body: fill(copy.officialBody, {
+              source,
               place: incident.place_text ?? zone.name,
               hazard:
                 hazardNames[OFFICIAL_HAZARD_NAME[incident.kind] ?? "fire"],

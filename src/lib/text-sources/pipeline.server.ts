@@ -962,18 +962,21 @@ export function runTextSource(
       source.kind === "facebook"
         ? fetchFacebookSource(source, dataFrom)
         : {
-            posts: await fetchNewTelegramPosts(source.url, known, (input, init) =>
-              archivedFetch(
-                source.key,
-                "public_preview",
-                input,
-                { ...init, signal: AbortSignal.timeout(20_000) },
-                {
-                  requestParams: {
-                    before: new URL(String(input)).searchParams.get("before"),
+            posts: await fetchNewTelegramPosts(
+              source.url,
+              known,
+              (input, init) =>
+                archivedFetch(
+                  source.key,
+                  "public_preview",
+                  input,
+                  { ...init, signal: AbortSignal.timeout(20_000) },
+                  {
+                    requestParams: {
+                      before: new URL(String(input)).searchParams.get("before"),
+                    },
                   },
-                },
-              ),
+                ),
             ),
             complete: true,
           },

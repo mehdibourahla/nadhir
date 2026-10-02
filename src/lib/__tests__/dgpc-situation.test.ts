@@ -211,7 +211,9 @@ describe("readSituation", () => {
     it("rejects a quote whose letters lost their dots", async () => {
       const result = await readSituation(
         flooding,
-        answering(road("صعوبه فى السير بالوطنى رقم 03 الرابط بين ولايتى إليزى")),
+        answering(
+          road("صعوبه فى السير بالوطنى رقم 03 الرابط بين ولايتى إليزى"),
+        ),
       );
       expect(result.items).toEqual([]);
       expect(result.rejected).toBe(1);

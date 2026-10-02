@@ -7,7 +7,9 @@ import {
 } from "@/lib/text-sources/facebook-apify";
 import items from "./fixtures/tariki-posts.json";
 
-const [closure] = items as unknown as [Record<string, unknown> & { text: string }];
+const [closure] = items as unknown as [
+  Record<string, unknown> & { text: string },
+];
 const request = { taskId: "task-t", token: "secret", lookbackMinutes: 75 };
 const answering = (body: unknown, status = 201) =>
   vi.fn(async () => Response.json(body, { status }));
@@ -55,9 +57,7 @@ describe("Facebook Apify fetcher", () => {
       request,
       answering([closure, closure, { ...photoOnly, postId: "1" }]),
     );
-    expect(result.posts.map((p) => p.externalId)).toEqual([
-      "1669103155256284",
-    ]);
+    expect(result.posts.map((p) => p.externalId)).toEqual(["1669103155256284"]);
     expect(result.rejected).toBe(0);
   });
 
@@ -74,9 +74,9 @@ describe("Facebook Apify fetcher", () => {
       ...closure,
       postId: String(1669103155256284 + i),
     }));
-    expect(
-      (await fetchFacebookPosts(request, answering(full))).saturated,
-    ).toBe(true);
+    expect((await fetchFacebookPosts(request, answering(full))).saturated).toBe(
+      true,
+    );
   });
 
   it("fails a capped account as an unreachable upstream", async () => {
@@ -93,9 +93,7 @@ describe("Facebook Apify fetcher", () => {
       (e: Error) => e,
     );
     expect(error).toBeInstanceOf(Error);
-    expect((error as Error).message).toBe(
-      "Apify usage cap reached (HTTP 403)",
-    );
+    expect((error as Error).message).toBe("Apify usage cap reached (HTTP 403)");
     expect(publicReasonForError((error as Error).message)).toBe(
       "upstream_unreachable",
     );

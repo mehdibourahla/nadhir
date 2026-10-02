@@ -47,6 +47,7 @@ const context: HazardContext = {
       wilaya_id: "w16",
       place_text: "Alger",
       last_reported_at: "2026-09-24T10:00:00Z",
+      source: "Protection Civile (DGPC) Telegram",
     },
   ],
   authority: [
@@ -263,7 +264,55 @@ describe("Protection Civile incidents", () => {
       quiet: false,
       minLevel: 1,
     }));
-    expect(rows[0]!.body).toBe("Protection Civile report, Alger: Flooding.");
+    expect(rows[0]!.body).toBe(
+      "Protection Civile (DGPC) Telegram report, Alger: Flooding.",
+    );
+  });
+
+  const only = (official: HazardContext["official"]) => ({
+    ...context,
+    weather: [],
+    authority: [],
+    road: [],
+    official,
+  });
+  const inLocale = (locale: string) => () => ({
+    locale,
+    quiet: false,
+    minLevel: 1,
+  });
+
+  it.each(["en", "fr", "kab", "ar"])(
+    "names the Gendarmerie for a Tariki road closure and Protection Civile for a DGPC one (%s)",
+    (locale) => {
+      const tariki = {
+        ...context.official[0]!,
+        id: "tariki1",
+        kind: "road",
+        source: "Gendarmerie Nationale (Tariki)",
+      };
+      const { rows } = hazardAlerts(
+        [zone],
+        only([tariki, context.official[0]!]),
+        inLocale(locale),
+      );
+      const [road, fire] = rows;
+      for (const text of [road!.title, road!.body]) {
+        expect(text).toContain("Gendarmerie Nationale (Tariki)");
+        expect(text).not.toMatch(/Protection Civile|الحماية المدنية/i);
+      }
+      for (const text of [fire!.title, fire!.body])
+        expect(text).toContain("Protection Civile (DGPC) Telegram");
+    },
+  );
+
+  it("falls back to a neutral official channel when the source is unknown", () => {
+    const { rows } = hazardAlerts(
+      [zone],
+      only([{ ...context.official[0]!, source: null }]),
+      inLocale("en"),
+    );
+    expect(rows[0]!.title).toBe("Official channel report for Home");
   });
 });
 

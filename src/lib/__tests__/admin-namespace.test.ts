@@ -53,8 +53,6 @@ describe("admin namespace", () => {
       "sources.title",
       "sources.colSource",
       "incidents.detail",
-      "incidents.tier_national",
-      "incidents.tier_wilaya",
       "places.openMap",
     ]);
   });

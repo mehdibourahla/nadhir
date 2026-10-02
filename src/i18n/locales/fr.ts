@@ -502,7 +502,7 @@ export const fr: Translation = {
     },
     hazard: "Danger",
     disclaimerHazard:
-      "Relayé depuis la Protection civile, à la précision du signalement : la zone ombrée est la commune, pas le lieu exact. Nadhir n'ajoute rien au texte.",
+      "Relayé depuis {{source}}, à la précision du signalement : la zone ombrée est la commune, pas le lieu exact. Nadhir n'ajoute rien au texte.",
   },
   shareCard: {
     open: "Partager",
@@ -870,7 +870,7 @@ export const fr: Translation = {
     saveZone: "Enregistrer la zone",
     follows: "Alertes suivies par cette zone",
     notifyWeather: "Vigilances météo (ONM)",
-    notifyOfficial: "Avertissements officiels (Protection civile)",
+    notifyOfficial: "Avertissements officiels (Protection civile, Gendarmerie)",
     notifyRoad: "Incidents routiers",
     notifyCitizen: "Signalements citoyens confirmés sur place",
     notifyEarthquake: "Séismes de magnitude 4 ou plus à moins de 100 km",
@@ -948,12 +948,10 @@ export const fr: Translation = {
     zonesLoadFailed:
       "Vos zones n’ont pas pu être chargées. Vérifiez votre connexion et réessayez.",
     zoneNowWeather: "Vigilance ONM : {{level}}, {{event}}, jusqu’à {{time}}",
-    zoneNowOfficial:
-      "{{count}} signalements de la Protection civile ces dernières 72 heures",
-    zoneNowOfficial_one:
-      "1 signalement de la Protection civile ces dernières 72 heures",
+    zoneNowOfficial: "{{count}} signalements officiels ces dernières 72 heures",
+    zoneNowOfficial_one: "1 signalement officiel ces dernières 72 heures",
     zoneNowOfficial_other:
-      "{{count}} signalements de la Protection civile ces dernières 72 heures",
+      "{{count}} signalements officiels ces dernières 72 heures",
     zoneNowRoad: "Route : {{summary}}",
     zoneNowCitizen: "Signalement citoyen confirmé sur place : {{hazard}}",
     zoneNowSandstorm:
