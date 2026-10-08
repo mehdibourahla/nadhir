@@ -6,7 +6,23 @@ This ledger is the durable source of truth for an exhaustive behavioral audit. A
 
 Exit gate: two consecutive complete audit cycles must produce no new reproducible critical, high, or medium defects, and every fixed finding must pass fresh behavioral replay.
 
-## Current State
+## Current checkpoint — 8 October 2026
+
+- Audited release: `origin/main` at `f9e9b9173ba3ba42abe1ab3f8aae72afdf07d87f` (#195).
+- Working branch: `codex/operational-proof`, isolated from the dirty primary checkout.
+- Clean consecutive complete cycles: **0**. Historical coverage below is not a fresh pass on this release.
+- Source failure/recovery drill passed twice; independent-session delivery/webhook/personal-push concurrency passed.
+- Isolated restoration passed: 111 tables/483 rows, policies/grants, four archived objects, and queue continuation.
+- Native builds passed; Android foreground OS notification observed. iPhone personal device push is off; arrival is unverified.
+- Production follow-up at 19:45 UTC: DGPC has two quarantined documents at four attempts, zero pending; ITA has zero pending/quarantined. No production recovery action taken.
+- Broader role/UI QA is pending. Local Auth/Docker became unresponsive and Mac lock blocked Mirroring.
+- Next: unlock Mac, recover dedicated local stack, obtain requested temporary iPhone subscription approval, resume native journeys and full role/surface cycles.
+- Detailed commands, evidence boundaries and restoration limitations: [operational readiness](docs/audits/2026-10-08-operational-readiness.md).
+
+## Historical State — 1 September 2026
+
+The branch/deployment statuses in this historical section require current verification.
+
 
 - Environment: local application + local Supabase only, plus production verification on nadhir.app for merged fixes
 - Branches: `main` (F-005/F-006/F-013/F-018/F-025/F-028/F-029/F-030 merged); `codex/data-reliability-control-plane` (all other repairs, 46 commits ahead of `main`, unmerged)
