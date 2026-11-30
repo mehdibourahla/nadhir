@@ -1,0 +1,58 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Nadhir Wildfire early warning for Algeria" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Nadhir
+        - generic [ref=e8]: Wildfire early warning for Algeria
+      - navigation "Live map" [ref=e9]:
+        - link "Live map" [ref=e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=e16]:
+        - group "Language" [ref=e17]:
+          - button "العربية" [ref=e18]
+          - button "Français" [ref=e19]
+          - button "English" [ref=e20]
+        - button "Area alerts" [ref=e21]
+        - 'button "Theme: follows your device — switch to light" [ref=e25]'
+        - button "Account" [ref=e28]
+  - main [ref=e29]:
+    - generic [ref=e30]:
+      - heading "Sign in to Nadhir" [level=1] [ref=e31]
+      - paragraph [ref=e32]: Save the places you care about and get warned early.
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]: Email
+            - textbox "Email" [ref=e37]
+          - generic [ref=e38]:
+            - generic [ref=e39]: Password
+            - textbox "Password" [ref=e40]
+          - button "Sign in" [ref=e41]
+        - button "No account yet? Create one" [ref=e42]
+  - contentinfo [ref=e43]:
+    - generic [ref=e44]:
+      - generic [ref=e45]: Nadhir
+      - link "About" [ref=e46] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=e47] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=e48] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=e49] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=e50] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=e51] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=e52]: "Data: NASA FIRMS, Open-Meteo, OpenStreetMap — CC-BY 4.0"

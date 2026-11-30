@@ -1,0 +1,180 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "نذير الإنذار المبكر بحرائق الغابات في الجزائر" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: نذير
+        - generic [ref=e8]: الإنذار المبكر بحرائق الغابات في الجزائر
+      - navigation "الخريطة المباشرة" [ref=e9]:
+        - link "الخريطة المباشرة" [ref=e10] [cursor=pointer]:
+          - /url: /
+        - link "التوقعات" [ref=e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "الأرشيف" [ref=e12] [cursor=pointer]:
+          - /url: /history
+        - link "المصادر" [ref=e13] [cursor=pointer]:
+          - /url: /status
+        - link "حول" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "المساهمة" [ref=e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=e16]:
+        - group "اللغة" [ref=e17]:
+          - button "العربية" [ref=e18]
+          - button "Français" [ref=e19]
+          - button "English" [ref=e20]
+        - button "تنبيهات منطقتك" [ref=e21]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=e25]'
+        - link "مناطقي" [ref=e28] [cursor=pointer]:
+          - /url: /zones
+  - main [ref=e29]:
+    - generic [ref=e30]:
+      - complementary [ref=e31]:
+        - generic [ref=e32]:
+          - heading "اليوم في الجزائر" [level=1] [ref=e33]
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - generic [ref=e36]:
+                - generic [ref=e37]: "97"
+                - generic [ref=e38]: أقصى
+                - generic [ref=e42]: مؤشر الخطر
+              - 'img "مستوى الخطر: 5/5 — أقصى" [ref=e43]'
+              - paragraph [ref=e46]: أقصى خطر وطني
+            - generic [ref=e47]:
+              - paragraph [ref=e48]: "3"
+              - paragraph [ref=e49]: حرائق نشطة
+          - generic [ref=e50]:
+            - generic [ref=e51]: سلّم الخطر
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - generic [ref=e55]: "1"
+                - generic [ref=e56]: منخفض
+              - listitem [ref=e57]:
+                - generic [ref=e59]: "2"
+                - generic [ref=e60]: متوسط
+              - listitem [ref=e61]:
+                - generic [ref=e63]: "3"
+                - generic [ref=e64]: مرتفع
+              - listitem [ref=e65]:
+                - generic [ref=e67]: "4"
+                - generic [ref=e68]: مرتفع جدًا
+              - listitem [ref=e69]:
+                - generic [ref=e71]: "5"
+                - generic [ref=e72]: أقصى
+        - textbox "ابحث عن حريق بالمكان أو الولاية" [ref=e74]
+        - generic [ref=e76]:
+          - group [ref=e77]:
+            - generic "بجاية 2 حرائق" [ref=e78] [cursor=pointer]:
+              - generic [ref=e81]: بجاية
+              - generic [ref=e82]: 2 حرائق
+          - group [ref=e83]:
+            - generic "بئر العاتر 2 حرائق" [ref=e84] [cursor=pointer]:
+              - generic [ref=e87]: بئر العاتر
+              - generic [ref=e88]: 2 حرائق
+          - group [ref=e89]:
+            - generic "جيجل 2 حرائق" [ref=e90] [cursor=pointer]:
+              - generic [ref=e93]: جيجل
+              - generic [ref=e94]: 2 حرائق
+          - group [ref=e95]:
+            - generic "البويرة 2 حرائق" [ref=e96] [cursor=pointer]:
+              - generic [ref=e99]: البويرة
+              - generic [ref=e100]: 2 حرائق
+          - group [ref=e101]:
+            - generic "الجزائر 2 حرائق" [ref=e102] [cursor=pointer]:
+              - generic [ref=e105]: الجزائر
+              - generic [ref=e106]: 2 حرائق
+          - group [ref=e107]:
+            - generic "سطيف 2 حرائق" [ref=e108] [cursor=pointer]:
+              - generic [ref=e111]: سطيف
+              - generic [ref=e112]: 2 حرائق
+          - group [ref=e113]:
+            - generic "بسكرة 2 حرائق" [ref=e114] [cursor=pointer]:
+              - generic [ref=e117]: بسكرة
+              - generic [ref=e118]: 2 حرائق
+          - group [ref=e119]:
+            - generic "تيزي وزو حريق واحد" [ref=e120] [cursor=pointer]:
+              - generic [ref=e123]: تيزي وزو
+              - generic [ref=e124]: حريق واحد
+          - group [ref=e125]:
+            - generic "الطارف حريق واحد" [ref=e126] [cursor=pointer]:
+              - generic [ref=e129]: الطارف
+              - generic [ref=e130]: حريق واحد
+          - group [ref=e131]:
+            - generic "أم البواقي حريق واحد" [ref=e132] [cursor=pointer]:
+              - generic [ref=e135]: أم البواقي
+              - generic [ref=e136]: حريق واحد
+          - group [ref=e137]:
+            - generic "سكيكدة حريق واحد" [ref=e138] [cursor=pointer]:
+              - generic [ref=e141]: سكيكدة
+              - generic [ref=e142]: حريق واحد
+          - group [ref=e143]:
+            - generic "الأغواط حريق واحد" [ref=e144] [cursor=pointer]:
+              - generic [ref=e147]: الأغواط
+              - generic [ref=e148]: حريق واحد
+          - group [ref=e149]:
+            - generic "الشلف حريق واحد" [ref=e150] [cursor=pointer]:
+              - generic [ref=e153]: الشلف
+              - generic [ref=e154]: حريق واحد
+          - group [ref=e155]:
+            - generic "عين تموشنت حريق واحد" [ref=e156] [cursor=pointer]:
+              - generic [ref=e159]: عين تموشنت
+              - generic [ref=e160]: حريق واحد
+          - group [ref=e161]:
+            - generic "وهران حريق واحد" [ref=e162] [cursor=pointer]:
+              - generic [ref=e165]: وهران
+              - generic [ref=e166]: حريق واحد
+          - group [ref=e167]:
+            - generic "المدية حريق واحد" [ref=e168] [cursor=pointer]:
+              - generic [ref=e171]: المدية
+              - generic [ref=e172]: حريق واحد
+          - group [ref=e173]:
+            - generic "تيارت حريق واحد" [ref=e174] [cursor=pointer]:
+              - generic [ref=e177]: تيارت
+              - generic [ref=e178]: حريق واحد
+          - group [ref=e179]:
+            - generic "مسعد حريق واحد" [ref=e180] [cursor=pointer]:
+              - generic [ref=e183]: مسعد
+              - generic [ref=e184]: حريق واحد
+          - group [ref=e185]:
+            - generic "عنابة حريق واحد" [ref=e186] [cursor=pointer]:
+              - generic [ref=e189]: عنابة
+              - generic [ref=e190]: حريق واحد
+          - group [ref=e191]:
+            - generic "خارج ولايات الجزائر 25 حرائق" [ref=e192] [cursor=pointer]:
+              - generic [ref=e195]: خارج ولايات الجزائر
+              - generic [ref=e196]: 25 حرائق
+        - generic [ref=e197]:
+          - heading "أرقام الطوارئ" [level=2] [ref=e198]
+          - list [ref=e201]:
+            - listitem [ref=e202]:
+              - generic [ref=e203]: الحماية المدنية
+              - link "14" [ref=e204] [cursor=pointer]:
+                - /url: tel:14
+            - listitem [ref=e205]:
+              - generic [ref=e206]: الخط الأخضر لحرائق الغابات
+              - link "1070" [ref=e207] [cursor=pointer]:
+                - /url: tel:1070
+            - listitem [ref=e208]:
+              - generic [ref=e209]: الطوارئ العامة
+              - link "112" [ref=e210] [cursor=pointer]:
+                - /url: tel:112
+      - generic [ref=e211]:
+        - button "الطبقات" [ref=e214]
+        - link "في خطر؟" [ref=e219] [cursor=pointer]:
+          - /url: /survival
+  - contentinfo [ref=e227]:
+    - generic [ref=e228]:
+      - generic [ref=e229]: نذير
+      - link "حول" [ref=e230] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=e231] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=e232] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=e233] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=e234] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=e235] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=e236]: "البيانات: NASA FIRMS، Open-Meteo، OpenStreetMap — CC-BY 4.0"

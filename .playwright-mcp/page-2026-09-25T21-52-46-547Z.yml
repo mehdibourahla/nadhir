@@ -1,0 +1,379 @@
+- generic [ref=f291e2]:
+  - banner [ref=f291e3]:
+    - generic [ref=f291e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f291e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f291e7]: Nadhir
+        - generic [ref=f291e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f291e9]:
+        - link "Live map" [ref=f291e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f291e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f291e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f291e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f291e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f291e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f291e16]:
+        - 'button "Language: English" [ref=f291e17]': EN
+        - button "Area alerts" [ref=f291e18]
+        - 'button "Theme: follows your device. Switch to light" [ref=f291e22]'
+        - status [ref=f291e25]:
+          - generic [ref=f291e28]: Loading
+  - main [ref=f291e29]:
+    - generic [ref=f291e30]:
+      - generic [ref=f291e31]:
+        - heading "History & statistics" [level=1] [ref=f291e32]
+        - button "Export CSV" [ref=f291e33]
+      - generic [ref=f291e37]:
+        - generic [ref=f291e38]:
+          - generic [ref=f291e39]: Hazard
+          - combobox "Hazard" [ref=f291e40]:
+            - option "All hazards" [selected]
+            - option "Fires"
+            - option "ONM warnings"
+            - option "Road incidents"
+        - generic [ref=f291e41]:
+          - generic [ref=f291e42]: Wilaya
+          - combobox "Wilaya" [ref=f291e43]:
+            - option "All wilayas" [selected]
+            - option "Adrar"
+            - option "Chlef"
+            - option "Laghouat"
+            - option "Oum El Bouaghi"
+            - option "Batna"
+            - option "Bejaia"
+            - option "Biskra"
+            - option "Bechar"
+            - option "Blida"
+            - option "Bouira"
+            - option "Tamanrasset"
+            - option "Tébessa"
+            - option "Tlemcen"
+            - option "Tiaret"
+            - option "Tizi Ouzou"
+            - option "Algiers"
+            - option "Djelfa"
+            - option "Jijel"
+            - option "Setif"
+            - option "Saïda"
+            - option "Skikda"
+            - option "Sidi Bel Abbès"
+            - option "Annaba"
+            - option "Guelma"
+            - option "Constantine"
+            - option "Médéa"
+            - option "Mostaganem"
+            - option "M'Sila"
+            - option "Mascara"
+            - option "Ouargla"
+            - option "Oran"
+            - option "El Bayadh"
+            - option "Illizi"
+            - option "Bordj Bou Arreridj"
+            - option "Boumerdes"
+            - option "El Tarf"
+            - option "Tinduf"
+            - option "Tissemsilt"
+            - option "El Oued"
+            - option "Khenchela"
+            - option "Souk Ahras"
+            - option "Tipaza"
+            - option "Mila"
+            - option "Aïn Defla"
+            - option "Naâma"
+            - option "Aïn Témouchent"
+            - option "Ghardaia"
+            - option "Relizane"
+            - option "Timimoun"
+            - option "Bordj Badji Mokhtar"
+            - option "Ouled Djellal"
+            - option "Beni Abbes"
+            - option "In Salah"
+            - option "In Guezzam"
+            - option "Touggourt"
+            - option "Djanet"
+            - option "El M'Ghair"
+            - option "El Menia"
+            - option "Aflou"
+            - option "Barika"
+            - option "El Kantara"
+            - option "Bir El Ater"
+            - option "El Aricha"
+            - option "Ksar Chellala"
+            - option "Aïn Oussara"
+            - option "Messaad"
+            - option "Ksar El Boukhari"
+            - option "Bou Saâda"
+            - option "El Abiodh Sidi Cheikh"
+      - paragraph [ref=f291e44]: "Records start: Fires on September 21, 2026, Road incidents on September 21, 2026. Nothing earlier is known to Nadhir, so no earlier period is shown as quiet."
+      - generic [ref=f291e45]:
+        - heading "Hazards recorded each week" [level=2] [ref=f291e46]
+        - list [ref=f291e47]:
+          - listitem [ref=f291e48]: Fires
+          - listitem [ref=f291e50]: ONM warnings
+          - listitem [ref=f291e52]: Road incidents
+      - generic [ref=f291e56]:
+        - heading "Fires" [level=2] [ref=f291e57]
+        - generic [ref=f291e58]:
+          - generic [ref=f291e59]:
+            - generic [ref=f291e60]: Fires recorded
+            - generic [ref=f291e61]: "80"
+          - generic [ref=f291e62]:
+            - generic [ref=f291e63]: Estimated area affected
+            - generic [ref=f291e64]: 2,156 ha
+          - generic [ref=f291e65]:
+            - generic [ref=f291e66]: Reported by Civil Protection
+            - generic [ref=f291e67]: "0"
+        - generic [ref=f291e68]:
+          - heading "Cumulative burned area" [level=3] [ref=f291e69]
+          - paragraph [ref=f291e72]: Area figures are satellite estimates, not surveyed measurements.
+      - generic [ref=f291e73]:
+        - heading "By wilaya" [level=2] [ref=f291e74]
+        - list [ref=f291e75]:
+          - listitem [ref=f291e76]:
+            - generic [ref=f291e77]:
+              - generic [ref=f291e78]: Tipaza
+              - generic [ref=f291e79]: 2 fires · 5 road incidents
+          - listitem [ref=f291e83]:
+            - generic [ref=f291e84]:
+              - generic [ref=f291e85]: Bouira
+              - generic [ref=f291e86]: 3 fires · 4 road incidents
+          - listitem [ref=f291e90]:
+            - generic [ref=f291e91]:
+              - generic [ref=f291e92]: Algiers
+              - generic [ref=f291e93]: 2 fires · 4 road incidents
+          - listitem [ref=f291e97]:
+            - generic [ref=f291e98]:
+              - generic [ref=f291e99]: Guelma
+              - generic [ref=f291e100]: 5 fires
+          - listitem [ref=f291e103]:
+            - generic [ref=f291e104]:
+              - generic [ref=f291e105]: Setif
+              - generic [ref=f291e106]: 2 fires · 3 road incidents
+          - listitem [ref=f291e110]:
+            - generic [ref=f291e111]:
+              - generic [ref=f291e112]: Blida
+              - generic [ref=f291e113]: 4 fires
+          - listitem [ref=f291e116]:
+            - generic [ref=f291e117]:
+              - generic [ref=f291e118]: Annaba
+              - generic [ref=f291e119]: 3 fires
+          - listitem [ref=f291e122]:
+            - generic [ref=f291e123]:
+              - generic [ref=f291e124]: Médéa
+              - generic [ref=f291e125]: 2 fires · 1 road incident
+          - listitem [ref=f291e129]:
+            - generic [ref=f291e130]:
+              - generic [ref=f291e131]: Tizi Ouzou
+              - generic [ref=f291e132]: 3 fires
+          - listitem [ref=f291e135]:
+            - generic [ref=f291e136]:
+              - generic [ref=f291e137]: Oum El Bouaghi
+              - generic [ref=f291e138]: 3 fires
+        - paragraph [ref=f291e141]: 24 records could not be matched to a wilaya and are left out of this ranking.
+      - generic [ref=f291e142]:
+        - heading "Records" [level=2] [ref=f291e143]
+        - table [ref=f291e145]:
+          - rowgroup [ref=f291e146]:
+            - row [ref=f291e147]:
+              - columnheader "Date" [ref=f291e148]
+              - columnheader "Hazard" [ref=f291e149]
+              - columnheader "Wilaya" [ref=f291e150]
+              - columnheader "Detail" [ref=f291e151]
+          - rowgroup [ref=f291e152]:
+            - row [ref=f291e153]:
+              - cell "24/09 03:55 PM" [ref=f291e154]
+              - cell "Road incidents" [ref=f291e155]
+              - cell "Tipaza" [ref=f291e156]
+              - cell "Un accident de la circulation impliquant le dérapage et le renversement d'une voiture de tourisme a eu lieu sur l'autoroute de Tipaza en direction de Bou Ismaïl, dans la commune et la daïra de Tipaza. L'accident a fait un blessé de sexe masculin, qui a été secouru et transporté à l'hôpital de Tipaza." [ref=f291e157]
+            - row [ref=f291e158]:
+              - cell "24/09 02:48 PM" [ref=f291e159]
+              - cell [ref=f291e160]:
+                - link "Fires DZ445Z6" [ref=f291e161] [cursor=pointer]:
+                  - /url: /fire/DZ445Z6
+              - cell "Jijel" [ref=f291e162]
+              - cell "42 ha" [ref=f291e163]
+            - row [ref=f291e164]:
+              - cell "24/09 02:48 PM" [ref=f291e165]
+              - cell [ref=f291e166]:
+                - link "Fires DZYL45S" [ref=f291e167] [cursor=pointer]:
+                  - /url: /fire/DZYL45S
+              - cell "Guelma" [ref=f291e168]
+              - cell "14 ha" [ref=f291e169]
+            - row [ref=f291e170]:
+              - cell "24/09 01:58 PM" [ref=f291e171]
+              - cell [ref=f291e172]:
+                - link "Fires DZVTQAZ" [ref=f291e173] [cursor=pointer]:
+                  - /url: /fire/DZVTQAZ
+              - cell "Annaba" [ref=f291e174]
+              - cell "14 ha" [ref=f291e175]
+            - row [ref=f291e176]:
+              - cell "24/09 01:49 PM" [ref=f291e177]
+              - cell [ref=f291e178]:
+                - link "Fires DZD2CWD" [ref=f291e179] [cursor=pointer]:
+                  - /url: /fire/DZD2CWD
+              - cell [ref=f291e180]
+              - cell "14 ha" [ref=f291e181]
+            - row [ref=f291e182]:
+              - cell "24/09 01:49 PM" [ref=f291e183]
+              - cell [ref=f291e184]:
+                - link "Fires DZQ5Q6P" [ref=f291e185] [cursor=pointer]:
+                  - /url: /fire/DZQ5Q6P
+              - cell "Guelma" [ref=f291e186]
+              - cell "14 ha" [ref=f291e187]
+            - row [ref=f291e188]:
+              - cell "24/09 01:49 PM" [ref=f291e189]
+              - cell [ref=f291e190]:
+                - link "Fires DZL76EH" [ref=f291e191] [cursor=pointer]:
+                  - /url: /fire/DZL76EH
+              - cell "Médéa" [ref=f291e192]
+              - cell "14 ha" [ref=f291e193]
+            - row [ref=f291e194]:
+              - cell "24/09 01:49 PM" [ref=f291e195]
+              - cell [ref=f291e196]:
+                - link "Fires DZRXF7T" [ref=f291e197] [cursor=pointer]:
+                  - /url: /fire/DZRXF7T
+              - cell "Tiaret" [ref=f291e198]
+              - cell "14 ha" [ref=f291e199]
+            - row [ref=f291e200]:
+              - cell "24/09 01:49 PM" [ref=f291e201]
+              - cell [ref=f291e202]:
+                - link "Fires DZGFBW5" [ref=f291e203] [cursor=pointer]:
+                  - /url: /fire/DZGFBW5
+              - cell [ref=f291e204]
+              - cell "14 ha" [ref=f291e205]
+            - row [ref=f291e206]:
+              - cell "24/09 01:49 PM" [ref=f291e207]
+              - cell [ref=f291e208]:
+                - link "Fires DZS939L" [ref=f291e209] [cursor=pointer]:
+                  - /url: /fire/DZS939L
+              - cell "Barika" [ref=f291e210]
+              - cell "14 ha" [ref=f291e211]
+            - row [ref=f291e212]:
+              - cell "24/09 01:49 PM" [ref=f291e213]
+              - cell [ref=f291e214]:
+                - link "Fires DZQCV8C" [ref=f291e215] [cursor=pointer]:
+                  - /url: /fire/DZQCV8C
+              - cell "Bejaia" [ref=f291e216]
+              - cell "14 ha" [ref=f291e217]
+            - row [ref=f291e218]:
+              - cell "24/09 01:49 PM" [ref=f291e219]
+              - cell [ref=f291e220]:
+                - link "Fires DZUXJSP" [ref=f291e221] [cursor=pointer]:
+                  - /url: /fire/DZUXJSP
+              - cell "Mila" [ref=f291e222]
+              - cell "14 ha" [ref=f291e223]
+            - row [ref=f291e224]:
+              - cell "24/09 01:49 PM" [ref=f291e225]
+              - cell [ref=f291e226]:
+                - link "Fires DZV4YZX" [ref=f291e227] [cursor=pointer]:
+                  - /url: /fire/DZV4YZX
+              - cell [ref=f291e228]
+              - cell "14 ha" [ref=f291e229]
+            - row [ref=f291e230]:
+              - cell "24/09 01:49 PM" [ref=f291e231]
+              - cell [ref=f291e232]:
+                - link "Fires DZXQAG5" [ref=f291e233] [cursor=pointer]:
+                  - /url: /fire/DZXQAG5
+              - cell "Bouira" [ref=f291e234]
+              - cell "14 ha" [ref=f291e235]
+            - row [ref=f291e236]:
+              - cell "24/09 01:49 PM" [ref=f291e237]
+              - cell [ref=f291e238]:
+                - link "Fires DZJ8JLN" [ref=f291e239] [cursor=pointer]:
+                  - /url: /fire/DZJ8JLN
+              - cell "Médéa" [ref=f291e240]
+              - cell "56 ha" [ref=f291e241]
+            - row [ref=f291e242]:
+              - cell "24/09 01:29 PM" [ref=f291e243]
+              - cell [ref=f291e244]:
+                - link "Fires DZT3P34" [ref=f291e245] [cursor=pointer]:
+                  - /url: /fire/DZT3P34
+              - cell [ref=f291e246]
+              - cell "42 ha" [ref=f291e247]
+            - row [ref=f291e248]:
+              - cell "24/09 01:29 PM" [ref=f291e249]
+              - cell [ref=f291e250]:
+                - link "Fires DZYK8ZL" [ref=f291e251] [cursor=pointer]:
+                  - /url: /fire/DZYK8ZL
+              - cell "Oum El Bouaghi" [ref=f291e252]
+              - cell "14 ha" [ref=f291e253]
+            - row [ref=f291e254]:
+              - cell "24/09 01:29 PM" [ref=f291e255]
+              - cell [ref=f291e256]:
+                - link "Fires DZ6DVMT" [ref=f291e257] [cursor=pointer]:
+                  - /url: /fire/DZ6DVMT
+              - cell "Tizi Ouzou" [ref=f291e258]
+              - cell "14 ha" [ref=f291e259]
+            - row [ref=f291e260]:
+              - cell "24/09 01:29 PM" [ref=f291e261]
+              - cell [ref=f291e262]:
+                - link "Fires DZ9LAMK" [ref=f291e263] [cursor=pointer]:
+                  - /url: /fire/DZ9LAMK
+              - cell "M'Sila" [ref=f291e264]
+              - cell "14 ha" [ref=f291e265]
+            - row [ref=f291e266]:
+              - cell "24/09 01:29 PM" [ref=f291e267]
+              - cell [ref=f291e268]:
+                - link "Fires DZ5PK8T" [ref=f291e269] [cursor=pointer]:
+                  - /url: /fire/DZ5PK8T
+              - cell [ref=f291e270]
+              - cell "14 ha" [ref=f291e271]
+            - row [ref=f291e272]:
+              - cell "24/09 01:29 PM" [ref=f291e273]
+              - cell [ref=f291e274]:
+                - link "Fires DZ62ACB" [ref=f291e275] [cursor=pointer]:
+                  - /url: /fire/DZ62ACB
+              - cell [ref=f291e276]
+              - cell "70 ha" [ref=f291e277]
+            - row [ref=f291e278]:
+              - cell "24/09 01:29 PM" [ref=f291e279]
+              - cell [ref=f291e280]:
+                - link "Fires DZA533K" [ref=f291e281] [cursor=pointer]:
+                  - /url: /fire/DZA533K
+              - cell [ref=f291e282]
+              - cell "14 ha" [ref=f291e283]
+            - row [ref=f291e284]:
+              - cell "24/09 01:29 PM" [ref=f291e285]
+              - cell [ref=f291e286]:
+                - link "Fires DZ5624C" [ref=f291e287] [cursor=pointer]:
+                  - /url: /fire/DZ5624C
+              - cell "Tizi Ouzou" [ref=f291e288]
+              - cell "14 ha" [ref=f291e289]
+            - row [ref=f291e290]:
+              - cell "24/09 01:29 PM" [ref=f291e291]
+              - cell [ref=f291e292]:
+                - link "Fires DZKSDHW" [ref=f291e293] [cursor=pointer]:
+                  - /url: /fire/DZKSDHW
+              - cell "El Oued" [ref=f291e294]
+              - cell "14 ha" [ref=f291e295]
+            - row [ref=f291e296]:
+              - cell "24/09 12:53 PM" [ref=f291e297]
+              - cell [ref=f291e298]:
+                - link "Fires DZLB6B4" [ref=f291e299] [cursor=pointer]:
+                  - /url: /fire/DZLB6B4
+              - cell "Bouira" [ref=f291e300]
+              - cell "14 ha" [ref=f291e301]
+        - button "Show more" [ref=f291e302] [cursor=pointer]
+        - paragraph [ref=f291e303]: Latest 25 of 100. The CSV holds them all.
+  - contentinfo [ref=f291e304]:
+    - generic [ref=f291e305]:
+      - generic [ref=f291e306]: Nadhir
+      - link "About" [ref=f291e307] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f291e308] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f291e309] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f291e310] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f291e311] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f291e312] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f291e313]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

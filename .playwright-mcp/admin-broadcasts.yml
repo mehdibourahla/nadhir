@@ -1,0 +1,159 @@
+- generic [ref=f259e2]:
+  - banner [ref=f259e3]:
+    - generic [ref=f259e4]:
+      - button "Menu" [ref=f259e5]
+      - link "Nadhir" [ref=f259e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f259e10]:
+        - 'button "Language: English" [ref=f259e11]': EN
+        - button "Area alerts" [ref=f259e12]
+        - 'button "Theme: light. Switch to dark" [ref=f259e50]'
+        - button "Account menu for local-admin" [ref=f259e57]:
+          - generic [aria-hidden] [ref=f259e58]: L
+  - main [ref=f259e23]:
+    - generic [ref=f259e59]:
+      - button "Admin menu" [ref=f259e61] [cursor=pointer]: Broadcasts
+      - main [ref=f259e63]:
+        - generic [ref=f259e64]:
+          - generic [ref=f259e66]:
+            - heading "Broadcast console" [level=1] [ref=f259e67]
+            - paragraph [ref=f259e68]: Kill-switch, audit log and manual relay of authority warnings.
+          - generic [ref=f259e69]:
+            - generic [ref=f259e70]:
+              - heading "Global kill-switch" [level=2] [ref=f259e71]
+              - generic [ref=f259e72]: "Broadcasting is ON: alerts publish and deliver every run."
+            - button "Stop broadcasting" [ref=f259e75] [cursor=pointer]
+          - generic [ref=f259e76]:
+            - generic [ref=f259e77]:
+              - heading "Relay an authority warning" [level=2] [ref=f259e78]
+              - paragraph [ref=f259e79]: Verbatim and attributed, for warnings received by phone or fax. It broadcasts to the chosen wilaya's communes on the next pipeline run.
+            - generic [ref=f259e80]:
+              - generic [ref=f259e81]:
+                - text: Authority (shown to the public)
+                - textbox "Authority (shown to the public)" [ref=f259e82]:
+                  - /placeholder: e.g. Protection Civile, Wilaya de Tizi Ouzou
+              - generic [ref=f259e83]:
+                - text: Received via
+                - combobox "Received via" [ref=f259e84]:
+                  - option "Phone call" [selected]
+                  - option "Fax"
+                  - option "Email"
+                  - option "In person"
+              - generic [ref=f259e85]:
+                - text: Warning text (verbatim)
+                - textbox "Warning text (verbatim)" [ref=f259e86]
+              - generic [ref=f259e87]:
+                - text: Wilaya
+                - combobox "Wilaya" [ref=f259e88]:
+                  - option "Choose a wilaya" [selected]
+                  - option "Adrar"
+                  - option "Chlef"
+                  - option "Laghouat"
+                  - option "Oum El Bouaghi"
+                  - option "Batna"
+                  - option "Bejaia"
+                  - option "Biskra"
+                  - option "Bechar"
+                  - option "Blida"
+                  - option "Bouira"
+                  - option "Tamanrasset"
+                  - option "Tébessa"
+                  - option "Tlemcen"
+                  - option "Tiaret"
+                  - option "Tizi Ouzou"
+                  - option "Algiers"
+                  - option "Djelfa"
+                  - option "Jijel"
+                  - option "Setif"
+                  - option "Saïda"
+                  - option "Skikda"
+                  - option "Sidi Bel Abbès"
+                  - option "Annaba"
+                  - option "Guelma"
+                  - option "Constantine"
+                  - option "Médéa"
+                  - option "Mostaganem"
+                  - option "M'Sila"
+                  - option "Mascara"
+                  - option "Ouargla"
+                  - option "Oran"
+                  - option "El Bayadh"
+                  - option "Illizi"
+                  - option "Bordj Bou Arreridj"
+                  - option "Boumerdes"
+                  - option "El Tarf"
+                  - option "Tinduf"
+                  - option "Tissemsilt"
+                  - option "El Oued"
+                  - option "Khenchela"
+                  - option "Souk Ahras"
+                  - option "Tipaza"
+                  - option "Mila"
+                  - option "Aïn Defla"
+                  - option "Naâma"
+                  - option "Aïn Témouchent"
+                  - option "Ghardaia"
+                  - option "Relizane"
+                  - option "Timimoun"
+                  - option "Bordj Badji Mokhtar"
+                  - option "Ouled Djellal"
+                  - option "Beni Abbes"
+                  - option "In Salah"
+                  - option "In Guezzam"
+                  - option "Touggourt"
+                  - option "Djanet"
+                  - option "El M'Ghair"
+                  - option "El Menia"
+                  - option "Aflou"
+                  - option "Barika"
+                  - option "El Kantara"
+                  - option "Bir El Ater"
+                  - option "El Aricha"
+                  - option "Ksar Chellala"
+                  - option "Aïn Oussara"
+                  - option "Messaad"
+                  - option "Ksar El Boukhari"
+                  - option "Bou Saâda"
+                  - option "El Abiodh Sidi Cheikh"
+              - generic [ref=f259e89]:
+                - text: Severity
+                - combobox "Severity" [ref=f259e90]:
+                  - option "Severe" [selected]
+                  - option "Extreme"
+            - button "Relay warning" [disabled]
+            - generic [ref=f259e91]:
+              - heading "Recent warnings" [level=3] [ref=f259e92]
+              - list [ref=f259e93]
+          - generic [ref=f259e94]:
+            - heading "Zone alert pushes, last 7 days" [level=2] [ref=f259e95]
+            - paragraph [ref=f259e96]: "Received means the phone reported the push arriving. A missing receipt does not prove it was not shown: a closed browser may not report."
+            - paragraph [ref=f259e97]: No zone alert pushes in the last 7 days.
+          - generic [ref=f259e98]:
+            - heading "Audit log" [level=2] [ref=f259e99]
+            - paragraph [ref=f259e100]: No broadcast decisions recorded yet.
+      - region "Notifications alt+T"
+  - contentinfo [ref=f259e24]:
+    - generic [ref=f259e25]:
+      - generic [ref=f259e26]: Nadhir
+      - link "About" [ref=f259e27] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f259e28] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f259e29] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f259e30] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f259e31] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f259e32] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f259e33]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "Live map" [ref=f259e34]:
+    - link "Live map" [ref=f259e35] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f259e39] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f259e42] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f259e46] [cursor=pointer]:
+      - /url: /settings

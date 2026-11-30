@@ -1,0 +1,3 @@
+[    1441ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:5391/node_modules/.vite/deps/@tanstack_history.js?v=a1525b0e:0
+[    1444ms] Failed to fetch dynamically imported module: http://localhost:5391/@fs/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro/node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx
+[    2394ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5391/node_modules/.vite/deps/react-dom_client.js?v=9097526d:14335

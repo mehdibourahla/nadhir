@@ -1,0 +1,123 @@
+[     122ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:14335
+[     195ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    1204ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    3210ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    8224ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   18241ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   28249ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   38278ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   48294ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   58305ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   68332ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   78347ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   88368ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   98452ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  108463ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  118481ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  123024ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  128507ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  138526ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  143086ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  143088ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  143088ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  143088ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  143092ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  143092ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  143092ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  143115ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  148544ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  158565ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  166847ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  166847ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  168582ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  178219ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  178604ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  188624ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  198640ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  208648ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  218669ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  228679ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  238698ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  248753ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  258781ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  268811ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  278916ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  288965ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  289474ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289474ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289474ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289474ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289475ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289476ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289481ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289481ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289481ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  289572ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[  299081ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[  309229ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028

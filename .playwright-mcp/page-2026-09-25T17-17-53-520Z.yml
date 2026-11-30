@@ -1,0 +1,84 @@
+- generic [ref=f271e2]:
+  - banner [ref=f271e3]:
+    - generic [ref=f271e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f271e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f271e7]: Nadhir
+        - generic [ref=f271e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f271e9]:
+        - link "Live map" [ref=f271e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f271e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f271e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f271e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f271e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f271e15] [cursor=pointer]:
+          - /url: /contribute
+        - link "Admin" [ref=f271e16] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=f271e17]:
+        - 'button "Language: English" [ref=f271e18]': EN
+        - button "Area alerts" [ref=f271e19]
+        - 'button "Theme: light. Switch to dark" [ref=f271e23]'
+        - button "Account menu for local-admin" [ref=f271e30]:
+          - generic [aria-hidden] [ref=f271e31]: L
+          - generic [ref=f271e32]: local-admin
+  - main [ref=f271e35]:
+    - generic [ref=f271e36]:
+      - region "Hazards and warnings around you" [ref=f271e37]:
+        - region "Live map" [ref=f271e38]:
+          - generic [ref=f271e39]:
+            - region "Map" [ref=f271e40]
+            - generic:
+              - generic [ref=f271e41]:
+                - button "Zoom in" [ref=f271e42] [cursor=pointer]
+                - button "Zoom out" [ref=f271e44] [cursor=pointer]
+              - group [ref=f271e46]:
+                - generic "Toggle attribution" [ref=f271e47] [cursor=pointer]
+                - generic [ref=f271e48]:
+                  - text: ©
+                  - link "CARTO" [ref=f271e49] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f271e50] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f271e51]:
+        - button "Use my location" [ref=f271e52]
+        - button "Filters" [ref=f271e55]
+        - button "Weather forecast" [ref=f271e60]
+        - button "Help" [ref=f271e66]
+      - region "List" [ref=f271e69]:
+        - generic [ref=f271e70]:
+          - generic [ref=f271e71]:
+            - heading "Across Algeria" [level=1] [ref=f271e72]
+            - paragraph [ref=f271e73]: "Reports: 1"
+          - link "Report" [ref=f271e74] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=f271e78]
+          - button "Collapse list" [ref=f271e82]
+        - generic [ref=f271e86]:
+          - generic [ref=f271e87]:
+            - searchbox "Search a commune or wilaya" [ref=f271e89]
+            - generic "Filters" [ref=f271e90]:
+              - button "All" [ref=f271e91]
+              - button "Fire" [ref=f271e95]
+              - button "Weather" [pressed] [ref=f271e98]
+              - button "Road" [ref=f271e102]
+              - button "Earthquake" [ref=f271e107]
+              - button "Other" [ref=f271e110]
+          - generic [ref=f271e115]:
+            - heading "Media, observations and citizen reports" [level=2] [ref=f271e116]
+            - button "Airport report Sandstorm measured at Béjaïa Arpt Visibility 600 m Béjaïa Arpt 22 minutes ago" [ref=f271e118]:
+              - generic [ref=f271e124]:
+                - generic [ref=f271e125]: Airport report
+                - generic [ref=f271e126]: Sandstorm measured at Béjaïa Arpt
+                - generic [ref=f271e127]: Visibility 600 m
+              - generic [ref=f271e128]:
+                - generic [ref=f271e129]: Béjaïa Arpt
+                - time [ref=f271e130]: 22 minutes ago
+          - button "Some sources are delayed or unavailable" [ref=f271e131]

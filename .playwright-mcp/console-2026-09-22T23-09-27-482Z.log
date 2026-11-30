@@ -1,0 +1,8 @@
+[     234ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5391/node_modules/.vite/deps/react-dom_client.js?v=9097526d:14335
+[    1085ms] [INFO] DBG-DRAW 10.0 1 false @ http://localhost:5391/src/components/FireMap.tsx?t=1790118567071:501
+[    1401ms] [INFO] DBG-DRAW 10.0 1 true @ http://localhost:5391/src/components/FireMap.tsx?t=1790118567071:501
+[   30639ms] [INFO] DBG-DRAW 10.0 1 true @ http://localhost:5391/src/components/FireMap.tsx?t=1790118567071:501
+[   33226ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)

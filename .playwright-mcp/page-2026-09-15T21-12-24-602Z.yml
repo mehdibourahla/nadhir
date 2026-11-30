@@ -1,0 +1,134 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "نذير الأخطار المحلية والتنبيهات في الجزائر" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: نذير
+        - generic [ref=e8]: الأخطار المحلية والتنبيهات في الجزائر
+      - navigation "الخريطة المباشرة" [ref=e9]:
+        - link "الخريطة المباشرة" [ref=e10] [cursor=pointer]:
+          - /url: /
+        - link "التوقعات" [ref=e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "الأرشيف" [ref=e12] [cursor=pointer]:
+          - /url: /history
+        - link "المصادر" [ref=e13] [cursor=pointer]:
+          - /url: /status
+        - link "حول" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "المساهمة" [ref=e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=e16]:
+        - group "اللغة" [ref=e17]:
+          - button "العربية" [ref=e18]
+          - button "Français" [ref=e19]
+          - button "English" [ref=e20]
+        - button "تنبيهات منطقتك" [ref=e21]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=e25]'
+        - status [ref=e28]:
+          - generic [ref=e31]: جارٍ التحميل
+  - main [ref=e32]:
+    - generic [ref=e33]:
+      - heading "مصادر البيانات" [level=1] [ref=e34]
+      - paragraph [ref=e35]: عرض صادق لما يعمل وما لا يعمل.
+      - status [ref=e36]: 14 من مصادر البيانات متأثرة — قد تنخفض القدرة الحالية.
+      - list [ref=e37]:
+        - listitem [ref=e38]:
+          - generic [ref=e39]: Alert evaluation
+          - generic [ref=e44]: غير متوفر
+          - generic [ref=e45]: لا توجد بيانات صالحة بعد
+          - generic [ref=e46]: لم يتم التحقق منه بعد
+        - listitem [ref=e47]:
+          - generic [ref=e48]: Broadcast delivery
+          - generic [ref=e53]: غير متوفر
+          - generic [ref=e54]: لا توجد بيانات صالحة بعد
+          - generic [ref=e55]: لم يتم التحقق منه بعد · فشل آخر تشغيل داخليًا
+        - listitem [ref=e56]:
+          - generic [ref=e57]: Broadcast publication
+          - generic [ref=e62]: غير متوفر
+          - generic [ref=e63]: لا توجد بيانات صالحة بعد
+          - generic [ref=e64]: لم يتم التحقق منه بعد
+        - listitem [ref=e65]:
+          - generic [ref=e66]: Protection Civile (DGPC) Telegram
+          - generic [ref=e71]: غير متوفر
+          - generic [ref=e72]: لا توجد بيانات صالحة بعد
+          - generic [ref=e73]: لم يتم التحقق منه بعد
+          - generic [ref=e74]: "آخر جلب ناجح: لا توجد بيانات صالحة بعد · المعالجة: 0 قيد الانتظار · 1 تحتاج مراجعة"
+        - listitem [ref=e75]:
+          - generic [ref=e76]: EFFIS / GWIS danger comparator
+          - generic [ref=e79]: متدهور
+          - generic [ref=e80]: بيانات صالحة قبل 31 ساعة
+          - generic [ref=e81]: آخر تحقق قبل 31 ساعة · فشل آخر تشغيل داخليًا
+        - listitem [ref=e82]:
+          - generic [ref=e83]: EUMETSAT MTG FCI
+          - generic [ref=e88]: قديم
+          - generic [ref=e89]: بيانات صالحة قبل 10 ساعات
+          - generic [ref=e90]: آخر تحقق قبل 10 ساعات · فشل آخر تشغيل داخليًا
+        - listitem [ref=e91]:
+          - generic [ref=e92]: NASA FIRMS (VIIRS/MODIS)
+          - generic [ref=e97]: قديم
+          - generic [ref=e98]: بيانات صالحة قبل 9 ساعات
+          - generic [ref=e99]: آخر تحقق قبل 9 ساعات · فشل آخر تشغيل داخليًا
+        - listitem [ref=e100]:
+          - generic [ref=e101]: Detection fusion
+          - generic [ref=e106]: غير متوفر
+          - generic [ref=e107]: لا توجد بيانات صالحة بعد
+          - generic [ref=e108]: لم يتم التحقق منه بعد
+        - listitem [ref=e109]:
+          - generic [ref=e110]: Administrative boundaries and settlements
+          - generic [ref=e114]: يعمل
+          - generic [ref=e115]: بيانات صالحة قبل 7 ساعات
+          - generic [ref=e116]: آخر تحقق قبل 7 ساعات
+        - listitem [ref=e117]:
+          - generic [ref=e118]: Info Trafic Algérie — website
+          - generic [ref=e123]: غير متوفر
+          - generic [ref=e124]: لا توجد بيانات صالحة بعد
+          - generic [ref=e125]: لم يتم التحقق منه بعد
+          - generic [ref=e126]: "آخر جلب ناجح: لا توجد بيانات صالحة بعد · المعالجة: 0 قيد الانتظار · 0 تحتاج مراجعة"
+        - listitem [ref=e127]:
+          - generic [ref=e128]: Fire Weather Index (computed from Open-Meteo)
+          - generic [ref=e133]: غير متوفر
+          - generic [ref=e134]: لا توجد بيانات صالحة بعد
+          - generic [ref=e135]: لم يتم التحقق منه بعد
+        - listitem [ref=e136]:
+          - generic [ref=e137]: ONM vigilance (Météo Algérie)
+          - generic [ref=e142]: غير متوفر
+          - generic [ref=e143]: لا توجد بيانات صالحة بعد
+          - generic [ref=e144]: لم يتم التحقق منه بعد · فشل آخر تشغيل داخليًا
+        - listitem [ref=e145]:
+          - generic [ref=e146]: Open-Meteo hourly weather forecasts
+          - generic [ref=e150]: يعمل
+          - generic [ref=e151]: بيانات صالحة قبل 6 ساعات
+          - generic [ref=e152]: آخر تحقق قبل 6 ساعات · التغطية 17 / 17
+        - listitem [ref=e153]:
+          - generic [ref=e154]: Open-Meteo wind enrichment
+          - generic [ref=e159]: قديم
+          - generic [ref=e160]: بيانات صالحة قبل 7 ساعات
+          - generic [ref=e161]: آخر تحقق قبل 7 ساعات
+        - listitem [ref=e162]:
+          - generic [ref=e163]: Persistent industrial heat-source screen
+          - generic [ref=e168]: غير متوفر
+          - generic [ref=e169]: لا توجد بيانات صالحة بعد
+          - generic [ref=e170]: لم يتم التحقق منه بعد
+        - listitem [ref=e171]:
+          - generic [ref=e172]: Copernicus Sentinel-3 SLSTR FRP
+          - generic [ref=e177]: غير متوفر
+          - generic [ref=e178]: لا توجد بيانات صالحة بعد
+          - generic [ref=e179]: لم يتم التحقق منه بعد
+      - paragraph [ref=e180]: ملاحظة
+  - contentinfo [ref=e181]:
+    - generic [ref=e182]:
+      - generic [ref=e183]: نذير
+      - link "حول" [ref=e184] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=e185] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=e186] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=e187] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=e188] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=e189] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=e190]: "المصادر: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

@@ -1,0 +1,86 @@
+- generic [ref=f14e2]:
+  - banner [ref=f14e3]:
+    - generic [ref=f14e4]:
+      - link "نذير" [ref=f14e5] [cursor=pointer]:
+        - /url: /
+      - navigation "الخريطة المباشرة" [ref=f14e8]:
+        - link "الخريطة المباشرة" [ref=f14e9] [cursor=pointer]:
+          - /url: /
+        - link "التوقعات" [ref=f14e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "الأرشيف" [ref=f14e11] [cursor=pointer]:
+          - /url: /history
+        - link "المصادر" [ref=f14e12] [cursor=pointer]:
+          - /url: /status
+        - link "حول" [ref=f14e13] [cursor=pointer]:
+          - /url: /about
+        - link "المساهمة" [ref=f14e14] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f14e15]:
+        - 'button "اللغة: العربية" [ref=f14e16]': AR
+        - button "تنبيهات منطقتك" [ref=f14e17]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=f14e21]'
+        - link "تسجيل الدخول" [ref=f14e24] [cursor=pointer]:
+          - /url: /auth?returnTo=%2Fzones
+  - main [ref=f14e25]:
+    - generic [ref=f14e26]:
+      - region "المخاطر والتحذيرات من حولك" [ref=f14e27]:
+        - region "الخريطة المباشرة" [ref=f14e28]:
+          - generic [ref=f14e29]:
+            - region "Map" [ref=f14e30]
+            - generic:
+              - generic [ref=f14e31]:
+                - button "Zoom in" [ref=f14e32] [cursor=pointer]
+                - button "Zoom out" [ref=f14e34] [cursor=pointer]
+              - group [ref=f14e36]:
+                - generic "Toggle attribution" [ref=f14e37] [cursor=pointer]
+                - generic [ref=f14e38]:
+                  - text: ©
+                  - link "CARTO" [ref=f14e39] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f14e40] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "عوامل التصفية" [ref=f14e41]:
+        - button "استخدام موقعي" [ref=f14e42]
+        - button "عوامل التصفية" [ref=f14e45]
+        - button "توقعات الطقس" [ref=f14e50]
+        - button "مساعدة" [ref=f14e56]
+      - region "القائمة" [ref=f14e59]:
+        - generic [ref=f14e60]:
+          - button "رجوع" [active] [ref=f14e61]
+          - generic [ref=f14e64]:
+            - heading "Un accident de la circulation a eu lieu sur la route nationale numéro 12, à Naciria, en direction d'Alger." [level=1] [ref=f14e65]
+            - paragraph [ref=f14e66]: من حولك
+          - button "طي القائمة" [ref=f14e67]
+        - generic [ref=f14e71]:
+          - generic [ref=f14e72]:
+            - generic [ref=f14e73]:
+              - generic [ref=f14e74]:
+                - paragraph [ref=f14e75]: خبر منسوب إلى وسيلة إعلام · Info Trafic Algérie
+                - heading "Un accident de la circulation a eu lieu sur la route nationale numéro 12, à Naciria, en direction d'Alger." [level=2] [ref=f14e76]
+                - paragraph [ref=f14e77]: انتهت مدة الصلاحية
+              - paragraph [ref=f14e78]: معلومة من Info Trafic Algérie حللها نذير بالذكاء الاصطناعي ومراجعة بشرية عند الحاجة. ليست تحذيراً رسمياً أو تعليمات طوارئ.
+              - paragraph [ref=f14e79]: منشور سابق. انتهاء صلاحيته أو سحبه لا يعني انتهاء الحادث أو أن المنطقة آمنة.
+              - generic [ref=f14e80]:
+                - generic [ref=f14e81]:
+                  - term [ref=f14e82]: المنطقة
+                  - definition [ref=f14e83]: الناصرية
+                - generic [ref=f14e84]:
+                  - term [ref=f14e85]: تاريخ نشر المصدر
+                  - definition [ref=f14e86]:
+                    - time [ref=f14e87]: 22‏/9‏/2026، 9:06:37 م
+                - generic [ref=f14e88]:
+                  - term [ref=f14e89]: آخر تحديث للمنشور
+                  - definition [ref=f14e90]:
+                    - time [ref=f14e91]: 22‏/9‏/2026، 9:26:37 م
+                - generic [ref=f14e92]:
+                  - term [ref=f14e93]: صالح حتى
+                  - definition [ref=f14e94]:
+                    - time [ref=f14e95]: 22‏/9‏/2026، 11:06:37 م
+              - paragraph [ref=f14e96]: معلومة تخص منطقة. تشير العلامة إلى مركز المنطقة وليس إلى الموقع الدقيق للحادث.
+              - link "فتح المصدر" [ref=f14e97] [cursor=pointer]:
+                - /url: https://infotraficalgerie.com/home
+            - button "مشاركة" [ref=f14e98]
+          - button "بعض المصادر متأخرة أو غير متاحة" [ref=f14e105]

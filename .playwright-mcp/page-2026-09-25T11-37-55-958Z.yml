@@ -1,0 +1,90 @@
+- generic [ref=f226e2]:
+  - banner [ref=f226e3]:
+    - generic [ref=f226e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f226e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f226e7]: Nadhir
+        - generic [ref=f226e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f226e9]:
+        - link "Live map" [ref=f226e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f226e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f226e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f226e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f226e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f226e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f226e16]:
+        - 'button "Language: English" [ref=f226e17]': EN
+        - button "Area alerts" [ref=f226e18]
+        - 'button "Theme: follows your device. Switch to light" [ref=f226e22]'
+        - status [ref=f226e25]:
+          - generic [ref=f226e28]: Loading
+  - main [ref=f226e29]:
+    - generic [ref=f226e30]:
+      - generic [ref=f226e31]:
+        - generic [ref=f226e32]:
+          - link "← Back" [ref=f226e33] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f226e34]:
+            - generic [ref=f226e35]: Not seen recently
+            - generic [ref=f226e36]: Last detection 21 hours ago
+          - heading "36.7°N 6.3°E" [level=1] [ref=f226e37]
+          - paragraph [ref=f226e38]: DZ445Z6
+          - paragraph [ref=f226e39]: First seen 24/09 02:48 PM, last seen 21 hours ago.
+        - generic [ref=f226e40]:
+          - link "Alert me about this area" [ref=f226e41] [cursor=pointer]:
+            - /url: /zones?lat=36.6651&lon=6.2783
+          - button "Share" [ref=f226e42] [cursor=pointer]
+          - link "Report what you see" [ref=f226e43] [cursor=pointer]:
+            - /url: /report
+        - generic [ref=f226e44]:
+          - heading "Emergency numbers" [level=2] [ref=f226e45]
+          - list [ref=f226e48]:
+            - listitem [ref=f226e49]:
+              - generic [ref=f226e50]: Civil Protection
+              - link "14" [ref=f226e51] [cursor=pointer]:
+                - /url: tel:14
+            - listitem [ref=f226e52]:
+              - generic [ref=f226e53]: Forest fires green line
+              - link "1070" [ref=f226e54] [cursor=pointer]:
+                - /url: tel:1070
+            - listitem [ref=f226e55]:
+              - generic [ref=f226e56]: General emergency
+              - link "112" [ref=f226e57] [cursor=pointer]:
+                - /url: tel:112
+        - status "Loading" [ref=f226e59]
+        - generic [ref=f226e60]:
+          - generic [ref=f226e61]:
+            - generic [ref=f226e62]: Estimated area
+            - generic [ref=f226e63]: 42 ha
+          - generic [ref=f226e64]:
+            - generic [ref=f226e65]: Detections
+            - generic [ref=f226e66]: "5"
+          - generic [ref=f226e67]:
+            - generic [ref=f226e68]: Peak radiative power
+            - generic [ref=f226e69]: 11 MW
+          - generic [ref=f226e70]:
+            - generic [ref=f226e71]: Sources
+            - generic [ref=f226e72]: FCI
+      - complementary [ref=f226e73]
+  - contentinfo [ref=f226e74]:
+    - generic [ref=f226e75]:
+      - generic [ref=f226e76]: Nadhir
+      - link "About" [ref=f226e77] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f226e78] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f226e79] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f226e80] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f226e81] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f226e82] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f226e83]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

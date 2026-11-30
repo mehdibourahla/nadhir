@@ -1,0 +1,89 @@
+- generic [ref=f281e2]:
+  - banner [ref=f281e3]:
+    - generic [ref=f281e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f281e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f281e7]: Nadhir
+        - generic [ref=f281e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f281e9]:
+        - link "Live map" [ref=f281e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f281e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f281e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f281e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f281e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f281e15] [cursor=pointer]:
+          - /url: /contribute
+        - link "Admin" [ref=f281e16] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=f281e17]:
+        - 'button "Language: English" [ref=f281e18]': EN
+        - button "Area alerts" [ref=f281e19]
+        - 'button "Theme: light. Switch to dark" [ref=f281e23]'
+        - button "Account menu for local-admin" [ref=f281e30]:
+          - generic [aria-hidden] [ref=f281e31]: L
+          - generic [ref=f281e32]: local-admin
+  - main [ref=f281e35]:
+    - generic [ref=f281e36]:
+      - region "Hazards and warnings around you" [ref=f281e37]:
+        - region "Live map" [ref=f281e38]:
+          - generic [ref=f281e39]:
+            - region "Map" [ref=f281e40]
+            - generic:
+              - generic [ref=f281e41]:
+                - button "Zoom in" [ref=f281e42] [cursor=pointer]
+                - button "Zoom out" [ref=f281e44] [cursor=pointer]
+              - group [ref=f281e46]:
+                - generic "Toggle attribution" [ref=f281e47] [cursor=pointer]
+                - generic [ref=f281e48]:
+                  - text: ©
+                  - link "CARTO" [ref=f281e49] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f281e50] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f281e51]:
+        - button "Use my location" [ref=f281e52]
+        - button "Filters" [ref=f281e55]
+        - button "Weather forecast" [ref=f281e60]
+        - button "Help" [ref=f281e66]
+      - region "List" [ref=f281e69]:
+        - generic [ref=f281e70]:
+          - button "Back" [active] [ref=f281e121]
+          - generic [ref=f281e71]:
+            - heading "Filters" [level=1] [ref=f281e124]
+            - paragraph [ref=f281e73]: Around you
+          - button "Collapse list" [ref=f281e82]
+        - generic [ref=f281e86]:
+          - generic [ref=f281e125]:
+            - generic [ref=f281e126]:
+              - button "All" [pressed] [ref=f281e127]
+              - button "Fire" [ref=f281e131]
+              - button "Weather" [ref=f281e134]
+              - button "Road" [ref=f281e138]
+              - button "Earthquake" [ref=f281e143]
+              - button "Other" [ref=f281e146]
+            - generic [ref=f281e149]:
+              - checkbox "Include unverified observations" [ref=f281e150]
+              - text: Include unverified observations
+            - generic [ref=f281e151]:
+              - checkbox "Include ended and historical situations" [ref=f281e152]
+              - text: Include ended and historical situations
+            - generic [ref=f281e153]:
+              - checkbox "Lightning (last 10 minutes)" [ref=f281e154]
+              - text: Lightning (last 10 minutes)
+            - generic [ref=f281e155]:
+              - paragraph [ref=f281e156]: Satellite observations, not official confirmation
+              - paragraph [ref=f281e157]: "Red: official source · Orange: probable fire, corroborating evidence · Grey: single source, unverified"
+              - paragraph [ref=f281e158]: "Yellow, orange or red tint: ONM warning level over the wilaya; hatching: period still to come"
+              - paragraph [ref=f281e159]: Incidents attributed to an official source
+              - paragraph [ref=f281e160]: Official ONM warnings for the indicated area
+              - paragraph [ref=f281e161]: Lightning shows where EUMETSAT's MTG Lightning Imager saw flashes in its latest 10-minute window, a few minutes behind real time. It is an observation, not a warning.
+              - paragraph [ref=f281e162]: Citizen reports, not independently verified
+              - paragraph [ref=f281e163]: Information from Info Trafic Algérie, analysed by Nadhir with AI and human review when needed. This is not an official warning or emergency instruction.
+          - button "Some sources are delayed or unavailable" [ref=f281e117]

@@ -1,0 +1,4 @@
+[     123ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ http://localhost:5199/en:0
+[    1957ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:5199/node_modules/.vite/deps/@supabase_ssr.js?v=3d79b2cc:0
+[    1958ms] Failed to fetch dynamically imported module: http://localhost:5199/node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx
+[    1959ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:5199/node_modules/.vite/deps/@supabase_supabase-js.js?v=7954cdbd:0

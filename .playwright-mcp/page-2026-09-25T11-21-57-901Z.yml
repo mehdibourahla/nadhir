@@ -1,0 +1,209 @@
+- generic [ref=f217e2]:
+  - banner [ref=f217e3]:
+    - generic [ref=f217e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f217e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f217e7]: Nadhir
+        - generic [ref=f217e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f217e9]:
+        - link "Live map" [ref=f217e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f217e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f217e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f217e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f217e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f217e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f217e16]:
+        - 'button "Language: English" [ref=f217e17]': EN
+        - button "Area alerts" [ref=f217e18]
+        - 'button "Theme: dark — switch to follow your device" [ref=f217e22]'
+        - link "Sign in" [ref=f217e60] [cursor=pointer]:
+          - /url: /auth?returnTo=%2Fzones
+  - main [ref=f217e29]:
+    - generic [ref=f217e30]:
+      - heading "Hazard forecast" [level=1] [ref=f217e31]
+      - combobox "Commune" [active] [ref=f217e61] [cursor=pointer]:
+        - generic [ref=f217e62]: Oran, Oran
+      - generic [ref=f217e35]:
+        - heading "Oran, Oran" [level=2] [ref=f217e101]
+        - table [ref=f217e103]:
+          - caption [ref=f217e104]: Next six days for Oran, Oran
+          - rowgroup [ref=f217e105]:
+            - row [ref=f217e106]:
+              - cell [ref=f217e107]
+              - columnheader "Today" [ref=f217e108]
+              - columnheader "Tomorrow" [ref=f217e109]
+              - columnheader "27 Sun" [ref=f217e110]
+              - columnheader "28 Mon" [ref=f217e111]
+              - columnheader "29 Tue" [ref=f217e112]
+              - columnheader "30 Wed" [ref=f217e113]
+          - rowgroup [ref=f217e114]:
+            - row [ref=f217e115]:
+              - rowheader "ONM warnings" [ref=f217e116]
+              - cell "No warning" [ref=f217e117]
+              - cell "No warning" [ref=f217e118]
+              - cell "Not issued yet" [ref=f217e119]
+              - cell "Not issued yet" [ref=f217e120]
+              - cell "Not issued yet" [ref=f217e121]
+              - cell "Not issued yet" [ref=f217e122]
+            - row [ref=f217e123]:
+              - rowheader "Fire danger" [ref=f217e124]
+              - cell "5 Extreme" [ref=f217e125]:
+                - generic [ref=f217e126]:
+                  - generic [ref=f217e129]: "5"
+                  - generic [ref=f217e130]: Extreme
+              - cell "5 Extreme" [ref=f217e131]:
+                - generic [ref=f217e132]:
+                  - generic [ref=f217e135]: "5"
+                  - generic [ref=f217e136]: Extreme
+              - cell "5 Extreme" [ref=f217e137]:
+                - generic [ref=f217e138]:
+                  - generic [ref=f217e141]: "5"
+                  - generic [ref=f217e142]: Extreme
+              - cell "5 Extreme" [ref=f217e143]:
+                - generic [ref=f217e144]:
+                  - generic [ref=f217e147]: "5"
+                  - generic [ref=f217e148]: Extreme
+              - cell "5 Extreme" [ref=f217e149]:
+                - generic [ref=f217e150]:
+                  - generic [ref=f217e153]: "5"
+                  - generic [ref=f217e154]: Extreme
+              - cell "5 Extreme" [ref=f217e155]:
+                - generic [ref=f217e156]:
+                  - generic [ref=f217e159]: "5"
+                  - generic [ref=f217e160]: Extreme
+            - row [ref=f217e161]:
+              - rowheader "Weather at noon" [ref=f217e162]
+              - cell "30°C Wind 12 km/h Rain 0 mm" [ref=f217e163]:
+                - generic [ref=f217e164]:
+                  - generic [ref=f217e165]: 30°C
+                  - generic [ref=f217e166]: Wind 12 km/h
+                  - generic [ref=f217e167]: Rain 0 mm
+              - cell "31°C Wind 15 km/h Rain 0 mm" [ref=f217e168]:
+                - generic [ref=f217e169]:
+                  - generic [ref=f217e170]: 31°C
+                  - generic [ref=f217e171]: Wind 15 km/h
+                  - generic [ref=f217e172]: Rain 0 mm
+              - cell "32°C Wind 18 km/h Rain 0 mm" [ref=f217e173]:
+                - generic [ref=f217e174]:
+                  - generic [ref=f217e175]: 32°C
+                  - generic [ref=f217e176]: Wind 18 km/h
+                  - generic [ref=f217e177]: Rain 0 mm
+              - cell "33°C Wind 21 km/h Rain 4.2 mm" [ref=f217e178]:
+                - generic [ref=f217e179]:
+                  - generic [ref=f217e180]: 33°C
+                  - generic [ref=f217e181]: Wind 21 km/h
+                  - generic [ref=f217e182]: Rain 4.2 mm
+              - cell "34°C Wind 24 km/h Rain 0 mm" [ref=f217e183]:
+                - generic [ref=f217e184]:
+                  - generic [ref=f217e185]: 34°C
+                  - generic [ref=f217e186]: Wind 24 km/h
+                  - generic [ref=f217e187]: Rain 0 mm
+              - cell "35°C Wind 27 km/h Rain 0 mm" [ref=f217e188]:
+                - generic [ref=f217e189]:
+                  - generic [ref=f217e190]: 35°C
+                  - generic [ref=f217e191]: Wind 27 km/h
+                  - generic [ref=f217e192]: Rain 0 mm
+            - row [ref=f217e193]:
+              - 'rowheader "Air: dust and smoke" [ref=f217e194]'
+              - cell "Low from PM2.5" [ref=f217e195]:
+                - generic [ref=f217e196]:
+                  - text: Low
+                  - generic [ref=f217e197]: from PM2.5
+              - cell "Low from PM2.5" [ref=f217e198]:
+                - generic [ref=f217e199]:
+                  - text: Low
+                  - generic [ref=f217e200]: from PM2.5
+              - cell "Low from PM2.5" [ref=f217e201]:
+                - generic [ref=f217e202]:
+                  - text: Low
+                  - generic [ref=f217e203]: from PM2.5
+              - cell "Elevated from PM2.5" [ref=f217e204]:
+                - generic [ref=f217e205]:
+                  - text: Elevated
+                  - generic [ref=f217e206]: from PM2.5
+              - cell "Elevated from PM2.5" [ref=f217e207]:
+                - generic [ref=f217e208]:
+                  - text: Elevated
+                  - generic [ref=f217e209]: from PM2.5
+              - cell "Beyond the model's range" [ref=f217e210]
+        - paragraph [ref=f217e211]: ONM issues warnings about a day ahead, so later days stay open. Weather is the model value at noon. Air is the 24-hour average from the CAMS model, compared with WHO guidelines.
+        - generic [ref=f217e212]:
+          - generic [ref=f217e213]:
+            - heading "Fire danger today" [level=3] [ref=f217e214]
+            - generic [ref=f217e215]:
+              - generic [ref=f217e216]: Danger scale
+              - list [ref=f217e217]:
+                - listitem [ref=f217e218]:
+                  - generic [ref=f217e220]: "1"
+                  - generic [ref=f217e221]: Low
+                - listitem [ref=f217e222]:
+                  - generic [ref=f217e224]: "2"
+                  - generic [ref=f217e225]: Moderate
+                - listitem [ref=f217e226]:
+                  - generic [ref=f217e228]: "3"
+                  - generic [ref=f217e229]: High
+                - listitem [ref=f217e230]:
+                  - generic [ref=f217e232]: "4"
+                  - generic [ref=f217e233]: Very high
+                - listitem [ref=f217e234]:
+                  - generic [ref=f217e236]: "5"
+                  - generic [ref=f217e237]: Extreme
+          - generic [ref=f217e238]:
+            - generic [ref=f217e239]:
+              - generic [ref=f217e240]: "46"
+              - generic [ref=f217e241]: Extreme
+              - generic [ref=f217e245]: FWI
+            - 'img "Danger level: 5/5, Extreme" [ref=f217e246]'
+            - paragraph [ref=f217e249]: higher FWI than 92% of years on this date
+            - paragraph [ref=f217e250]: Extreme. Any spark can become an uncontrollable fire. Stay reachable, keep documents and water ready, follow Civil Protection instructions.
+          - paragraph [ref=f217e251]: "No usable EFFIS comparison right now: the European product is fetched daily and refused when its run fails our quality checks."
+        - group [ref=f217e252]:
+          - generic "Hour by hour, next 48 hours" [ref=f217e253] [cursor=pointer]
+      - region [ref=f217e42]:
+        - heading "Where it is worst across Algeria" [level=2] [ref=f217e43]
+        - paragraph [ref=f217e44]: "Today and tomorrow: every ONM warning, and fire danger from High upward."
+        - list [ref=f217e66]:
+          - listitem [ref=f217e67]:
+            - button "Oran Fire danger Extreme" [ref=f217e68]:
+              - generic [aria-hidden] [ref=f217e69]: "5"
+              - generic [ref=f217e70]: Oran
+              - generic [ref=f217e71]: Fire danger Extreme
+          - listitem [ref=f217e73]:
+            - button "Tizi Ouzou Fire danger Very high" [ref=f217e74]:
+              - generic [aria-hidden] [ref=f217e75]: "4"
+              - generic [ref=f217e76]: Tizi Ouzou
+              - generic [ref=f217e77]: Fire danger Very high
+          - listitem [ref=f217e79]:
+            - 'button "Ouargla Moderate: Rain Fire danger High" [ref=f217e80]':
+              - generic [aria-hidden] [ref=f217e81]: "3"
+              - generic [ref=f217e82]: Ouargla
+              - generic [ref=f217e83]:
+                - generic [ref=f217e84]: "Moderate: Rain"
+                - generic [ref=f217e85]: Fire danger High
+          - listitem [ref=f217e86]:
+            - 'button "Blida Severe: Storms" [ref=f217e87]':
+              - generic [aria-hidden] [ref=f217e88]: "3"
+              - generic [ref=f217e89]: Blida
+              - generic [ref=f217e90]: "Severe: Storms"
+  - contentinfo [ref=f217e50]:
+    - generic [ref=f217e51]:
+      - generic [ref=f217e52]: Nadhir
+      - link "About" [ref=f217e53] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f217e54] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f217e55] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f217e56] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f217e57] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f217e58] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f217e59]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

@@ -1,0 +1,67 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "نذير الأخطار المحلية والتنبيهات في الجزائر" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: نذير
+        - generic [ref=e8]: الأخطار المحلية والتنبيهات في الجزائر
+      - navigation "الخريطة المباشرة" [ref=e9]:
+        - link "الخريطة المباشرة" [ref=e10] [cursor=pointer]:
+          - /url: /
+        - link "التوقعات" [ref=e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "الأرشيف" [ref=e12] [cursor=pointer]:
+          - /url: /history
+        - link "المصادر" [ref=e13] [cursor=pointer]:
+          - /url: /status
+        - link "حول" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "المساهمة" [ref=e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=e16]:
+        - group "اللغة" [ref=e17]:
+          - button "العربية" [ref=e18]
+          - button "Français" [ref=e19]
+          - button "English" [ref=e20]
+        - button "تنبيهات منطقتك" [ref=e21]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=e25]'
+        - status [ref=e28]:
+          - generic [ref=e31]: جارٍ التحميل
+  - main [ref=e32]:
+    - generic [ref=e33]:
+      - heading "الطقس وخطر الحرائق" [level=1] [ref=e34]
+      - region [ref=e35]:
+        - heading "توقعات الطقس · 48 ساعة" [level=2] [ref=e36]
+        - generic [ref=e37]: اختر بلدية
+        - combobox "اختر بلدية" [disabled] [ref=e38]:
+          - option "اختيار بلدية" [selected]
+        - paragraph [ref=e40]: جارٍ تحميل التوقعات…
+        - paragraph [ref=e41]: توقعات نموذج عند نقطة شبكة قرب البلدية، وليست رصدًا أو كشفًا للبرق. لا تصف الولاية بأكملها.
+        - link "Open-Meteo" [ref=e42] [cursor=pointer]:
+          - /url: https://open-meteo.com/
+      - region [ref=e43]:
+        - heading "توقع خطر الحرائق" [level=2] [ref=e44]
+        - paragraph [ref=e45]: توقع 6 أيام
+        - status [ref=e46]
+        - textbox "ابحث عن بلدية" [ref=e51]
+        - generic [ref=e52]:
+          - paragraph [ref=e53]: توقع خطر الحرائق غير متاح
+          - paragraph [ref=e54]: لم يكتمل آخر تحديث، لذلك لا يوجد توقع منشور حالياً. راجع صفحة حالة المصادر للتفاصيل.
+          - link "المصادر" [ref=e55] [cursor=pointer]:
+            - /url: /status
+  - contentinfo [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e58]: نذير
+      - link "حول" [ref=e59] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=e60] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=e61] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=e62] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=e63] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=e64] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=e65]: "المصادر: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

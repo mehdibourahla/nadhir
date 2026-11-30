@@ -1,0 +1,77 @@
+- generic [ref=f267e2]:
+  - banner [ref=f267e3]:
+    - generic [ref=f267e4]:
+      - button "Menu" [ref=f267e5]
+      - link "Nadhir" [ref=f267e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f267e10]:
+        - 'button "Language: English" [ref=f267e11]': EN
+        - button "Area alerts" [ref=f267e12]
+        - 'button "Theme: light. Switch to dark" [ref=f267e16]'
+        - button "Account menu for local-admin" [ref=f267e23]:
+          - generic [aria-hidden] [ref=f267e24]: L
+  - main [ref=f267e25]:
+    - generic [ref=f267e26]:
+      - region "Hazards and warnings around you" [ref=f267e27]:
+        - region "Live map" [ref=f267e28]:
+          - generic [ref=f267e29]:
+            - region "Map" [ref=f267e30]
+            - generic:
+              - generic [ref=f267e31]:
+                - button "Zoom in" [ref=f267e32] [cursor=pointer]
+                - button "Zoom out" [ref=f267e34] [cursor=pointer]
+              - group [ref=f267e36]:
+                - generic "Toggle attribution" [ref=f267e37] [cursor=pointer]
+                - generic [ref=f267e38]:
+                  - text: ©
+                  - link "CARTO" [ref=f267e39] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f267e40] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f267e41]:
+        - button "Use my location" [ref=f267e42]
+        - button "Filters" [ref=f267e45]
+        - button "Weather forecast" [ref=f267e50]
+        - button "Help" [ref=f267e56]
+      - button "Search a commune or wilaya" [ref=f267e59]
+      - region "List" [ref=f267e63]:
+        - button "Collapse list" [expanded] [active] [ref=f267e64]
+        - generic [ref=f267e66]:
+          - generic [ref=f267e67]:
+            - heading "Across Algeria" [level=1] [ref=f267e68]
+            - paragraph [ref=f267e69]: "Reports: 1"
+          - link "Report" [ref=f267e70] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=f267e74]
+        - generic [ref=f267e78]:
+          - generic [ref=f267e79]:
+            - searchbox "Search a commune or wilaya" [ref=f267e81]
+            - generic "Filters" [ref=f267e82]:
+              - button "All" [ref=f267e83]
+              - button "Fire" [ref=f267e87]
+              - button "Weather" [ref=f267e90]
+              - button "Road" [ref=f267e94]
+              - button "Earthquake" [pressed] [ref=f267e99]
+              - button "Other" [ref=f267e102]
+          - generic [ref=f267e107]:
+            - heading "Media, observations and citizen reports" [level=2] [ref=f267e108]
+            - button "Seismic network Earthquake M4.3 · near Tizi Ouzou Recorded by EMSC (CRAAG) near Tizi Ouzou 1 hour ago" [ref=f267e110]:
+              - generic [ref=f267e115]:
+                - generic [ref=f267e116]: Seismic network
+                - generic [ref=f267e117]: Earthquake M4.3 · near Tizi Ouzou
+                - generic [ref=f267e118]: Recorded by EMSC (CRAAG)
+              - generic [ref=f267e119]:
+                - generic [ref=f267e120]: near Tizi Ouzou
+                - time [ref=f267e121]: 1 hour ago
+          - button "Some sources are delayed or unavailable" [ref=f267e122]
+  - navigation "Live map" [ref=f267e126]:
+    - link "Live map" [ref=f267e127] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f267e131] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f267e134] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f267e138] [cursor=pointer]:
+      - /url: /settings

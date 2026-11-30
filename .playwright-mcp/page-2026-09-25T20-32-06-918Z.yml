@@ -1,0 +1,49 @@
+- generic [ref=f279e2]:
+  - banner [ref=f279e3]:
+    - generic [ref=f279e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f279e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f279e7]: Nadhir
+        - generic [ref=f279e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f279e9]:
+        - link "Live map" [ref=f279e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f279e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f279e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f279e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f279e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f279e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f279e16]:
+        - 'button "Language: English" [ref=f279e17]': EN
+        - button "Area alerts" [ref=f279e18]
+        - 'button "Theme: follows your device. Switch to light" [ref=f279e22]'
+        - status [ref=f279e25]:
+          - generic [ref=f279e28]: Loading
+  - main [ref=f279e29]:
+    - generic [ref=f279e31]:
+      - heading "404" [level=1] [ref=f279e32]
+      - heading "Page not found" [level=2] [ref=f279e33]
+      - paragraph [ref=f279e34]: The page you're looking for doesn't exist or has been moved.
+      - link "Go home" [ref=f279e36] [cursor=pointer]:
+        - /url: /
+  - contentinfo [ref=f279e37]:
+    - generic [ref=f279e38]:
+      - generic [ref=f279e39]: Nadhir
+      - link "About" [ref=f279e40] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f279e41] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f279e42] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f279e43] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f279e44] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f279e45] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f279e46]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

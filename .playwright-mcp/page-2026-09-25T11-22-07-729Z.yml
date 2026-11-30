@@ -1,0 +1,53 @@
+- generic [ref=f218e2]:
+  - banner [ref=f218e3]:
+    - generic [ref=f218e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f218e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f218e7]: Nadhir
+        - generic [ref=f218e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f218e9]:
+        - link "Live map" [ref=f218e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f218e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f218e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f218e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f218e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f218e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f218e16]:
+        - 'button "Language: English" [ref=f218e17]': EN
+        - button "Area alerts" [ref=f218e18]
+        - 'button "Theme: follows your device — switch to light" [ref=f218e22]'
+        - status [ref=f218e25]:
+          - generic [ref=f218e28]: Loading
+  - main [ref=f218e29]:
+    - generic [ref=f218e30]:
+      - heading "Hazard forecast" [level=1] [ref=f218e31]
+      - status [ref=f218e33]
+      - generic [ref=f218e35]:
+        - heading "Choose a commune" [level=2] [ref=f218e36]
+        - status [ref=f218e37]
+      - region [ref=f218e42]:
+        - heading "Where it is worst across Algeria" [level=2] [ref=f218e43]
+        - paragraph [ref=f218e44]: "Today and tomorrow: every ONM warning, and fire danger from High upward."
+        - status [ref=f218e45]
+  - contentinfo [ref=f218e50]:
+    - generic [ref=f218e51]:
+      - generic [ref=f218e52]: Nadhir
+      - link "About" [ref=f218e53] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f218e54] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f218e55] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f218e56] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f218e57] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f218e58] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f218e59]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

@@ -1,0 +1,85 @@
+- generic [ref=f248e2]:
+  - banner [ref=f248e3]:
+    - generic [ref=f248e4]:
+      - button "Menu" [ref=f248e5]
+      - link "Nadhir" [ref=f248e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f248e10]:
+        - 'button "Language: English" [ref=f248e11]': EN
+        - button "Area alerts" [ref=f248e12]
+        - 'button "Theme: light. Switch to dark" [ref=f248e80]'
+        - button "Account menu for local-admin" [ref=f248e87]:
+          - generic [aria-hidden] [ref=f248e88]: L
+  - main [ref=f248e23]:
+    - generic [ref=f248e24]:
+      - region "Hazards and warnings around you" [ref=f248e25]:
+        - region "Live map" [ref=f248e89]:
+          - generic [ref=f248e90]:
+            - region "Map" [ref=f248e91]
+            - generic:
+              - generic [ref=f248e92]:
+                - button "Zoom in" [ref=f248e93] [cursor=pointer]
+                - button "Zoom out" [ref=f248e95] [cursor=pointer]
+              - group [ref=f248e97]:
+                - generic "Toggle attribution" [ref=f248e98] [cursor=pointer]
+                - generic [ref=f248e99]:
+                  - text: ©
+                  - link "CARTO" [ref=f248e100] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f248e101] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f248e27]:
+        - button "Use my location" [ref=f248e28]
+        - button "Filters" [ref=f248e31]
+        - button "Weather forecast" [ref=f248e36]
+        - button "Help" [ref=f248e42]
+      - button "Search a commune or wilaya" [ref=f248e45]
+      - region "List" [ref=f248e49]:
+        - button "Collapse list" [expanded] [active] [ref=f248e102]
+        - generic [ref=f248e52]:
+          - generic [ref=f248e53]:
+            - heading "Across Algeria" [level=1] [ref=f248e54]
+            - paragraph [ref=f248e55]: "Reports: 2"
+          - link "Report" [ref=f248e56] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=f248e60]
+        - generic [ref=f248e103]:
+          - generic [ref=f248e104]:
+            - searchbox "Search a commune or wilaya" [ref=f248e106]
+            - generic "Filters" [ref=f248e107]:
+              - button "All" [pressed] [ref=f248e108]
+              - button "Fire" [ref=f248e112]
+              - button "Weather" [ref=f248e115]
+              - button "Road" [ref=f248e119]
+              - button "Other" [ref=f248e124]
+          - generic [ref=f248e129]:
+            - heading "Media, observations and citizen reports" [level=2] [ref=f248e130]
+            - generic [ref=f248e131]:
+              - button "Citizen report Flooding · 36.715, 4.060 1 confirmation 36.715, 4.060 7 minutes ago" [ref=f248e132]:
+                - generic [ref=f248e138]:
+                  - generic [ref=f248e139]: Citizen report
+                  - generic [ref=f248e140]: Flooding · 36.715, 4.060
+                  - generic [ref=f248e141]: 1 confirmation
+                - generic [ref=f248e142]:
+                  - generic [ref=f248e143]: 36.715, 4.060
+                  - time [ref=f248e144]: 7 minutes ago
+              - button "Citizen report Flooding · near Tizi Ouzou No one has confirmed it yet near Tizi Ouzou 13 minutes ago" [ref=f248e145]:
+                - generic [ref=f248e151]:
+                  - generic [ref=f248e152]: Citizen report
+                  - generic [ref=f248e153]: Flooding · near Tizi Ouzou
+                  - generic [ref=f248e154]: No one has confirmed it yet
+                - generic [ref=f248e155]:
+                  - generic [ref=f248e156]: near Tizi Ouzou
+                  - time [ref=f248e157]: 13 minutes ago
+          - button "Some sources are delayed or unavailable" [ref=f248e158]
+  - navigation "Live map" [ref=f248e64]:
+    - link "Live map" [ref=f248e65] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f248e69] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f248e72] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f248e76] [cursor=pointer]:
+      - /url: /settings

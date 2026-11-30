@@ -1,0 +1,672 @@
+- generic [active] [ref=f21e1]:
+  - generic [ref=f21e2]:
+    - navigation [ref=f21e3]:
+      - link "Mobbin" [ref=f21e5] [cursor=pointer]:
+        - /url: /
+        - img "Mobbin" [ref=f21e6]
+      - link "Pricing" [ref=f21e9] [cursor=pointer]:
+        - /url: /pricing
+      - link "MCP" [ref=f21e11] [cursor=pointer]:
+        - /url: /mcp
+      - link "Log in" [ref=f21e13] [cursor=pointer]:
+        - /url: /login
+      - link "Join for free" [ref=f21e15] [cursor=pointer]:
+        - /url: /signup
+    - main [ref=f21e18]:
+      - generic [ref=f21e20]:
+        - generic [ref=f21e22]:
+          - link "Explore" [ref=f21e24] [cursor=pointer]:
+            - /url: /explore/mobile
+          - link "Mobile" [ref=f21e28] [cursor=pointer]:
+            - /url: /explore/mobile
+          - link "Flows" [ref=f21e32] [cursor=pointer]:
+            - /url: /explore/mobile/flows
+          - link "Resetting Password" [ref=f21e36] [cursor=pointer]:
+            - /url: /explore/mobile/flows/resetting-password
+        - generic [ref=f21e37]:
+          - generic [ref=f21e38]:
+            - generic [ref=f21e39]:
+              - heading "Mobile Resetting Password User Flow" [level=1] [ref=f21e40]
+              - paragraph [ref=f21e41]: Discover best mobile app designs for Resetting Password flows. Get inspired by the best apps in the world.
+            - navigation [ref=f21e42]:
+              - link "Switching Account" [ref=f21e43] [cursor=pointer]:
+                - /url: /explore/mobile/flows/switching-account
+              - link "Deleting & Deactivating Account" [ref=f21e44] [cursor=pointer]:
+                - /url: /explore/mobile/flows/deleting-deactivating-account
+              - link "Editing Profile" [ref=f21e45] [cursor=pointer]:
+                - /url: /explore/mobile/flows/editing-profile
+          - list [ref=f21e47]:
+            - listitem [ref=f21e48]:
+              - generic [ref=f21e51]:
+                - generic [ref=f21e52]:
+                  - link [ref=f21e53]:
+                    - /url: /explore/flows/7fd5ab74-f15f-44ea-9d8a-2c267d7cc317
+                  - link [ref=f21e55]:
+                    - /url: /explore/flows/7fd5ab74-f15f-44ea-9d8a-2c267d7cc317
+                    - img "Honest Greens Resetting password screen" [ref=f21e57]
+                  - link [ref=f21e59]:
+                    - /url: /explore/flows/7fd5ab74-f15f-44ea-9d8a-2c267d7cc317
+                    - img "Honest Greens Resetting password screen" [ref=f21e61]
+                  - link [ref=f21e63]:
+                    - /url: /explore/flows/7fd5ab74-f15f-44ea-9d8a-2c267d7cc317
+                    - img "Honest Greens Resetting password screen" [ref=f21e65]
+                  - link [ref=f21e67]:
+                    - /url: /explore/flows/7fd5ab74-f15f-44ea-9d8a-2c267d7cc317
+                    - img "Honest Greens Resetting password screen" [ref=f21e69]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e70]:
+                - generic [ref=f21e71]:
+                  - heading "Resetting password on Honest Greens" [level=2] [ref=f21e72]:
+                    - link "Resetting password" [ref=f21e73] [cursor=pointer]:
+                      - /url: /explore/flows/7fd5ab74-f15f-44ea-9d8a-2c267d7cc317
+                    - generic [ref=f21e74]: "on"
+                    - link "Honest Greens" [ref=f21e76] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e79]: The user flow shows a user resetting their password. They navigate from the login page to the password reset form, enter their email, and receive a confirmation to check their inbox.
+                - generic [ref=f21e80]:
+                  - link "Resetting Password" [ref=f21e81] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Login" [ref=f21e82] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Forgot Password" [ref=f21e83] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+            - listitem [ref=f21e84]:
+              - generic [ref=f21e87]:
+                - generic [ref=f21e88]:
+                  - link [ref=f21e89]:
+                    - /url: /explore/flows/7f9217e3-4545-4774-ac11-0e90f9c4b930
+                  - link [ref=f21e91]:
+                    - /url: /explore/flows/7f9217e3-4545-4774-ac11-0e90f9c4b930
+                    - img "DAZN Resetting password screen" [ref=f21e93]
+                  - link [ref=f21e95]:
+                    - /url: /explore/flows/7f9217e3-4545-4774-ac11-0e90f9c4b930
+                    - img "DAZN Resetting password screen" [ref=f21e97]
+                  - link [ref=f21e99]:
+                    - /url: /explore/flows/7f9217e3-4545-4774-ac11-0e90f9c4b930
+                    - img "DAZN Resetting password screen" [ref=f21e101]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e102]:
+                - generic [ref=f21e103]:
+                  - heading "Resetting password on DAZN" [level=2] [ref=f21e104]:
+                    - link "Resetting password" [ref=f21e105] [cursor=pointer]:
+                      - /url: /explore/flows/7f9217e3-4545-4774-ac11-0e90f9c4b930
+                    - generic [ref=f21e106]: "on"
+                    - link "DAZN" [ref=f21e108] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e111]: The user initiates a password reset flow from the login screen. A confirmation message appears after the reset link is sent.
+                - generic [ref=f21e112]:
+                  - link "Resetting Password" [ref=f21e113] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Forgot Password" [ref=f21e114] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+                  - link "Verification" [ref=f21e115] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+            - listitem [ref=f21e116]:
+              - generic [ref=f21e119]:
+                - generic [ref=f21e120]:
+                  - link [ref=f21e121]:
+                    - /url: /explore/flows/2e08dfda-087d-4443-be59-969e048cfe93
+                  - link [ref=f21e123]:
+                    - /url: /explore/flows/2e08dfda-087d-4443-be59-969e048cfe93
+                    - img "MyDyson Resetting password screen" [ref=f21e125]
+                  - link [ref=f21e127]:
+                    - /url: /explore/flows/2e08dfda-087d-4443-be59-969e048cfe93
+                    - img "MyDyson Resetting password screen" [ref=f21e129]
+                  - link [ref=f21e131]:
+                    - /url: /explore/flows/2e08dfda-087d-4443-be59-969e048cfe93
+                    - img "MyDyson Resetting password screen" [ref=f21e133]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e134]:
+                - generic [ref=f21e135]:
+                  - heading "Resetting password on MyDyson" [level=2] [ref=f21e136]:
+                    - link "Resetting password" [ref=f21e137] [cursor=pointer]:
+                      - /url: /explore/flows/2e08dfda-087d-4443-be59-969e048cfe93
+                    - generic [ref=f21e138]: "on"
+                    - link "MyDyson" [ref=f21e140] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e143]: The user initiates a password reset flow from the login screen. They confirm their email and receive a confirmation that a reset email has been sent.
+                - generic [ref=f21e144]:
+                  - link "Resetting Password" [ref=f21e145] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Forgot Password" [ref=f21e146] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+            - listitem [ref=f21e147]:
+              - generic [ref=f21e150]:
+                - generic [ref=f21e151]:
+                  - link [ref=f21e152]:
+                    - /url: /explore/flows/3594824a-1c44-4ffc-ac77-c2d3cb8cb8db
+                  - link [ref=f21e154]:
+                    - /url: /explore/flows/3594824a-1c44-4ffc-ac77-c2d3cb8cb8db
+                    - img "DoorDash Changing password screen" [ref=f21e156]
+                  - link [ref=f21e158]:
+                    - /url: /explore/flows/3594824a-1c44-4ffc-ac77-c2d3cb8cb8db
+                    - img "DoorDash Changing password screen" [ref=f21e160]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e161]:
+                - generic [ref=f21e162]:
+                  - heading "Changing password on DoorDash" [level=2] [ref=f21e163]:
+                    - link "Changing password" [ref=f21e164] [cursor=pointer]:
+                      - /url: /explore/flows/3594824a-1c44-4ffc-ac77-c2d3cb8cb8db
+                    - generic [ref=f21e165]: "on"
+                    - link "DoorDash" [ref=f21e167] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e170]: The user flow shows the process of changing a password. The user fills out a form and receives a confirmation message.
+                - generic [ref=f21e171]:
+                  - link "Resetting Password" [ref=f21e172] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Other Action" [ref=f21e173] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/other-action
+                  - link "Acknowledgement & Success" [ref=f21e174] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/acknowledgement-success
+                  - link "Text Field" [ref=f21e175] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/text-field
+                  - link "Button" [ref=f21e176] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/button
+                  - link "Toast" [ref=f21e177] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/toast
+            - listitem [ref=f21e178]:
+              - generic [ref=f21e181]:
+                - generic [ref=f21e182]:
+                  - link [ref=f21e183]:
+                    - /url: /explore/flows/74304818-cf3b-4989-8d11-b79084a69c2a
+                  - link [ref=f21e185]:
+                    - /url: /explore/flows/74304818-cf3b-4989-8d11-b79084a69c2a
+                    - img "Headway Resetting password screen" [ref=f21e187]
+                  - link [ref=f21e189]:
+                    - /url: /explore/flows/74304818-cf3b-4989-8d11-b79084a69c2a
+                    - img "Headway Resetting password screen" [ref=f21e191]
+                  - link [ref=f21e193]:
+                    - /url: /explore/flows/74304818-cf3b-4989-8d11-b79084a69c2a
+                    - img "Headway Resetting password screen" [ref=f21e195]
+                  - link [ref=f21e197]:
+                    - /url: /explore/flows/74304818-cf3b-4989-8d11-b79084a69c2a
+                    - img "Headway Resetting password screen" [ref=f21e199]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e200]:
+                - generic [ref=f21e201]:
+                  - heading "Resetting password on Headway" [level=2] [ref=f21e202]:
+                    - link "Resetting password" [ref=f21e203] [cursor=pointer]:
+                      - /url: /explore/flows/74304818-cf3b-4989-8d11-b79084a69c2a
+                    - generic [ref=f21e204]: "on"
+                    - link "Headway" [ref=f21e206] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e209]: The user initiates a password reset flow from the login screen, enters their email, and receives a confirmation that a reset link has been sent.
+                - generic [ref=f21e210]:
+                  - link "Resetting Password" [ref=f21e211] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Forgot Password" [ref=f21e212] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+            - listitem [ref=f21e213]:
+              - generic [ref=f21e216]:
+                - generic [ref=f21e217]:
+                  - link [ref=f21e218]:
+                    - /url: /explore/flows/14eda7c0-a043-4833-b74c-197944cc35dd
+                  - link [ref=f21e220]:
+                    - /url: /explore/flows/14eda7c0-a043-4833-b74c-197944cc35dd
+                    - img "Hims Resetting password screen" [ref=f21e222]
+                  - link [ref=f21e224]:
+                    - /url: /explore/flows/14eda7c0-a043-4833-b74c-197944cc35dd
+                    - img "Hims Resetting password screen" [ref=f21e226]
+                  - link [ref=f21e228]:
+                    - /url: /explore/flows/14eda7c0-a043-4833-b74c-197944cc35dd
+                    - img "Hims Resetting password screen" [ref=f21e230]
+                  - link [ref=f21e232]:
+                    - /url: /explore/flows/14eda7c0-a043-4833-b74c-197944cc35dd
+                    - img "Hims Resetting password screen" [ref=f21e234]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e235]:
+                - generic [ref=f21e236]:
+                  - heading "Resetting password on Hims" [level=2] [ref=f21e237]:
+                    - link "Resetting password" [ref=f21e238] [cursor=pointer]:
+                      - /url: /explore/flows/14eda7c0-a043-4833-b74c-197944cc35dd
+                    - generic [ref=f21e239]: "on"
+                    - link "Hims" [ref=f21e241] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e244]: The user initiates a password reset by entering their email. They are then prompted to check their email for further instructions.
+                - generic [ref=f21e245]:
+                  - link "Resetting Password" [ref=f21e246] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Forgot Password" [ref=f21e247] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+            - listitem [ref=f21e248]:
+              - generic [ref=f21e251]:
+                - generic [ref=f21e252]:
+                  - link [ref=f21e253]:
+                    - /url: /explore/flows/5a56460e-84bc-427c-a02e-e1234968824d
+                  - link [ref=f21e255]:
+                    - /url: /explore/flows/5a56460e-84bc-427c-a02e-e1234968824d
+                    - img "Vivid Changing password screen" [ref=f21e257]
+                  - link [ref=f21e259]:
+                    - /url: /explore/flows/5a56460e-84bc-427c-a02e-e1234968824d
+                    - img "Vivid Changing password screen" [ref=f21e261]
+                  - link [ref=f21e263]:
+                    - /url: /explore/flows/5a56460e-84bc-427c-a02e-e1234968824d
+                    - img "Vivid Changing password screen" [ref=f21e265]
+                  - link [ref=f21e267]:
+                    - /url: /explore/flows/5a56460e-84bc-427c-a02e-e1234968824d
+                    - img "Vivid Changing password screen" [ref=f21e269]
+                  - link [ref=f21e271]:
+                    - /url: /explore/flows/5a56460e-84bc-427c-a02e-e1234968824d
+                    - img "Vivid Changing password screen" [ref=f21e273]
+                  - link [ref=f21e275]:
+                    - /url: /explore/flows/5a56460e-84bc-427c-a02e-e1234968824d
+                    - img "Vivid Changing password screen" [ref=f21e277]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e278]:
+                - generic [ref=f21e279]:
+                  - heading "Changing password on Vivid" [level=2] [ref=f21e280]:
+                    - link "Changing password" [ref=f21e281] [cursor=pointer]:
+                      - /url: /explore/flows/5a56460e-84bc-427c-a02e-e1234968824d
+                    - generic [ref=f21e282]: "on"
+                    - link "Vivid" [ref=f21e284] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e287]: The user attempts to change their password, but enters an incorrect passcode. The flow ends by returning to the app settings with a success indicator.
+                - generic [ref=f21e288]:
+                  - link "Resetting Password" [ref=f21e289] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Settings & Preferences" [ref=f21e290] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/settings-preferences
+                  - link "Verification" [ref=f21e291] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+                  - link "Switch" [ref=f21e292] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/switch
+                  - link "Text Field" [ref=f21e293] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/text-field
+            - listitem [ref=f21e294]:
+              - generic [ref=f21e297]:
+                - generic [ref=f21e298]:
+                  - link [ref=f21e299]:
+                    - /url: /explore/flows/0f8da221-a4c2-4d9e-a86c-083ceb5032e7
+                  - link [ref=f21e301]:
+                    - /url: /explore/flows/0f8da221-a4c2-4d9e-a86c-083ceb5032e7
+                    - img "SSENSE Resetting password screen" [ref=f21e303]
+                  - link [ref=f21e305]:
+                    - /url: /explore/flows/0f8da221-a4c2-4d9e-a86c-083ceb5032e7
+                    - img "SSENSE Resetting password screen" [ref=f21e307]
+                  - link [ref=f21e309]:
+                    - /url: /explore/flows/0f8da221-a4c2-4d9e-a86c-083ceb5032e7
+                    - img "SSENSE Resetting password screen" [ref=f21e311]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e312]:
+                - generic [ref=f21e313]:
+                  - heading "Resetting password on SSENSE" [level=2] [ref=f21e314]:
+                    - link "Resetting password" [ref=f21e315] [cursor=pointer]:
+                      - /url: /explore/flows/0f8da221-a4c2-4d9e-a86c-083ceb5032e7
+                    - generic [ref=f21e316]: "on"
+                    - link "SSENSE" [ref=f21e318] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e321]: The user requests a password reset link by entering their email address. A confirmation message is then displayed.
+                - generic [ref=f21e322]:
+                  - link "Resetting Password" [ref=f21e323] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Forgot Password" [ref=f21e324] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+            - listitem [ref=f21e325]:
+              - generic [ref=f21e328]:
+                - generic [ref=f21e329]:
+                  - link [ref=f21e330]:
+                    - /url: /explore/flows/54b64ca9-d200-44a2-a28b-4473ad6a6241
+                  - link [ref=f21e332]:
+                    - /url: /explore/flows/54b64ca9-d200-44a2-a28b-4473ad6a6241
+                    - img "TradingView Resetting password screen" [ref=f21e334]
+                  - link [ref=f21e336]:
+                    - /url: /explore/flows/54b64ca9-d200-44a2-a28b-4473ad6a6241
+                    - img "TradingView Resetting password screen" [ref=f21e338]
+                  - link [ref=f21e340]:
+                    - /url: /explore/flows/54b64ca9-d200-44a2-a28b-4473ad6a6241
+                    - img "TradingView Resetting password screen" [ref=f21e342]
+                  - link [ref=f21e344]:
+                    - /url: /explore/flows/54b64ca9-d200-44a2-a28b-4473ad6a6241
+                    - img "TradingView Resetting password screen" [ref=f21e346]
+                  - link [ref=f21e348]:
+                    - /url: /explore/flows/54b64ca9-d200-44a2-a28b-4473ad6a6241
+                    - img "TradingView Resetting password screen" [ref=f21e350]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e351]:
+                - generic [ref=f21e352]:
+                  - heading "Resetting password on TradingView" [level=2] [ref=f21e353]:
+                    - link "Resetting password" [ref=f21e354] [cursor=pointer]:
+                      - /url: /explore/flows/54b64ca9-d200-44a2-a28b-4473ad6a6241
+                    - generic [ref=f21e355]: "on"
+                    - link "TradingView" [ref=f21e357] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e360]: The user initiates a password reset flow from the sign-in page, verifies their account, and requests a password reset link via email.
+                - generic [ref=f21e361]:
+                  - link "Resetting Password" [ref=f21e362] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Login" [ref=f21e363] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Forgot Password" [ref=f21e364] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+            - listitem [ref=f21e365]:
+              - generic [ref=f21e368]:
+                - generic [ref=f21e369]:
+                  - link [ref=f21e370]:
+                    - /url: /explore/flows/f14ae269-4e14-42b5-8eac-3a6fbb517444
+                  - link [ref=f21e372]:
+                    - /url: /explore/flows/f14ae269-4e14-42b5-8eac-3a6fbb517444
+                    - img "Paired Resetting password screen" [ref=f21e374]
+                  - link [ref=f21e376]:
+                    - /url: /explore/flows/f14ae269-4e14-42b5-8eac-3a6fbb517444
+                    - img "Paired Resetting password screen" [ref=f21e378]
+                  - link [ref=f21e380]:
+                    - /url: /explore/flows/f14ae269-4e14-42b5-8eac-3a6fbb517444
+                    - img "Paired Resetting password screen" [ref=f21e382]
+                  - link [ref=f21e384]:
+                    - /url: /explore/flows/f14ae269-4e14-42b5-8eac-3a6fbb517444
+                    - img "Paired Resetting password screen" [ref=f21e386]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e387]:
+                - generic [ref=f21e388]:
+                  - heading "Resetting password on Paired" [level=2] [ref=f21e389]:
+                    - link "Resetting password" [ref=f21e390] [cursor=pointer]:
+                      - /url: /explore/flows/f14ae269-4e14-42b5-8eac-3a6fbb517444
+                    - generic [ref=f21e391]: "on"
+                    - link "Paired" [ref=f21e393] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e396]: The user requests a password reset by entering their email. A confirmation message then appears on the login screen.
+                - generic [ref=f21e397]:
+                  - link "Resetting Password" [ref=f21e398] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Verifying" [ref=f21e399] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/verifying
+                  - link "Forgot Password" [ref=f21e400] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+                  - link "Verification" [ref=f21e401] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+            - listitem [ref=f21e402]:
+              - generic [ref=f21e405]:
+                - generic [ref=f21e406]:
+                  - link [ref=f21e407]:
+                    - /url: /explore/flows/b92f8ed3-f854-4d5f-9903-472040cd9655
+                  - link [ref=f21e409]:
+                    - /url: /explore/flows/b92f8ed3-f854-4d5f-9903-472040cd9655
+                    - img "MyFitnessPal Forgot password screen" [ref=f21e411]
+                  - link [ref=f21e413]:
+                    - /url: /explore/flows/b92f8ed3-f854-4d5f-9903-472040cd9655
+                    - img "MyFitnessPal Forgot password screen" [ref=f21e415]
+                  - link [ref=f21e417]:
+                    - /url: /explore/flows/b92f8ed3-f854-4d5f-9903-472040cd9655
+                    - img "MyFitnessPal Forgot password screen" [ref=f21e419]
+                  - link [ref=f21e421]:
+                    - /url: /explore/flows/b92f8ed3-f854-4d5f-9903-472040cd9655
+                    - img "MyFitnessPal Forgot password screen" [ref=f21e423]
+                  - link [ref=f21e425]:
+                    - /url: /explore/flows/b92f8ed3-f854-4d5f-9903-472040cd9655
+                    - img "MyFitnessPal Forgot password screen" [ref=f21e427]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e428]:
+                - generic [ref=f21e429]:
+                  - heading "Forgot password on MyFitnessPal" [level=2] [ref=f21e430]:
+                    - link "Forgot password" [ref=f21e431] [cursor=pointer]:
+                      - /url: /explore/flows/b92f8ed3-f854-4d5f-9903-472040cd9655
+                    - generic [ref=f21e432]: "on"
+                    - link "MyFitnessPal" [ref=f21e434] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e437]: The user initiates a password reset from the login screen, enters their email, resets their password, and is prompted to return to login.
+                - generic [ref=f21e438]:
+                  - link "Resetting Password" [ref=f21e439] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Forgot Password" [ref=f21e440] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+                  - link "Browser" [ref=f21e441] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/browser
+            - listitem [ref=f21e442]:
+              - generic [ref=f21e445]:
+                - generic [ref=f21e446]:
+                  - link [ref=f21e447]:
+                    - /url: /explore/flows/f011ec39-e16b-4774-a9b8-82e244c3f469
+                  - link [ref=f21e449]:
+                    - /url: /explore/flows/f011ec39-e16b-4774-a9b8-82e244c3f469
+                    - img "Whering Resetting password screen" [ref=f21e451]
+                  - link [ref=f21e453]:
+                    - /url: /explore/flows/f011ec39-e16b-4774-a9b8-82e244c3f469
+                    - img "Whering Resetting password screen" [ref=f21e455]
+                  - link [ref=f21e457]:
+                    - /url: /explore/flows/f011ec39-e16b-4774-a9b8-82e244c3f469
+                    - img "Whering Resetting password screen" [ref=f21e459]
+                  - link [ref=f21e461]:
+                    - /url: /explore/flows/f011ec39-e16b-4774-a9b8-82e244c3f469
+                    - img "Whering Resetting password screen" [ref=f21e463]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f21e464]:
+                - generic [ref=f21e465]:
+                  - heading "Resetting password on Whering" [level=2] [ref=f21e466]:
+                    - link "Resetting password" [ref=f21e467] [cursor=pointer]:
+                      - /url: /explore/flows/f011ec39-e16b-4774-a9b8-82e244c3f469
+                    - generic [ref=f21e468]: "on"
+                    - link "Whering" [ref=f21e470] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f21e473]: The user flow demonstrates resetting a password. It involves entering an email, submitting a request, and receiving a confirmation.
+                - generic [ref=f21e474]:
+                  - link "Resetting Password" [ref=f21e475] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/resetting-password
+                  - link "Forgot Password" [ref=f21e476] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/forgot-password
+          - article [ref=f21e478]:
+            - heading "More Flows" [level=2] [ref=f21e479]
+            - list [ref=f21e480]:
+              - listitem [ref=f21e481]:
+                - article [ref=f21e482] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Messenger screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Messenger screen"
+                  - heading [level=3] [ref=f21e483]:
+                    - link "Switching Account" [ref=f21e484]:
+                      - /url: /explore/mobile/flows/switching-account
+                  - paragraph [ref=f21e485]: 106 Flows
+              - listitem [ref=f21e486]:
+                - article [ref=f21e487] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Monarch screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Monarch screen"
+                  - heading [level=3] [ref=f21e488]:
+                    - link "Deleting & Deactivating Account" [ref=f21e489]:
+                      - /url: /explore/mobile/flows/deleting-deactivating-account
+                  - paragraph [ref=f21e490]: 658 Flows
+              - listitem [ref=f21e491]:
+                - article [ref=f21e492] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Nextdoor screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Nextdoor screen"
+                  - heading [level=3] [ref=f21e493]:
+                    - link "Editing Profile" [ref=f21e494]:
+                      - /url: /explore/mobile/flows/editing-profile
+                  - paragraph [ref=f21e495]: 1263 Flows
+              - listitem [ref=f21e496]:
+                - article [ref=f21e497] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Turo screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Turo screen"
+                  - heading [level=3] [ref=f21e498]:
+                    - link "Logging Out" [ref=f21e499]:
+                      - /url: /explore/mobile/flows/logging-out
+                  - paragraph [ref=f21e500]: 1310 Flows
+              - listitem [ref=f21e501]:
+                - article [ref=f21e502] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "On screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "On screen"
+                  - heading [level=3] [ref=f21e503]:
+                    - link "Logging In" [ref=f21e504]:
+                      - /url: /explore/mobile/flows/logging-in
+                  - paragraph [ref=f21e505]: 1565 Flows
+              - listitem [ref=f21e506]:
+                - article [ref=f21e507] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Turo screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Turo screen"
+                  - heading [level=3] [ref=f21e508]:
+                    - link "Taking Photos" [ref=f21e509]:
+                      - /url: /explore/mobile/flows/taking-photos
+                  - paragraph [ref=f21e510]: 310 Flows
+          - generic [ref=f21e512]:
+            - generic [ref=f21e513]:
+              - img "ChatGPT logo" [ref=f21e516]
+              - img "Headspace logo" [ref=f21e519]
+              - img "Dropbox logo" [ref=f21e522]
+              - img "Mailchimp logo" [ref=f21e525]
+              - img "Airbnb logo" [ref=f21e528]
+              - img "Retro logo" [ref=f21e531]
+              - img "Wise logo" [ref=f21e534]
+              - img "Apple TV logo" [ref=f21e537]
+              - img "Cosmos logo" [ref=f21e540]
+              - img "Creme logo" [ref=f21e543]
+            - generic [ref=f21e547]:
+              - heading "Log in or join for free to continue browsing" [level=2] [ref=f21e548]
+              - generic [ref=f21e549]:
+                - generic [ref=f21e550]:
+                  - button "Continue with Google" [ref=f21e551] [cursor=pointer]
+                  - link "See other options" [ref=f21e560] [cursor=pointer]:
+                    - /url: /signup
+                - paragraph [ref=f21e563]:
+                  - text: By continuing, you agree to Mobbin’s
+                  - link "Terms of Service" [ref=f21e564] [cursor=pointer]:
+                    - /url: /terms
+                  - text: and
+                  - link "Privacy Policy" [ref=f21e565] [cursor=pointer]:
+                    - /url: /privacy
+                  - text: .
+    - contentinfo [ref=f21e566]:
+      - generic [ref=f21e567]:
+        - generic [ref=f21e568]:
+          - img "Mobbin" [ref=f21e569]
+          - paragraph [ref=f21e571]: Design better digital experiences with Mobbin.
+        - generic [ref=f21e572]:
+          - generic [ref=f21e573]:
+            - link "Explore" [ref=f21e574] [cursor=pointer]:
+              - /url: /explore
+            - link "Glossary" [ref=f21e575] [cursor=pointer]:
+              - /url: /glossary
+            - link "Awards" [ref=f21e576] [cursor=pointer]:
+              - /url: /awards
+            - link "Pricing" [ref=f21e577] [cursor=pointer]:
+              - /url: /pricing
+            - link "Changelog" [ref=f21e578] [cursor=pointer]:
+              - /url: /changelog
+            - link "Blog" [ref=f21e579] [cursor=pointer]:
+              - /url: /blog
+            - link "Colors" [ref=f21e580] [cursor=pointer]:
+              - /url: /colors
+            - link "MCP" [ref=f21e581] [cursor=pointer]:
+              - /url: /mcp
+            - link "Finance+" [ref=f21e582] [cursor=pointer]:
+              - /url: /finance
+          - generic [ref=f21e583]:
+            - link "Contact" [ref=f21e584] [cursor=pointer]:
+              - /url: mailto:support@mobbin.com
+            - link "Help center" [ref=f21e585] [cursor=pointer]:
+              - /url: https://help.mobbin.com
+            - link "Careers" [ref=f21e586] [cursor=pointer]:
+              - /url: https://careers.mobbin.com
+            - link "Merch" [ref=f21e587] [cursor=pointer]:
+              - /url: https://merch.mobbin.com
+            - link "X (Twitter)" [ref=f21e588] [cursor=pointer]:
+              - /url: https://x.com/mobbin
+            - link "LinkedIn" [ref=f21e589] [cursor=pointer]:
+              - /url: https://linkedin.com/company/mobbin
+        - paragraph [ref=f21e590]: © Mobbin 2018–2026. All rights reserved
+        - generic [ref=f21e591]:
+          - link "Privacy policy" [ref=f21e592] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms" [ref=f21e593] [cursor=pointer]:
+            - /url: /terms
+  - region "Notifications alt+T"
+  - generic:
+    - button "Scroll to top"

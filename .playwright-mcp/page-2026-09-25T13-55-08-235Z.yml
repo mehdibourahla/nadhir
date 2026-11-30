@@ -1,0 +1,63 @@
+- generic [ref=f241e2]:
+  - banner [ref=f241e3]:
+    - generic [ref=f241e4]:
+      - button "Menu" [ref=f241e5]
+      - link "Nadhir" [ref=f241e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f241e10]:
+        - 'button "Language: English" [ref=f241e11]': EN
+        - button "Area alerts" [ref=f241e12]
+        - 'button "Theme: light. Switch to dark" [ref=f241e50]'
+        - button "Account menu for local-admin" [ref=f241e57]:
+          - generic [aria-hidden] [ref=f241e58]: L
+  - main [ref=f241e23]:
+    - main [ref=f241e59]:
+      - button "Back" [ref=f241e60]
+      - region [ref=f241e106]:
+        - heading "Where is it?" [level=1] [ref=f241e107]
+        - paragraph [ref=f241e108]: Move the map until the pin sits on the danger.
+        - generic [ref=f241e109]:
+          - application "Where is it?" [ref=f241e111]:
+            - region "Map" [ref=f241e112]
+            - generic:
+              - generic [ref=f241e113]:
+                - button "Zoom in" [ref=f241e114] [cursor=pointer]
+                - button "Zoom out" [ref=f241e116] [cursor=pointer]
+              - group [ref=f241e118]:
+                - generic "Toggle attribution" [ref=f241e119] [cursor=pointer]
+                - generic [ref=f241e120]:
+                  - text: ©
+                  - link "CARTO" [ref=f241e121] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f241e122] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+          - button "Locating…" [disabled]
+        - paragraph [ref=f241e123]: Tizi Ouzou
+        - button "The pin is on the place" [ref=f241e126] [cursor=pointer]
+  - contentinfo [ref=f241e24]:
+    - generic [ref=f241e25]:
+      - generic [ref=f241e26]: Nadhir
+      - link "About" [ref=f241e27] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f241e28] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f241e29] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f241e30] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f241e31] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f241e32] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f241e33]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "Live map" [ref=f241e34]:
+    - link "Live map" [ref=f241e35] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f241e39] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f241e42] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f241e46] [cursor=pointer]:
+      - /url: /settings

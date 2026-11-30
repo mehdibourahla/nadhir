@@ -1,0 +1,43 @@
+- generic [ref=f270e2]:
+  - banner [ref=f270e3]:
+    - generic [ref=f270e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f270e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f270e7]: Nadhir
+        - generic [ref=f270e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f270e9]:
+        - link "Live map" [ref=f270e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f270e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f270e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f270e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f270e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f270e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f270e16]:
+        - 'button "Language: English" [ref=f270e17]': EN
+        - button "Area alerts" [ref=f270e18]
+        - 'button "Theme: follows your device. Switch to light" [ref=f270e22]'
+        - status [ref=f270e25]:
+          - generic [ref=f270e28]: Loading
+  - main [ref=f270e29]:
+    - generic [ref=f270e30]:
+      - region "Hazards and warnings around you" [ref=f270e31]:
+        - status "Loading" [ref=f270e32]
+      - generic "Filters" [ref=f270e33]:
+        - button "Use my location" [disabled] [ref=f270e34]
+        - button "Filters" [ref=f270e37]
+        - button "Weather forecast" [ref=f270e42]
+        - button "Help" [ref=f270e48]
+      - region "List" [ref=f270e51]:
+        - generic [ref=f270e52]:
+          - generic [ref=f270e53]:
+            - heading "Across Algeria" [level=1] [ref=f270e54]
+            - paragraph [ref=f270e55]: Loading
+          - link "Report" [ref=f270e56] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=f270e60]

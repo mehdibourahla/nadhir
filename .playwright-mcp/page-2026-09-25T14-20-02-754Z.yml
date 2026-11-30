@@ -1,0 +1,147 @@
+- generic:
+  - generic:
+    - banner [aria-hidden]:
+      - generic:
+        - button
+        - link:
+          - /url: /
+          - generic: Nadhir
+        - generic:
+          - button: EN
+          - button
+          - button
+          - button:
+            - generic [aria-hidden]: L
+    - main:
+      - generic:
+        - generic [aria-hidden]:
+          - button: Citizen reports
+        - generic [aria-hidden]:
+          - main:
+            - generic:
+              - generic:
+                - generic:
+                  - heading [level=1]: Citizen reports
+                  - paragraph: Reports sent from the app. An automatic check publishes the clear ones. Decide on what it held, the private ones and the ones witnesses say are gone.
+              - generic:
+                - generic:
+                  - button:
+                    - text: Needs a decision
+                    - generic: "0"
+                  - button [pressed]:
+                    - text: Pending
+                    - generic: "5"
+                  - button:
+                    - text: Approved
+                    - generic: "0"
+                  - button:
+                    - text: Rejected
+                    - generic: "0"
+                  - button:
+                    - text: All
+                    - generic: "5"
+                - list:
+                  - listitem:
+                    - button:
+                      - generic:
+                        - generic: On the map
+                        - generic: Flooding
+                        - generic:
+                          - time: 18 minutes ago
+                      - generic: 36.715, 4.060
+                  - listitem:
+                    - button:
+                      - generic:
+                        - generic: On the map
+                        - generic: Flooding
+                        - generic:
+                          - time: 24 minutes ago
+                      - generic: Tizi Ouzou · Water is over the road near the bridge, cars are turning back
+                  - listitem:
+                    - button:
+                      - generic:
+                        - generic: On the map
+                        - generic: Fire or smoke
+                        - generic:
+                          - time: 18 hours ago
+                      - generic: 36.720, 3.050 · Fumée au-dessus de la forêt de Baïnem
+                  - listitem:
+                    - button:
+                      - generic:
+                        - generic: On the map
+                        - generic: Fire or smoke
+                        - generic:
+                          - time: 19 hours ago
+                      - generic: 36.360, 6.610 · Flammes visibles depuis la route
+                  - listitem:
+                    - button:
+                      - generic:
+                        - generic: On the map
+                        - generic: Fire or smoke
+                        - generic:
+                          - time: 22 hours ago
+                      - generic: 35.200, -0.630
+        - region "Notifications alt+T"
+    - contentinfo [aria-hidden]:
+      - generic:
+        - generic: Nadhir
+        - link:
+          - /url: /about
+          - text: About
+        - link:
+          - /url: /developers
+          - text: API
+        - link:
+          - /url: /status
+          - text: Sources
+        - link:
+          - /url: /contribute
+          - text: Contribute
+        - link:
+          - /url: /terms
+          - text: Terms of use
+        - link:
+          - /url: /privacy
+          - text: Privacy
+        - generic: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+    - navigation [aria-hidden]:
+      - link:
+        - /url: /
+        - text: Live map
+      - link:
+        - /url: /forecast
+        - text: Forecast
+      - link:
+        - /url: /alerts
+        - text: Alerts
+      - link:
+        - /url: /settings
+        - text: Settings
+  - dialog [ref=f252e129]:
+    - button "Close" [active] [ref=f252e130] [cursor=pointer]
+    - heading "Report" [level=2] [ref=f252e136]
+    - generic [ref=f252e138]:
+      - generic [ref=f252e139]:
+        - generic [ref=f252e140]: On the map
+        - link "Show on the map" [ref=f252e142] [cursor=pointer]:
+          - /url: /?area=08f0ba91-ab98-4540-8f95-8dcd81738cd2
+      - generic [ref=f252e146]:
+        - term [ref=f252e147]: Observed
+        - definition [ref=f252e148]:
+          - time [ref=f252e149]: 24 minutes ago
+        - term [ref=f252e150]: Location
+        - definition [ref=f252e151]: 36.7000, 4.0500
+        - term [ref=f252e152]: Automatic check
+        - definition [ref=f252e153]:
+          - text: fallback ·
+          - time [ref=f252e154]: 24 minutes ago
+        - term [ref=f252e155]: Published summary
+        - definition [ref=f252e156]: None. Shown as its category only.
+      - figure "Reporter's words" [ref=f252e157]:
+        - blockquote [ref=f252e159]: Water is over the road near the bridge, cars are turning back
+      - generic [ref=f252e160]:
+        - text: Moderation note
+        - textbox "Moderation note" [ref=f252e161]
+      - generic [ref=f252e162]:
+        - button "Approve" [ref=f252e163] [cursor=pointer]
+        - button "Reject" [ref=f252e164] [cursor=pointer]

@@ -1,0 +1,209 @@
+- generic [ref=f35e2]:
+  - banner [ref=f35e3]:
+    - generic [ref=f35e4]:
+      - link "Nadhir" [ref=f35e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Live map" [ref=f35e8]:
+        - link "Live map" [ref=f35e9] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f35e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f35e11] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f35e12] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f35e13] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f35e14] [cursor=pointer]:
+          - /url: /contribute
+        - link "Admin" [ref=f35e90] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=f35e15]:
+        - 'button "Language: English" [ref=f35e16]': EN
+        - button "Area alerts" [ref=f35e17]
+        - 'button "Theme: follows your device — switch to light" [ref=f35e21]'
+        - button "Account menu for local-admin" [ref=f35e91]:
+          - generic [aria-hidden] [ref=f35e92]: L
+  - main [ref=f35e28]:
+    - generic [ref=f35e95]:
+      - generic [ref=f35e96]:
+        - complementary [ref=f35e97]:
+          - navigation "Operations" [ref=f35e98]:
+            - list [ref=f35e100]:
+              - listitem [ref=f35e101]:
+                - link "Overview" [ref=f35e102] [cursor=pointer]:
+                  - /url: /admin
+            - generic [ref=f35e107]:
+              - paragraph [ref=f35e108]: Review
+              - list [ref=f35e109]:
+                - listitem [ref=f35e110]:
+                  - link "ITA publications 1" [ref=f35e111] [cursor=pointer]:
+                    - /url: /admin/ita
+                    - generic [ref=f35e115]: ITA publications
+                    - generic [ref=f35e116]: "1"
+                - listitem [ref=f35e117]:
+                  - link "Fires 21" [ref=f35e118] [cursor=pointer]:
+                    - /url: /admin/fires
+                    - generic [ref=f35e121]: Fires
+                    - generic [ref=f35e122]: "21"
+                - listitem [ref=f35e123]:
+                  - link "Citizen reports 3" [ref=f35e124] [cursor=pointer]:
+                    - /url: /admin/reports
+                    - generic [ref=f35e127]: Citizen reports
+                    - generic [ref=f35e128]: "3"
+                - listitem [ref=f35e129]:
+                  - link "Translations" [ref=f35e130] [cursor=pointer]:
+                    - /url: /admin/translations
+                - listitem [ref=f35e136]:
+                  - link "Ideas" [ref=f35e137] [cursor=pointer]:
+                    - /url: /admin/ideas
+            - generic [ref=f35e141]:
+              - paragraph [ref=f35e142]: Operations
+              - list [ref=f35e143]:
+                - listitem [ref=f35e144]:
+                  - link "Sources 4" [ref=f35e145] [cursor=pointer]:
+                    - /url: /admin/sources
+                    - generic [ref=f35e148]: Sources
+                    - generic [ref=f35e149]: "4"
+                - listitem [ref=f35e150]:
+                  - link "Broadcasts" [ref=f35e151] [cursor=pointer]:
+                    - /url: /admin/broadcasts
+                - listitem [ref=f35e156]:
+                  - link "Risk" [ref=f35e157] [cursor=pointer]:
+                    - /url: /admin/risk
+            - generic [ref=f35e162]:
+              - paragraph [ref=f35e163]: Reference
+              - list [ref=f35e164]:
+                - listitem [ref=f35e165]:
+                  - link "Incidents" [ref=f35e166] [cursor=pointer]:
+                    - /url: /admin/incidents
+                - listitem [ref=f35e173]:
+                  - link "Places" [ref=f35e174] [cursor=pointer]:
+                    - /url: /admin/places
+            - generic [ref=f35e179]:
+              - paragraph [ref=f35e180]: Administration
+              - list [ref=f35e181]:
+                - listitem [ref=f35e182]:
+                  - link "People" [ref=f35e183] [cursor=pointer]:
+                    - /url: /admin/people
+                - listitem [ref=f35e190]:
+                  - link "Tools" [ref=f35e191] [cursor=pointer]:
+                    - /url: /admin/tools
+                - listitem [ref=f35e195]:
+                  - link "Audit" [ref=f35e196] [cursor=pointer]:
+                    - /url: /admin/audit
+        - main [ref=f35e39]:
+          - generic [ref=f35e40]:
+            - generic [ref=f35e42]:
+              - heading "Team & roles" [level=1] [ref=f35e43]
+              - paragraph [ref=f35e44]: Who can do what in this console. Every role change is audited.
+            - generic [ref=f35e45]:
+              - paragraph [ref=f35e46]: 2 accounts · 1 with a role · 2 shown
+              - generic [ref=f35e47]:
+                - searchbox "Search by name, email or user ID" [ref=f35e48]
+                - combobox "Sort" [ref=f35e49]:
+                  - option "Newest first" [selected]
+                  - option "Oldest first"
+                  - option "By email"
+              - generic [ref=f35e50]:
+                - button "All" [pressed] [ref=f35e51] [cursor=pointer]
+                - button "operator" [ref=f35e52] [cursor=pointer]
+                - button "report moderator" [ref=f35e53] [cursor=pointer]
+                - button "translator" [ref=f35e54] [cursor=pointer]
+                - button "incident editor" [ref=f35e55] [cursor=pointer]
+                - button "administrator" [ref=f35e56] [cursor=pointer]
+                - button "No role" [ref=f35e57] [cursor=pointer]
+              - generic [ref=f35e58]:
+                - table [ref=f35e62]:
+                  - rowgroup [ref=f35e63]:
+                    - row [ref=f35e64]:
+                      - columnheader "Member" [ref=f35e65]
+                      - columnheader "Roles" [ref=f35e66]
+                      - columnheader "Watch zones" [ref=f35e67]
+                      - columnheader "Last seen" [ref=f35e68]
+                  - rowgroup [ref=f35e69]:
+                    - row [ref=f35e70] [cursor=pointer]:
+                      - cell [ref=f35e71]:
+                        - button "local-reporter@example.invalid" [ref=f35e72]
+                      - cell "—" [ref=f35e73]
+                      - cell "0" [ref=f35e76]
+                      - cell "Never signed in" [ref=f35e77]
+                    - row [ref=f35e78] [cursor=pointer]:
+                      - cell [ref=f35e79]:
+                        - button "local-admin@example.invalid" [ref=f35e80]
+                      - cell "administrator" [ref=f35e81]
+                      - cell "0" [ref=f35e85]
+                      - cell [ref=f35e86]:
+                        - time [ref=f35e87]: 1 minute ago
+                - complementary "Member" [ref=f35e88]:
+                  - generic [ref=f35e201]:
+                    - generic [ref=f35e202]:
+                      - paragraph [ref=f35e203]: local-reporter@example.invalid
+                      - paragraph [ref=f35e204]:
+                        - text: Joined
+                        - time [ref=f35e205]: this minute
+                    - group "Roles" [ref=f35e206]:
+                      - generic [ref=f35e208]:
+                        - checkbox "operator ITA, fires, sources, risk, DGPC incidents and places." [ref=f35e209] [cursor=pointer]
+                        - generic [ref=f35e210]:
+                          - generic [ref=f35e211]: operator
+                          - generic [ref=f35e212]: ITA, fires, sources, risk, DGPC incidents and places.
+                      - generic [ref=f35e213]:
+                        - checkbox "report moderator Citizen reports and ideas." [ref=f35e214] [cursor=pointer]
+                        - generic [ref=f35e215]:
+                          - generic [ref=f35e216]: report moderator
+                          - generic [ref=f35e217]: Citizen reports and ideas.
+                      - generic [ref=f35e218]:
+                        - checkbox "translator Translation suggestions." [ref=f35e219] [cursor=pointer]
+                        - generic [ref=f35e220]:
+                          - generic [ref=f35e221]: translator
+                          - generic [ref=f35e222]: Translation suggestions.
+                      - generic [ref=f35e223]:
+                        - checkbox "incident editor Corrections to DGPC incidents." [ref=f35e224] [cursor=pointer]
+                        - generic [ref=f35e225]:
+                          - generic [ref=f35e226]: incident editor
+                          - generic [ref=f35e227]: Corrections to DGPC incidents.
+                      - generic [ref=f35e228]:
+                        - checkbox "administrator Everything, including the alert kill switch, team roles and tools." [checked] [active] [ref=f35e229] [cursor=pointer]
+                        - generic [ref=f35e230]:
+                          - generic [ref=f35e231]: administrator
+                          - generic [ref=f35e232]: Everything, including the alert kill switch, team roles and tools.
+                      - generic [ref=f35e233]:
+                        - button "Review changes" [ref=f35e254] [cursor=pointer]
+                        - button "Undo" [ref=f35e255] [cursor=pointer]
+                    - generic [ref=f35e235]:
+                      - generic [ref=f35e236]:
+                        - paragraph [ref=f35e237]: Can they be reached
+                        - generic [ref=f35e238]:
+                          - term [ref=f35e239]: Email alerts
+                          - definition [ref=f35e240]: "Yes"
+                          - term [ref=f35e241]: Push alerts
+                          - definition [ref=f35e242]: "No"
+                          - term [ref=f35e243]: Phone on file
+                          - definition [ref=f35e244]: "No"
+                          - term [ref=f35e245]: Minimum danger level
+                          - definition [ref=f35e246]: "3"
+                        - paragraph [ref=f35e247]: 0 alerts received
+                      - generic [ref=f35e248]:
+                        - paragraph [ref=f35e249]: Watch zones
+                        - paragraph [ref=f35e250]: No zones set — nothing would reach them.
+                      - generic [ref=f35e251]:
+                        - paragraph [ref=f35e252]: Recent actions
+                        - paragraph [ref=f35e253]: No recorded actions.
+      - region "Notifications alt+T"
+  - contentinfo [ref=f35e29]:
+    - generic [ref=f35e30]:
+      - generic [ref=f35e31]: Nadhir
+      - link "About" [ref=f35e32] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f35e33] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f35e34] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f35e35] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f35e36] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f35e37] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f35e38]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

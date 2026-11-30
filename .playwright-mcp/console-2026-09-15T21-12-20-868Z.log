@@ -1,0 +1,1336 @@
+[    4146ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:3091/node_modules/.vite/deps/modern-CtfeZvLc.js?v=2d4df37e:0
+[    4152ms] Failed to fetch dynamically imported module: http://localhost:3091/node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx
+[    4205ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:3091/node_modules/.vite/deps/seroval.js?v=458e9a29:0
+[   12696ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3091/node_modules/.vite/deps/react-dom_client.js?v=4c6e281c:14335
+[  265120ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3091/node_modules/.vite/deps/react-dom_client.js?v=4c6e281c:14335
+[ 2505058ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3091/@vite/client:1002
+[ 2505850ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3091/node_modules/.vite/deps/react-dom_client.js?v=4c6e281c:14335
+[ 7782675ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3091/@vite/client:1002
+[ 7788538ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3091/node_modules/.vite/deps/react-dom_client.js?v=4c6e281c:14335
+[15450649ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3091/@vite/client:1002
+[15451380ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3091/node_modules/.vite/deps/react-dom_client.js?v=4c6e281c:14335
+[21649656ms] [ERROR] Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://nadhir.app/:0
+[21701360ms] [ERROR] Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://nadhir.app/:0
+[23129036ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[23149266ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23149372ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23246472ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23246476ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23246903ms] [ERROR] The final argument passed to %s changed size between renders. The order and size of this array must remain constant.
+
+Previous: %s
+Incoming: %s useEffect [(key, opts, ...rest) => {
+			let o;
+			if (typeof opts !== "object") o = this.options.overloadTranslationOptionHandler([key, opts].concat(rest));
+			else o = { ...opts };
+			o.lng = o.lng || fixedT.lng;
+			o.lngs = o.lngs || fixedT.lngs;
+			const explicitCallNs = o.ns !== void 0 && o.ns !== null;
+			o.ns = o.ns || fixedT.ns;
+			if (o.keyPrefix !== "") o.keyPrefix = o.keyPrefix || keyPrefix || fixedT.keyPrefix;
+			const selectorOpts = {
+				...this.options,
+				...o
+			};
+			if (Array.isArray(scopeNs) && !explicitCallNs) selectorOpts.ns = scopeNs;
+			if (typeof o.keyPrefix === "function") o.keyPrefix = keysFromSelector(o.keyPrefix, selectorOpts);
+			const keySeparator = this.options.keySeparator || ".";
+			let resultKey;
+			if (o.keyPrefix && Array.isArray(key)) resultKey = key.map((k) => {
+				if (typeof k === "function") k = keysFromSelector(k, selectorOpts);
+				return `${o.keyPrefix}${keySeparator}${k}`;
+			});
+			else {
+				if (typeof key === "function") key = keysFromSelector(key, selectorOpts);
+				resultKey = o.keyPrefix ? `${o.keyPrefix}${keySeparator}${key}` : key;
+			}
+			return this.t(resultKey, o);
+		}] [] @ http://127.0.0.1:3092/@vite/client:532
+[23250029ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23250554ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23295990ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23296001ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23296002ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23296002ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23330771ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23330864ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23330869ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23330869ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23330869ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23330934ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23351666ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[23532086ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23532111ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23556576ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23556580ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23557715ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[23594088ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[23635871ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23635872ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23661629ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23661631ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23661638ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23690371ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23690384ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23690385ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23690390ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23690486ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3092/src/i18n/locales/fr.ts?t=1789530431234:0
+[23690486ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3092/src/i18n/locales/kab.ts?t=1789530431239:0
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/__root.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/auth.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/components/nadhir/SubscribeSheet.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [INFO] [hmr] /src/routes/index.tsx failed to apply HMR as it's within a circular import. Reloading page to reset the execution order. To debug and break the circular import, you can run `vite --debug hmr` to log the circular dependency path if a file change triggered it. @ http://127.0.0.1:3092/@vite/client:944
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/index.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/about.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/zones.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/privacy.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/terms.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/history.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/webhooks.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/status.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/alerts.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/contribute_.language.$locale.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/survival/route.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/forecast.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/components/SiteChrome.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690494ms] [ERROR] [vite] Failed to reload /src/routes/contribute.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690495ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/report.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690495ms] [ERROR] [vite] Failed to reload /src/routes/fire.$id.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690495ms] [ERROR] [vite] Failed to reload /src/routes/developers.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690495ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/admin/broadcasts.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690495ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/settings.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690653ms] [ERROR] [vite] Failed to reload /src/routes/contribute_.language.$locale.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690654ms] [ERROR] [vite] Failed to reload /src/components/nadhir/SubscribeSheet.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690655ms] [ERROR] [vite] Failed to reload /src/routes/__root.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690655ms] [ERROR] [vite] Failed to reload /src/components/SiteChrome.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690655ms] [ERROR] [vite] Failed to reload /src/routes/developers.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690655ms] [ERROR] [vite] Failed to reload /src/routes/forecast.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690655ms] [ERROR] [vite] Failed to reload /src/routes/privacy.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690655ms] [ERROR] [vite] Failed to reload /src/routes/survival/route.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690655ms] [ERROR] [vite] Failed to reload /src/routes/terms.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/alerts.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/settings.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/webhooks.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/zones.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/history.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/contribute.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/status.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [INFO] [hmr] /src/routes/index.tsx failed to apply HMR as it's within a circular import. Reloading page to reset the execution order. To debug and break the circular import, you can run `vite --debug hmr` to log the circular dependency path if a file change triggered it. @ http://127.0.0.1:3092/@vite/client:944
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/index.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/admin/broadcasts.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/about.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/auth.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/fire.$id.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690656ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/report.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690751ms] [ERROR] [vite] Failed to reload /src/routes/contribute_.language.$locale.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690754ms] [ERROR] [vite] Failed to reload /src/routes/developers.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690757ms] [ERROR] [vite] Failed to reload /src/routes/forecast.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690759ms] [ERROR] [vite] Failed to reload /src/routes/privacy.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690785ms] [ERROR] [vite] Failed to reload /src/routes/survival/route.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690785ms] [ERROR] [vite] Failed to reload /src/routes/terms.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690785ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/alerts.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690787ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/settings.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690787ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/webhooks.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690788ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/admin/broadcasts.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690789ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/zones.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690789ms] [ERROR] [vite] Failed to reload /src/routes/contribute.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690790ms] [INFO] [hmr] /src/routes/index.tsx failed to apply HMR as it's within a circular import. Reloading page to reset the execution order. To debug and break the circular import, you can run `vite --debug hmr` to log the circular dependency path if a file change triggered it. @ http://127.0.0.1:3092/@vite/client:944
+[23690790ms] [ERROR] [vite] Failed to reload /src/routes/index.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690791ms] [ERROR] [vite] Failed to reload /src/routes/fire.$id.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690792ms] [ERROR] [vite] Failed to reload /src/routes/status.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690794ms] [ERROR] [vite] Failed to reload /src/routes/history.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690795ms] [ERROR] [vite] Failed to reload /src/routes/auth.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690796ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/report.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690797ms] [ERROR] [vite] Failed to reload /src/routes/__root.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690798ms] [ERROR] [vite] Failed to reload /src/components/SiteChrome.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690798ms] [ERROR] [vite] Failed to reload /src/routes/about.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690799ms] [ERROR] [vite] Failed to reload /src/components/nadhir/SubscribeSheet.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690800ms] [ERROR] [vite] Failed to reload /src/routes/contribute_.language.$locale.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690801ms] [ERROR] [vite] Failed to reload /src/routes/__root.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690801ms] [ERROR] [vite] Failed to reload /src/components/SiteChrome.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690801ms] [ERROR] [vite] Failed to reload /src/components/nadhir/SubscribeSheet.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690801ms] [ERROR] [vite] Failed to reload /src/routes/developers.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690801ms] [ERROR] [vite] Failed to reload /src/routes/forecast.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690801ms] [ERROR] [vite] Failed to reload /src/routes/privacy.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690801ms] [ERROR] [vite] Failed to reload /src/routes/survival/route.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690801ms] [ERROR] [vite] Failed to reload /src/routes/terms.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/alerts.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/settings.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/webhooks.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/zones.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/admin/broadcasts.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/contribute.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/history.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/status.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [INFO] [hmr] /src/routes/index.tsx failed to apply HMR as it's within a circular import. Reloading page to reset the execution order. To debug and break the circular import, you can run `vite --debug hmr` to log the circular dependency path if a file change triggered it. @ http://127.0.0.1:3092/@vite/client:944
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/index.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/fire.$id.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/about.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/auth.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23690802ms] [ERROR] [vite] Failed to reload /src/routes/_authenticated/report.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[23691187ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ http://127.0.0.1:3092/?hazard=road&ended=false&candidates=false&event=report%3Aqa-road:0
+[23720517ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[23720774ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://tiles.basemaps.cartocdn.com/vector/carto.streets/v1/tiles.json:0
+[23720774ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://tiles.basemaps.cartocdn.com/gl/positron-gl-style/sprite.json:0
+[23720774ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://tiles.basemaps.cartocdn.com/gl/positron-gl-style/sprite.png:0
+[23777849ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[23779102ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23779106ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23779106ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23793152ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[23830485ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[23995824ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[24043038ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24088750ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24088814ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24089270ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24089270ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24104035ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[24124900ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24125001ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24220788ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24221140ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[24297728ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[24643549ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[24674198ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24674200ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24674372ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[24675194ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[24687530ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:14335
+[25219602ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25219797ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7957:181) @ http://127.0.0.1:3092/@vite/client:532
+[25219797ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7957:181) @ http://127.0.0.1:3092/@vite/client:532
+[25219799ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) @ http://127.0.0.1:3092/@vite/client:532
+[25219799ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) @ http://127.0.0.1:3092/@vite/client:532
+[25219802ms] [ERROR] %o
+
+%s
+
+%s
+ ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) The above error occurred in the <LiveMapPage> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[25219802ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[25226511ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25259077ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25348290ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25348290ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25348339ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25348640ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7957:181) @ http://127.0.0.1:3092/@vite/client:532
+[25348640ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7957:181) @ http://127.0.0.1:3092/@vite/client:532
+[25348650ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) @ http://127.0.0.1:3092/@vite/client:532
+[25348650ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) @ http://127.0.0.1:3092/@vite/client:532
+[25348651ms] [ERROR] %o
+
+%s
+
+%s
+ ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) The above error occurred in the <LiveMapPage> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[25348651ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[25348659ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7957:181) @ http://127.0.0.1:3092/@vite/client:532
+[25348660ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7957:181) @ http://127.0.0.1:3092/@vite/client:532
+[25348669ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) @ http://127.0.0.1:3092/@vite/client:532
+[25348669ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) @ http://127.0.0.1:3092/@vite/client:532
+[25348671ms] [ERROR] %o
+
+%s
+
+%s
+ ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) The above error occurred in the <LiveMapPage> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[25348671ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[25348677ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7957:181) @ http://127.0.0.1:3092/@vite/client:532
+[25348677ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7957:181) @ http://127.0.0.1:3092/@vite/client:532
+[25348683ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) @ http://127.0.0.1:3092/@vite/client:532
+[25348683ms] [ERROR] ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) @ http://127.0.0.1:3092/@vite/client:532
+[25348684ms] [ERROR] %o
+
+%s
+
+%s
+ ReferenceError: options is not defined
+    at LiveMapPage (http://127.0.0.1:3092/src/routes/index.tsx?t=1789531960446&tsr-split=component:710:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37)
+    at renderRootSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8309:6)
+    at performWorkOnRoot (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:7994:27) The above error occurred in the <LiveMapPage> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[25348684ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[25372434ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25389472ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25389476ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25390885ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25390973ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25398945ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25399295ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25399404ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25399570ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ http://127.0.0.1:3092/src/components/nadhir/DetailSheet.tsx?t=1789532139755:0
+[25399571ms] [ERROR] [vite] Failed to reload /src/components/nadhir/DetailSheet.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[25460862ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25460928ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25480524ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25480524ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25480524ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25481250ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25481633ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25481635ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25481636ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25481641ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25481876ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25481977ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25481990ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25482075ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25482076ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25482078ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25482079ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25572911ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25586845ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25587271ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25587274ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25605557ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25797696ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25814737ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25867382ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25934246ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25934281ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25973024ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25973025ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25973389ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25978205ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25979075ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25988808ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[25988839ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26010498ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26026621ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26026714ms] [ERROR] The final argument passed to %s changed size between renders. The order and size of this array must remain constant.
+
+Previous: %s
+Incoming: %s useEffect [35.8, 2.6, 5.1] [35.8, 2.6, 5.1, 24, 24, 412, 80] @ http://127.0.0.1:3092/@vite/client:532
+[26026715ms] [ERROR] The final argument passed to %s changed size between renders. The order and size of this array must remain constant.
+
+Previous: %s
+Incoming: %s useEffect [] [, 24, 24, 412, 80] @ http://127.0.0.1:3092/@vite/client:532
+[26050781ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26051838ms] [ERROR] Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem. @ http://127.0.0.1:3092/@vite/client:532
+[26051839ms] [ERROR] TypeError: Cannot read properties of null (reading 'useMemo')
+    at exports.useMemo (http://127.0.0.1:3092/node_modules/.vite/deps/react.js?v=03341e27:736:30)
+    at useScope (http://127.0.0.1:3092/node_modules/.vite/deps/dist-C9yKKM30.js?v=03341e27:152:24)
+    at Popover (http://127.0.0.1:3092/node_modules/.vite/deps/@radix-ui_react-popover.js?v=b2b4a997:22:22)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37) @ http://127.0.0.1:3092/@vite/client:532
+[26051839ms] [ERROR] TypeError: Cannot read properties of null (reading 'useMemo')
+    at exports.useMemo (http://127.0.0.1:3092/node_modules/.vite/deps/react.js?v=03341e27:736:30)
+    at useScope (http://127.0.0.1:3092/node_modules/.vite/deps/dist-C9yKKM30.js?v=03341e27:152:24)
+    at Popover (http://127.0.0.1:3092/node_modules/.vite/deps/@radix-ui_react-popover.js?v=b2b4a997:22:22)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37) @ http://127.0.0.1:3092/@vite/client:532
+[26051844ms] [ERROR] Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem. @ http://127.0.0.1:3092/@vite/client:532
+[26051844ms] [ERROR] TypeError: Cannot read properties of null (reading 'useMemo')
+    at exports.useMemo (http://127.0.0.1:3092/node_modules/.vite/deps/react.js?v=03341e27:736:30)
+    at useScope (http://127.0.0.1:3092/node_modules/.vite/deps/dist-C9yKKM30.js?v=03341e27:152:24)
+    at Popover (http://127.0.0.1:3092/node_modules/.vite/deps/@radix-ui_react-popover.js?v=b2b4a997:22:22)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37) @ http://127.0.0.1:3092/@vite/client:532
+[26051844ms] [ERROR] TypeError: Cannot read properties of null (reading 'useMemo')
+    at exports.useMemo (http://127.0.0.1:3092/node_modules/.vite/deps/react.js?v=03341e27:736:30)
+    at useScope (http://127.0.0.1:3092/node_modules/.vite/deps/dist-C9yKKM30.js?v=03341e27:152:24)
+    at Popover (http://127.0.0.1:3092/node_modules/.vite/deps/@radix-ui_react-popover.js?v=b2b4a997:22:22)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37) @ http://127.0.0.1:3092/@vite/client:532
+[26051846ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: Cannot read properties of null (reading 'useMemo')
+    at exports.useMemo (http://127.0.0.1:3092/node_modules/.vite/deps/react.js?v=03341e27:736:30)
+    at useScope (http://127.0.0.1:3092/node_modules/.vite/deps/dist-C9yKKM30.js?v=03341e27:152:24)
+    at Popover (http://127.0.0.1:3092/node_modules/.vite/deps/@radix-ui_react-popover.js?v=b2b4a997:22:22)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:12866:12)
+    at renderWithHooks (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:5569:16)
+    at beginWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:851:66)
+    at performUnitOfWork (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8429:92)
+    at workLoopSync (http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=8c5507ca:8325:37) The above error occurred in the <Popover> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[26051846ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[26054560ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335
+[26090029ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26170692ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26193211ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26211858ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26212987ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26303037ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26312889ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26313101ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26313208ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26320401ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26320496ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26393758ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26519829ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26532601ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26756963ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26756965ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26757119ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26777064ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26777358ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26777706ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[26821670ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27082563ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27082603ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27104173ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27104218ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27104268ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27729298ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27729373ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27729374ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27746864ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27746871ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27746871ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[27746871ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28752143ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28774203ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28774208ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28774342ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3092/src/lib/civil-map.ts?t=1789535515054:0
+[28774343ms] [INFO] [hmr] /src/routes/index.tsx?tsr-split=component failed to apply HMR as it's within a circular import. Reloading page to reset the execution order. To debug and break the circular import, you can run `vite --debug hmr` to log the circular dependency path if a file change triggered it. @ http://127.0.0.1:3092/@vite/client:944
+[28774343ms] [ERROR] [vite] Failed to reload /src/routes/index.tsx?tsr-split=component. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[28774344ms] [INFO] [hmr] /src/routes/index.tsx?tsr-split=component failed to apply HMR as it's within a circular import. Reloading page to reset the execution order. To debug and break the circular import, you can run `vite --debug hmr` to log the circular dependency path if a file change triggered it. @ http://127.0.0.1:3092/@vite/client:944
+[28774344ms] [ERROR] [vite] Failed to reload /src/routes/index.tsx?tsr-split=component. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:3092/@vite/client:532
+[28775130ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335
+[28775236ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3092/src/lib/civil-map.ts?t=1789535515054:0
+[28775379ms] Error: Switched to client rendering because the server rendering errored:
+
+Failed to load url ./civil-publication (resolved id: ./civil-publication) in /private/tmp/nadhir-civil-map/src/lib/civil-map.ts. Does the file exist?
+    at loadAndTransform (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/chunks/node.js:20660:31)
+[28775334ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28775335ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28775337ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28775338ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28775340ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component The above error occurred in the <Lazy> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[28775341ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[28775837ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335
+[28775905ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3092/src/lib/civil-map.ts?t=1789535515054:0
+[28775941ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28775942ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28775953ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28775953ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28775955ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component The above error occurred in the <Lazy> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[28775955ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[28795754ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335
+[28795807ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3092/src/lib/civil-map.ts?t=1789535515054:0
+[28795863ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28795863ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28795874ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28795874ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28795875ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535515065&tsr-split=component The above error occurred in the <Lazy> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[28795876ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[28820653ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335
+[28820913ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component:0
+[28820998ms] Error: Switched to client rendering because the server rendering errored:
+
+Cannot find module '@/lib/civil-publication' imported from '/private/tmp/nadhir-civil-map/src/components/nadhir/CivilSituation.tsx'
+    at fetchModule (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/chunks/node.js:34330:32)
+    at RunnableDevEnvironment.fetchModule (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/chunks/node.js:35548:10)
+    at fetchModule (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/chunks/node.js:35481:17)
+    at handleInvoke (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/chunks/node.js:26886:27)
+    at EventEmitter.listenerForInvokeHandler (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/chunks/node.js:26941:19)
+    at EventEmitter.emit (node:events:514:20)
+    at Object.send (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/chunks/node.js:11817:37)
+    at Object.invoke (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/module-runner.js:616:31)
+    at Object.invoke (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/module-runner.js:669:31)
+    at ModuleRunner.getModuleInformation (file:///private/tmp/nadhir-civil-map/node_modules/vite/dist/node/module-runner.js:1213:28)
+[28821000ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28821000ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28821002ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28821002ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28821003ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component The above error occurred in the <Lazy> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[28821003ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[28821297ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335
+[28821521ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component:0
+[28821550ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28821550ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28821565ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28821565ms] [ERROR] TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component @ http://127.0.0.1:3092/@vite/client:532
+[28821566ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:3092/src/routes/index.tsx?t=1789535561159&tsr-split=component The above error occurred in the <Lazy> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:3092/@vite/client:532
+[28821566ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:3092/@vite/client:532
+[28844416ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335
+[28874489ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28874569ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28874974ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28874979ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28895321ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28895329ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28895329ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28895329ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28909280ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28909588ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28909901ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28912855ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936387ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936399ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936399ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936399ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936534ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936534ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936536ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936536ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936591ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936592ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936641ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936671ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936964ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936968ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28936968ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28937032ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28937152ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28945988ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28945989ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28945989ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28963743ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28969563ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992071ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992235ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992243ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992249ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992251ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992251ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992252ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992514ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992514ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992515ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28992515ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28993875ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335
+[28995044ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[28995160ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29025875ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29027515ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29486017ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29536876ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29536881ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29536884ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29536896ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29536896ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29536900ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29536950ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29571664ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29571665ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[29571698ms] ReferenceError: document is not defined
+    at http://127.0.0.1:3092/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://127.0.0.1:3092/@vite/client:976:38)
+[38404672ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:3092/@vite/client:1002
+[38406972ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:3092/node_modules/.vite/deps/react-dom_client.js?v=03341e27:14335

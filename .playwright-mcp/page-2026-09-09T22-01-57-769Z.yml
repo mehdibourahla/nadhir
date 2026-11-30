@@ -1,0 +1,53 @@
+- generic [ref=f11e2]:
+  - banner [ref=f11e3]:
+    - generic [ref=f11e4]:
+      - button "Menu" [ref=f11e5]
+      - link "Nadhir" [ref=f11e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f11e10]:
+        - group "Language" [ref=f11e11]:
+          - button "AR" [ref=f11e12]
+          - button "FR" [ref=f11e13]
+          - button "EN" [ref=f11e14]
+        - button "Area alerts" [ref=f11e15]
+        - 'button "Theme: follows your device — switch to light" [ref=f11e19]'
+        - button "Account" [ref=f11e22]
+  - main [ref=f11e23]:
+    - generic [ref=f11e24]:
+      - heading "Sign in to Nadhir" [level=1] [ref=f11e25]
+      - paragraph [ref=f11e26]: Save the places you care about and get warned early.
+      - generic [ref=f11e27]:
+        - generic [ref=f11e28]:
+          - generic [ref=f11e29]:
+            - generic [ref=f11e30]: Email
+            - textbox "Email" [ref=f11e31]
+          - generic [ref=f11e32]:
+            - generic [ref=f11e33]: Password
+            - textbox "Password" [ref=f11e34]
+          - button "Sign in" [ref=f11e35]
+        - button "No account yet? Create one" [ref=f11e36]
+  - contentinfo [ref=f11e37]:
+    - generic [ref=f11e38]:
+      - generic [ref=f11e39]: Nadhir
+      - link "About" [ref=f11e40] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f11e41] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f11e42] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f11e43] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f11e44] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f11e45] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f11e46]: "Data: NASA FIRMS, Open-Meteo, OpenStreetMap — CC-BY 4.0"
+  - navigation "Live map" [ref=f11e47]:
+    - link "Live map" [ref=f11e48] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f11e52] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f11e55] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f11e59] [cursor=pointer]:
+      - /url: /settings

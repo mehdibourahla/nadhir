@@ -1,0 +1,38 @@
+- generic [ref=f253e2]:
+  - banner [ref=f253e3]:
+    - generic [ref=f253e4]:
+      - button "القائمة" [ref=f253e5]
+      - link "نذير" [ref=f253e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f253e10]:
+        - 'button "اللغة: العربية" [ref=f253e11]': AR
+        - button "تنبيهات منطقتك" [ref=f253e12]
+        - 'button "المظهر: حسب جهازك. بدّل إلى الفاتح" [ref=f253e16]'
+        - status [ref=f253e19]:
+          - generic [ref=f253e22]: جارٍ التحميل
+  - main [ref=f253e23]
+  - contentinfo [ref=f253e24]:
+    - generic [ref=f253e25]:
+      - generic [ref=f253e26]: نذير
+      - link "حول" [ref=f253e27] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=f253e28] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=f253e29] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=f253e30] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=f253e31] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=f253e32] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f253e33]: "المصادر: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "الخريطة المباشرة" [ref=f253e34]:
+    - link "الخريطة المباشرة" [ref=f253e35] [cursor=pointer]:
+      - /url: /
+    - link "التوقعات" [ref=f253e39] [cursor=pointer]:
+      - /url: /forecast
+    - link "تنبيهاتي" [ref=f253e42] [cursor=pointer]:
+      - /url: /alerts
+    - link "الإعدادات" [ref=f253e46] [cursor=pointer]:
+      - /url: /settings

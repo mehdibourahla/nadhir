@@ -1,0 +1,68 @@
+[     212ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:14335
+[     312ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://127.0.0.1:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=08a2208e:6028
+[     409ms] [ERROR] TypeError: Cannot read properties of null (reading 'localeCompare')
+    at http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:428
+    at Array.sort (<anonymous>)
+    at PeopleDirectory (http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:285)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:12866:12)
+    at renderWithHooks (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:5569:16)
+    at beginWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:851:66)
+    at performUnitOfWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8429:92)
+    at workLoopSync (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8325:37) @ http://127.0.0.1:5199/@vite/client:532
+[     410ms] [ERROR] TypeError: Cannot read properties of null (reading 'localeCompare')
+    at http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:428
+    at Array.sort (<anonymous>)
+    at PeopleDirectory (http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:285)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:12866:12)
+    at renderWithHooks (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:5569:16)
+    at beginWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:851:66)
+    at performUnitOfWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8429:92)
+    at workLoopSync (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8325:37) @ http://127.0.0.1:5199/@vite/client:532
+[     411ms] [ERROR] TypeError: Cannot read properties of null (reading 'localeCompare')
+    at http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:428
+    at Array.sort (<anonymous>)
+    at PeopleDirectory (http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:285)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:12866:12)
+    at renderWithHooks (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:5569:16)
+    at beginWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:851:66)
+    at performUnitOfWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8429:92)
+    at workLoopSync (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8325:37) @ http://127.0.0.1:5199/@vite/client:532
+[     411ms] [ERROR] TypeError: Cannot read properties of null (reading 'localeCompare')
+    at http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:428
+    at Array.sort (<anonymous>)
+    at PeopleDirectory (http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:285)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:12866:12)
+    at renderWithHooks (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:5569:16)
+    at beginWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:851:66)
+    at performUnitOfWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8429:92)
+    at workLoopSync (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8325:37) @ http://127.0.0.1:5199/@vite/client:532
+[     412ms] [ERROR] %o
+
+%s
+
+%s
+ TypeError: Cannot read properties of null (reading 'localeCompare')
+    at http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:428
+    at Array.sort (<anonymous>)
+    at PeopleDirectory (http://127.0.0.1:5199/src/components/admin/PeopleDirectory.tsx:359:285)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:12866:12)
+    at renderWithHooks (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:4213:19)
+    at updateFunctionComponent (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:5569:16)
+    at beginWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:6140:20)
+    at runWithFiberInDEV (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:851:66)
+    at performUnitOfWork (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8429:92)
+    at workLoopSync (http://127.0.0.1:5199/node_modules/.vite/deps/react-dom_client.js?v=08a2208e:8325:37) The above error occurred in the <PeopleDirectory> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://127.0.0.1:5199/@vite/client:532
+[     412ms] [WARNING] Warning: Error in route match: __root__/ @ http://127.0.0.1:5199/@vite/client:532
+[    1318ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://127.0.0.1:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=08a2208e:6028
+[    3322ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://127.0.0.1:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=08a2208e:6028
+[    8338ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://127.0.0.1:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=08a2208e:6028
+[   18345ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://127.0.0.1:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=08a2208e:6028
+[   28353ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://127.0.0.1:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=08a2208e:6028

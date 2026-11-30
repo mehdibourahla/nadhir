@@ -1,0 +1,229 @@
+- generic [ref=f215e2]:
+  - banner [ref=f215e3]:
+    - generic [ref=f215e4]:
+      - link "نذير" [ref=f215e5] [cursor=pointer]:
+        - /url: /
+      - navigation "الخريطة المباشرة" [ref=f215e8]:
+        - link "الخريطة المباشرة" [ref=f215e9] [cursor=pointer]:
+          - /url: /
+        - link "التوقعات" [ref=f215e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "الأرشيف" [ref=f215e11] [cursor=pointer]:
+          - /url: /history
+        - link "المصادر" [ref=f215e12] [cursor=pointer]:
+          - /url: /status
+        - link "حول" [ref=f215e13] [cursor=pointer]:
+          - /url: /about
+        - link "المساهمة" [ref=f215e14] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f215e15]:
+        - 'button "اللغة: العربية" [ref=f215e16]': AR
+        - button "تنبيهات منطقتك" [ref=f215e17]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=f215e21]'
+        - link "تسجيل الدخول" [ref=f215e59] [cursor=pointer]:
+          - /url: /auth?returnTo=%2Fzones
+  - main [ref=f215e28]:
+    - generic [ref=f215e29]:
+      - heading "توقعات المخاطر" [level=1] [ref=f215e30]
+      - combobox "البلدية" [ref=f215e60] [cursor=pointer]:
+        - generic [ref=f215e61]: الشبليoutlook.separatorالبليدة
+      - generic [ref=f215e34]:
+        - heading "الشبليoutlook.separatorالبليدة" [level=2] [ref=f215e252]
+        - table [ref=f215e253]:
+          - caption [ref=f215e94]: الأيام الستة القادمة في الشبليoutlook.separatorالبليدة
+          - rowgroup [ref=f215e95]:
+            - row [ref=f215e96]:
+              - cell [ref=f215e97]
+              - columnheader "اليوم" [ref=f215e98]
+              - columnheader "غدًا" [ref=f215e99]
+              - columnheader "الأحد، 27" [ref=f215e100]
+              - columnheader "الاثنين، 28" [ref=f215e101]
+              - columnheader "الثلاثاء، 29" [ref=f215e102]
+              - columnheader "الأربعاء، 30" [ref=f215e103]
+          - rowgroup [ref=f215e104]:
+            - row [ref=f215e105]:
+              - rowheader "تنبيهات الأرصاد الجوية" [ref=f215e106]
+              - cell "شديد عواصف رعدية" [ref=f215e107]:
+                - generic [ref=f215e108]:
+                  - text: شديد
+                  - generic [ref=f215e109]: عواصف رعدية
+              - cell "لا تنبيه" [ref=f215e110]
+              - cell "لم يصدر بعد" [ref=f215e111]
+              - cell "لم يصدر بعد" [ref=f215e112]
+              - cell "لم يصدر بعد" [ref=f215e113]
+              - cell "لم يصدر بعد" [ref=f215e114]
+            - row [ref=f215e115]:
+              - rowheader "خطر الحرائق" [ref=f215e116]
+              - cell "1 منخفض" [ref=f215e117]:
+                - generic [ref=f215e118]:
+                  - generic [ref=f215e122]: "1"
+                  - generic [ref=f215e123]: منخفض
+              - cell "2 متوسط" [ref=f215e124]:
+                - generic [ref=f215e125]:
+                  - generic [ref=f215e128]: "2"
+                  - generic [ref=f215e129]: متوسط
+              - cell "1 منخفض" [ref=f215e130]:
+                - generic [ref=f215e131]:
+                  - generic [ref=f215e135]: "1"
+                  - generic [ref=f215e136]: منخفض
+              - cell "2 متوسط" [ref=f215e137]:
+                - generic [ref=f215e138]:
+                  - generic [ref=f215e141]: "2"
+                  - generic [ref=f215e142]: متوسط
+              - cell "1 منخفض" [ref=f215e143]:
+                - generic [ref=f215e144]:
+                  - generic [ref=f215e148]: "1"
+                  - generic [ref=f215e149]: منخفض
+              - cell "2 متوسط" [ref=f215e150]:
+                - generic [ref=f215e151]:
+                  - generic [ref=f215e154]: "2"
+                  - generic [ref=f215e155]: متوسط
+            - row [ref=f215e156]:
+              - rowheader "الطقس عند الظهر" [ref=f215e157]
+              - cell "26°م رياح 12 كم/سا أمطار 0 مم" [ref=f215e158]:
+                - generic [ref=f215e159]:
+                  - generic [ref=f215e160]: 26°م
+                  - generic [ref=f215e161]: رياح 12 كم/سا
+                  - generic [ref=f215e162]: أمطار 0 مم
+              - cell "27°م رياح 15 كم/سا أمطار 0 مم" [ref=f215e163]:
+                - generic [ref=f215e164]:
+                  - generic [ref=f215e165]: 27°م
+                  - generic [ref=f215e166]: رياح 15 كم/سا
+                  - generic [ref=f215e167]: أمطار 0 مم
+              - cell "28°م رياح 18 كم/سا أمطار 0 مم" [ref=f215e168]:
+                - generic [ref=f215e169]:
+                  - generic [ref=f215e170]: 28°م
+                  - generic [ref=f215e171]: رياح 18 كم/سا
+                  - generic [ref=f215e172]: أمطار 0 مم
+              - cell "29°م رياح 21 كم/سا أمطار 4.2 مم" [ref=f215e173]:
+                - generic [ref=f215e174]:
+                  - generic [ref=f215e175]: 29°م
+                  - generic [ref=f215e176]: رياح 21 كم/سا
+                  - generic [ref=f215e177]: أمطار 4.2 مم
+              - cell "30°م رياح 24 كم/سا أمطار 0 مم" [ref=f215e178]:
+                - generic [ref=f215e179]:
+                  - generic [ref=f215e180]: 30°م
+                  - generic [ref=f215e181]: رياح 24 كم/سا
+                  - generic [ref=f215e182]: أمطار 0 مم
+              - cell "31°م رياح 27 كم/سا أمطار 0 مم" [ref=f215e183]:
+                - generic [ref=f215e184]:
+                  - generic [ref=f215e185]: 31°م
+                  - generic [ref=f215e186]: رياح 27 كم/سا
+                  - generic [ref=f215e187]: أمطار 0 مم
+            - row [ref=f215e188]:
+              - 'rowheader "الهواء: الغبار والدخان" [ref=f215e189]'
+              - cell "منخفض بسبب PM2.5" [ref=f215e190]:
+                - generic [ref=f215e191]:
+                  - text: منخفض
+                  - generic [ref=f215e192]: بسبب PM2.5
+              - cell "منخفض بسبب PM2.5" [ref=f215e193]:
+                - generic [ref=f215e194]:
+                  - text: منخفض
+                  - generic [ref=f215e195]: بسبب PM2.5
+              - cell "منخفض بسبب PM2.5" [ref=f215e196]:
+                - generic [ref=f215e197]:
+                  - text: منخفض
+                  - generic [ref=f215e198]: بسبب PM2.5
+              - cell "مرتفع بسبب PM2.5" [ref=f215e199]:
+                - generic [ref=f215e200]:
+                  - text: مرتفع
+                  - generic [ref=f215e201]: بسبب PM2.5
+              - cell "مرتفع بسبب PM2.5" [ref=f215e202]:
+                - generic [ref=f215e203]:
+                  - text: مرتفع
+                  - generic [ref=f215e204]: بسبب PM2.5
+              - cell "خارج مدى النموذج" [ref=f215e205]
+        - paragraph [ref=f215e206]: يصدر الديوان الوطني للأرصاد الجوية تنبيهاته قبل يوم تقريبًا، لذلك تبقى الأيام اللاحقة مفتوحة. الطقس هو قيمة النموذج عند الظهر. الهواء هو متوسط 24 ساعة من نموذج CAMS مقارنة بإرشادات منظمة الصحة العالمية.
+        - generic [ref=f215e207]:
+          - generic [ref=f215e208]:
+            - heading "خطر الحرائق اليوم" [level=3] [ref=f215e209]
+            - generic [ref=f215e210]:
+              - generic [ref=f215e211]: سلّم الخطر
+              - list [ref=f215e212]:
+                - listitem [ref=f215e213]:
+                  - generic [ref=f215e215]: "1"
+                  - generic [ref=f215e216]: منخفض
+                - listitem [ref=f215e217]:
+                  - generic [ref=f215e219]: "2"
+                  - generic [ref=f215e220]: متوسط
+                - listitem [ref=f215e221]:
+                  - generic [ref=f215e223]: "3"
+                  - generic [ref=f215e224]: مرتفع
+                - listitem [ref=f215e225]:
+                  - generic [ref=f215e227]: "4"
+                  - generic [ref=f215e228]: مرتفع جدًا
+                - listitem [ref=f215e229]:
+                  - generic [ref=f215e231]: "5"
+                  - generic [ref=f215e232]: أقصى
+          - generic [ref=f215e233]:
+            - generic [ref=f215e234]:
+              - generic [ref=f215e235]: "22"
+              - generic [ref=f215e236]: منخفض
+              - generic [ref=f215e241]: مؤشر الخطر
+            - 'img "مستوى الخطر: 1/5, منخفض" [ref=f215e242]'
+            - paragraph [ref=f215e245]: مؤشر أعلى من 64٪ من السنوات في هذا التاريخ
+            - paragraph [ref=f215e246]: ظروف عادية. الحرائق تبقى سهلة السيطرة. لا تترك نارًا دون مراقبة.
+          - paragraph [ref=f215e247]: "لا مقارنة صالحة من EFFIS حاليًا: يُجلب المنتج الأوروبي يوميًا ويُرفض عندما يفشل حسابه في اختبارات الجودة لدينا."
+        - group [ref=f215e248]:
+          - generic "ساعة بساعة، الـ48 ساعة القادمة" [active] [ref=f215e249] [cursor=pointer]
+          - region [ref=f215e254]:
+            - heading "توقعات الطقس · 48 ساعة" [level=2] [ref=f215e255]
+            - paragraph [ref=f215e256]: الشبلي
+            - generic [ref=f215e257]:
+              - paragraph [ref=f215e258]: توقعات الطقس غير متاحة لهذه البلدية.
+              - button "إعادة المحاولة" [ref=f215e259]
+            - paragraph [ref=f215e260]: توقعات نموذج عند نقطة شبكة قرب البلدية، وليست رصدًا أو كشفًا للبرق. لا تصف الولاية بأكملها.
+            - link "Open-Meteo" [ref=f215e261] [cursor=pointer]:
+              - /url: https://open-meteo.com/
+            - region [ref=f215e262]:
+              - heading "التنبيهات الرسمية للأرصاد الجوية لهذه الولاية" [level=3] [ref=f215e263]
+              - paragraph [ref=f215e264]: التنبيهات الرسمية تخص الولاية. اختلاف توقعات نقطة الشبكة أو غيابها لا ينفيها.
+              - article [ref=f215e266]:
+                - paragraph [ref=f215e267]: تنبيه قادم
+                - paragraph [ref=f215e268]: Orages
+                - paragraph [ref=f215e269]: qa
+                - paragraph [ref=f215e270]: "فترة صلاحية التنبيه: 25 سبتمبر، 02:19 م – 25 سبتمبر، 10:19 م · صدر في: 25 سبتمبر، 06:19 ص"
+                - paragraph [ref=f215e271]: "المقارنة بالنموذج غير متاحة: لم تُحمّل توقعات."
+                - paragraph [ref=f215e272]: التغطية الزمنية لا تعني الاتفاق. بعض القيم قد تكون غير معروفة؛ توقعات نقطة الشبكة لا تؤكد تنبيه الولاية ولا تنفيه.
+      - region [ref=f215e41]:
+        - heading "أين الوضع أسوأ في الجزائر" [level=2] [ref=f215e42]
+        - paragraph [ref=f215e43]: "اليوم وغدًا: كل تنبيهات الأرصاد الجوية، وخطر الحرائق من مستوى مرتفع فما فوق."
+        - list [ref=f215e65]:
+          - listitem [ref=f215e66]:
+            - button "وهران خطر الحرائق أقصى" [ref=f215e67]:
+              - generic [aria-hidden] [ref=f215e68]: "5"
+              - generic [ref=f215e69]: وهران
+              - generic [ref=f215e70]: خطر الحرائق أقصى
+          - listitem [ref=f215e72]:
+            - button "تيزي وزو خطر الحرائق مرتفع جدًا" [ref=f215e73]:
+              - generic [aria-hidden] [ref=f215e74]: "4"
+              - generic [ref=f215e75]: تيزي وزو
+              - generic [ref=f215e76]: خطر الحرائق مرتفع جدًا
+          - listitem [ref=f215e78]:
+            - 'button "ورقلة معتدل: أمطار خطر الحرائق مرتفع" [ref=f215e79]':
+              - generic [aria-hidden] [ref=f215e80]: "3"
+              - generic [ref=f215e81]: ورقلة
+              - generic [ref=f215e82]:
+                - generic [ref=f215e83]: "معتدل: أمطار"
+                - generic [ref=f215e84]: خطر الحرائق مرتفع
+          - listitem [ref=f215e85]:
+            - 'button "البليدة شديد: عواصف رعدية" [ref=f215e86]':
+              - generic [aria-hidden] [ref=f215e87]: "3"
+              - generic [ref=f215e88]: البليدة
+              - generic [ref=f215e89]: "شديد: عواصف رعدية"
+  - contentinfo [ref=f215e49]:
+    - generic [ref=f215e50]:
+      - generic [ref=f215e51]: نذير
+      - link "حول" [ref=f215e52] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=f215e53] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=f215e54] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=f215e55] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=f215e56] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=f215e57] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f215e58]: "المصادر: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

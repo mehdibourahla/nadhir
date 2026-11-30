@@ -1,0 +1,34 @@
+<h2>All incident types × confidence</h2>
+<p class="subtitle">One rule for the whole map: <b>the icon = the type</b>, <b>the color = who says so</b>, <b>the shape = how precise the location is</b>, <b>the opacity = how fresh it is</b>. Four independent channels, so a citizen never has to guess.</p>
+
+<h3>1. The confidence ladder (same for every type)</h3>
+<table style="width:100%;border-collapse:collapse;font-size:13px">
+  <tr style="text-align:left;border-bottom:2px solid #ccc"><th>Level</th><th>Who says so</th><th>Color</th><th>Push</th><th>Label (FR)</th></tr>
+  <tr style="border-bottom:1px solid #eee"><td><b>Official</b></td><td>Protection Civile, ONM, relayed authority</td><td><span style="background:#c0392b;color:#fff;padding:1px 6px;border-radius:3px">solid</span> (red fire, orange ONM…)</td><td>yes</td><td>« Protection civile, 09:10 »</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td><b>Corroborated</b></td><td>2 independent kinds of evidence (satellite + citizen, 2 ITA reports + citizen…)</td><td><span style="background:#e67e22;color:#fff;padding:1px 6px;border-radius:3px">solid, lighter</span></td><td>yes, for Zones and Subscriptions</td><td>« Probable, 2 sources »</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td><b>Single source</b></td><td>one satellite, one citizen, one ITA post</td><td><span style="background:#9e9e9e;color:#fff;padding:1px 6px;border-radius:3px">grey</span></td><td>no</td><td>« Signalé par… , non vérifié »</td></tr>
+  <tr><td><b>Model</b></td><td>FWI, CAMS smoke/dust</td><td>layer, off by default</td><td>no (except to a Zone owner who opted in)</td><td>« Prévision »</td></tr>
+</table>
+
+<h3 style="margin-top:20px">2. Every type, and how it moves up the ladder</h3>
+<table style="width:100%;border-collapse:collapse;font-size:12.5px">
+  <tr style="text-align:left;border-bottom:2px solid #ccc"><th>Type</th><th>Sources today</th><th>Start level</th><th>How it moves up</th><th>Shape</th><th>Lease (proposal)</th></tr>
+  <tr style="border-bottom:1px solid #eee"><td>🔥 Fire</td><td>FIRMS, FCI, S3</td><td>Single (heat signal)</td><td>+ forest / extreme FWI / citizen → Probable; DGPC → Official</td><td>point</td><td>6 h, extended by each look</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td>🔥 Fire</td><td>DGPC bulletin/Telegram</td><td>Official</td><td>n/a</td><td>commune</td><td>24 h after the last mention</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td>🔥 Fire</td><td>Citizen "sighting"</td><td>Single</td><td>+ satellite or 2nd citizen → Probable</td><td>point</td><td>3 h</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td>🌧 Weather</td><td>ONM (rain, storm, sand, wind, heat)</td><td>Official</td><td>n/a</td><td>wilaya</td><td>ONM's expiry, or replaced by the next bulletin</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td>🌊 Flood</td><td>ITA (allowed, none yet)</td><td>Single</td><td>+ citizen or an ONM rain warning in the same wilaya → Probable</td><td>commune</td><td>6 h</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td>🚧 Road</td><td>ITA (27), citizen "road_blocked"</td><td>Single</td><td>2 independent sources → Probable</td><td>point / segment</td><td>2 h</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td>🆘 Person trapped</td><td>Citizen</td><td>Single, <b>never public</b></td><td>moderator or authority only</td><td>n/a</td><td>n/a (SOS rule: call 14)</td></tr>
+  <tr style="border-bottom:1px solid #eee"><td>⚠ Danger level</td><td>FWI (+ percentile)</td><td>Model</td><td>n/a</td><td>commune</td><td>daily forecast</td></tr>
+  <tr><td>💨 Smoke/dust</td><td>CAMS PM2.5/dust</td><td>Model</td><td>n/a</td><td>grid</td><td>hourly forecast</td></tr>
+</table>
+
+<h3 style="margin-top:20px">3. What it looks like on the map</h3>
+<div class="cards">
+  <div class="card"><div class="card-image" style="text-align:center;padding:14px;font-size:26px"><span style="display:inline-block;width:34px;height:34px;border-radius:50%;background:#c0392b;color:#fff;line-height:34px;font-size:18px">🔥</span> <span style="display:inline-block;width:28px;height:28px;border-radius:50%;background:#e67e22;color:#fff;line-height:28px;font-size:15px">🔥</span> <span style="display:inline-block;width:20px;height:20px;border-radius:50%;background:#bdbdbd;line-height:20px;font-size:11px">🔥</span> <span style="display:inline-block;width:20px;height:20px;border-radius:50%;border:1px dashed #999;line-height:20px;font-size:11px;opacity:.5">🔥</span></div><div class="card-body"><h3>Same icon, 4 states</h3><p>Official · Probable · Single source · Fading</p></div></div>
+  <div class="card"><div class="card-image" style="text-align:center;padding:14px;font-size:26px"><span style="display:inline-block;width:28px;height:28px;border-radius:50%;background:#e67e22;color:#fff;line-height:28px;font-size:15px">🚧</span> <span style="display:inline-block;width:20px;height:20px;border-radius:50%;background:#bdbdbd;line-height:20px;font-size:11px">🚧</span> <span style="display:inline-block;width:28px;height:28px;border-radius:50%;background:#e67e22;color:#fff;line-height:28px;font-size:15px">🌊</span></div><div class="card-body"><h3>Other types, same grammar</h3><p>A grey road item is a single post; orange means two sources.</p></div></div>
+  <div class="card"><div class="card-image" style="padding:14px"><div style="height:44px;background:#f2994a55;border:1px solid #e07b00;border-radius:4px;font-size:11px;padding:4px">🌧 ONM wilaya: tint</div></div><div class="card-body"><h3>Area = tint, point = marker</h3><p>ONM and DGPC-by-commune are drawn as areas; the rest as points.</p></div></div>
+</div>
+
+<p class="subtitle" style="margin-top:14px"><b>Deliberate rule:</b> only an authority gets solid red. Nadhir can reach orange on its own, never red. That keeps the glossary rule "Confirmed = official only" visible on the map itself.</p>

@@ -1,0 +1,43 @@
+[     241ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5391/node_modules/.vite/deps/react-dom_client.js?v=9097526d:14335
+[  131219ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  131280ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  131281ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  131281ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  474780ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  483612ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  503693ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  503695ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  503724ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  503892ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[ 9378166ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5391/@vite/client:1002
+[ 9379070ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5391/node_modules/.vite/deps/react-dom_client.js?v=9097526d:14335

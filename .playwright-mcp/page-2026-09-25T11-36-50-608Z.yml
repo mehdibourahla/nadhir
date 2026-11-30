@@ -1,0 +1,66 @@
+- generic [ref=f224e2]:
+  - banner [ref=f224e3]:
+    - generic [ref=f224e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f224e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f224e7]: Nadhir
+        - generic [ref=f224e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f224e9]:
+        - link "Live map" [ref=f224e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f224e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f224e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f224e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f224e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f224e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f224e16]:
+        - 'button "Language: English" [ref=f224e17]': EN
+        - button "Area alerts" [ref=f224e18]
+        - 'button "Theme: dark. Switch to follow your device" [ref=f224e22]'
+        - link "Sign in" [ref=f224e25] [cursor=pointer]:
+          - /url: /auth?returnTo=%2Fzones
+  - main [ref=f224e26]:
+    - generic [ref=f224e27]:
+      - link "Back to map" [ref=f224e28] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f224e31]:
+        - heading "Welcome back" [level=1] [ref=f224e36]
+        - paragraph [ref=f224e37]: Sign in to manage your zones, alerts and account.
+        - generic [ref=f224e38]:
+          - button "Continue with Google" [ref=f224e39]
+          - generic [ref=f224e45]: or continue with email
+          - generic [ref=f224e48]:
+            - text: Email
+            - textbox "Email" [ref=f224e49]
+          - generic [ref=f224e50]:
+            - generic [ref=f224e51]: Password
+            - generic [ref=f224e52]:
+              - textbox "Password" [ref=f224e53]
+              - button "Show password" [ref=f224e54]
+          - button "Forgot password?" [ref=f224e59]
+          - button "Sign in" [ref=f224e60]
+        - generic [ref=f224e61]:
+          - button "New to Nadhir? Create an account" [ref=f224e62]
+          - button "Need another confirmation email?" [ref=f224e63]
+      - paragraph [ref=f224e64]: The map, forecasts and fire Survival guide remain available without an account.
+  - contentinfo [ref=f224e65]:
+    - generic [ref=f224e66]:
+      - generic [ref=f224e67]: Nadhir
+      - link "About" [ref=f224e68] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f224e69] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f224e70] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f224e71] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f224e72] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f224e73] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f224e74]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

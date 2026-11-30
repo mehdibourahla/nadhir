@@ -1,0 +1,132 @@
+- generic [ref=f36e2]:
+  - banner [ref=f36e3]:
+    - generic [ref=f36e4]:
+      - link "Nadhir" [ref=f36e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Live map" [ref=f36e8]:
+        - link "Live map" [ref=f36e9] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f36e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f36e11] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f36e12] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f36e13] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f36e14] [cursor=pointer]:
+          - /url: /contribute
+        - link "Admin" [ref=f36e39] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=f36e15]:
+        - 'button "Language: English" [ref=f36e16]': EN
+        - button "Area alerts" [ref=f36e17]
+        - 'button "Theme: follows your device — switch to light" [ref=f36e21]'
+        - button "Account menu for local-admin" [ref=f36e40]:
+          - generic [aria-hidden] [ref=f36e41]: L
+  - main [ref=f36e28]:
+    - generic [ref=f36e44]:
+      - generic [ref=f36e45]:
+        - complementary [ref=f36e46]:
+          - navigation "Operations" [ref=f36e47]:
+            - list [ref=f36e49]:
+              - listitem [ref=f36e50]:
+                - link "Overview" [ref=f36e51] [cursor=pointer]:
+                  - /url: /admin
+            - generic [ref=f36e56]:
+              - paragraph [ref=f36e57]: Review
+              - list [ref=f36e58]:
+                - listitem [ref=f36e59]:
+                  - link "ITA publications 1" [ref=f36e60] [cursor=pointer]:
+                    - /url: /admin/ita
+                    - generic [ref=f36e64]: ITA publications
+                    - generic [ref=f36e65]: "1"
+                - listitem [ref=f36e66]:
+                  - link "Fires 21" [ref=f36e67] [cursor=pointer]:
+                    - /url: /admin/fires
+                    - generic [ref=f36e70]: Fires
+                    - generic [ref=f36e71]: "21"
+                - listitem [ref=f36e72]:
+                  - link "Citizen reports 3" [ref=f36e73] [cursor=pointer]:
+                    - /url: /admin/reports
+                    - generic [ref=f36e76]: Citizen reports
+                    - generic [ref=f36e77]: "3"
+                - listitem [ref=f36e78]:
+                  - link "Translations" [ref=f36e79] [cursor=pointer]:
+                    - /url: /admin/translations
+                - listitem [ref=f36e85]:
+                  - link "Ideas" [ref=f36e86] [cursor=pointer]:
+                    - /url: /admin/ideas
+            - generic [ref=f36e90]:
+              - paragraph [ref=f36e91]: Operations
+              - list [ref=f36e92]:
+                - listitem [ref=f36e93]:
+                  - link "Sources 4" [ref=f36e94] [cursor=pointer]:
+                    - /url: /admin/sources
+                    - generic [ref=f36e97]: Sources
+                    - generic [ref=f36e98]: "4"
+                - listitem [ref=f36e99]:
+                  - link "Broadcasts" [ref=f36e100] [cursor=pointer]:
+                    - /url: /admin/broadcasts
+                - listitem [ref=f36e105]:
+                  - link "Risk" [ref=f36e106] [cursor=pointer]:
+                    - /url: /admin/risk
+            - generic [ref=f36e111]:
+              - paragraph [ref=f36e112]: Reference
+              - list [ref=f36e113]:
+                - listitem [ref=f36e114]:
+                  - link "Incidents" [ref=f36e115] [cursor=pointer]:
+                    - /url: /admin/incidents
+                - listitem [ref=f36e122]:
+                  - link "Places" [ref=f36e123] [cursor=pointer]:
+                    - /url: /admin/places
+            - generic [ref=f36e128]:
+              - paragraph [ref=f36e129]: Administration
+              - list [ref=f36e130]:
+                - listitem [ref=f36e131]:
+                  - link "People" [ref=f36e132] [cursor=pointer]:
+                    - /url: /admin/people
+                - listitem [ref=f36e139]:
+                  - link "Tools" [ref=f36e140] [cursor=pointer]:
+                    - /url: /admin/tools
+                - listitem [ref=f36e144]:
+                  - link "Audit" [ref=f36e145] [cursor=pointer]:
+                    - /url: /admin/audit
+        - main [ref=f36e150]:
+          - generic [ref=f36e151]:
+            - generic [ref=f36e153]:
+              - heading "Audit" [level=1] [ref=f36e154]
+              - paragraph [ref=f36e155]: Every recorded change, newest first.
+            - generic [ref=f36e156]:
+              - generic [ref=f36e157]:
+                - button "People" [ref=f36e158] [cursor=pointer]
+                - button "Automated" [active] [pressed] [ref=f36e159] [cursor=pointer]
+                - button "Everything" [ref=f36e160] [cursor=pointer]
+                - combobox "Area" [ref=f36e161]:
+                  - option "All areas" [selected]
+                  - option "Sources"
+                  - option "Fires"
+                  - option "Risk"
+                  - option "Incidents"
+                  - option "Broadcasts"
+                  - option "Review queues"
+                  - option "Places"
+                  - option "People"
+              - paragraph [ref=f36e162]: Nothing recorded for this filter.
+      - region "Notifications alt+T"
+  - contentinfo [ref=f36e29]:
+    - generic [ref=f36e30]:
+      - generic [ref=f36e31]: Nadhir
+      - link "About" [ref=f36e32] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f36e33] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f36e34] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f36e35] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f36e36] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f36e37] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f36e38]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

@@ -1,0 +1,56 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: Nadhir
+        - generic [ref=e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=e9]:
+        - link "Live map" [ref=e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=e16]:
+        - 'button "Language: English" [ref=e17]': EN
+        - button "Area alerts" [ref=e18]
+        - 'button "Theme: dark. Switch to follow your device" [ref=e22]'
+        - link "Sign in" [ref=e25] [cursor=pointer]:
+          - /url: /auth?returnTo=%2F%3Fhazard%3Dall%26ended%3Dfalse%26candidates%3Dfalse%26lightning%3Dfalse
+  - main [ref=e26]:
+    - generic [ref=e27]:
+      - region "Hazards and warnings around you" [ref=e28]:
+        - status "Loading" [ref=e29]
+      - generic "Filters" [ref=e30]:
+        - button "Use my location" [disabled] [ref=e31]
+        - button "Filters" [ref=e34]
+        - button "Weather forecast" [ref=e39]
+        - button "Help" [ref=e45]
+      - region "List" [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - heading "Across Algeria" [level=1] [ref=e51]
+            - paragraph [ref=e52]: Loading
+          - link "Report" [ref=e53] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=e57]
+          - button "Collapse list" [ref=e61]
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - searchbox "Search a commune or wilaya" [ref=e68]
+            - generic "Filters" [ref=e69]:
+              - button "All" [pressed] [ref=e70]
+              - button "Fire" [ref=e74]
+              - button "Weather" [ref=e77]
+              - button "Road" [ref=e81]
+              - button "Earthquake" [ref=e86]
+              - button "Other" [ref=e89]
+          - status [ref=e93]: Loading…
+          - button "Some sources are delayed or unavailable" [ref=e96]

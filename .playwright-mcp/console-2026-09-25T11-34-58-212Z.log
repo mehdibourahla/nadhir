@@ -1,0 +1,47 @@
+[     350ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:14335
+[     435ms] [ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <MatchInnerImpl match={{id:"__root__/", ...}}>
+      <RootComponent>
+        <I18nextProvider i18n={{observers:{}, ...}}>
+          <QueryClientProvider client={{}}>
+            <TooltipProvider delayDuration={200}>
+              <TooltipProviderProvider scope={undefined} isOpenDelayedRef={{current:true}} delayDuration={200} ...>
+                <div className="flex min-h...">
+                  <AlertNotifier>
+                  <SiteHeader>
+                    <header className="sticky top...">
+                      <div className="mx-auto fl...">
+                        <MobileNav>
+                        <a>
+                        <nav>
+                        <div className="ms-auto fl...">
+                          <LanguageSwitcher>
+                          <SubscribeBell>
+                          <ThemeToggle>
+                            <button
+                              type="button"
+                              onClick={function onClick}
++                             aria-label="Theme: follows your device. Switch to light"
+-                             aria-label="Theme: follows your device — switch to light"
++                             title="Theme: follows your device. Switch to light"
+-                             title="Theme: follows your device — switch to light"
+                              className="rounded-md p-1.5 text-muted-foreground transition-colors hover:bg-muted hover..."
+                            >
+                          ...
+                  ...
+ @ http://localhost:5199/@vite/client:532
+[     471ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    1477ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    3483ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028

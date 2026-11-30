@@ -1,0 +1,102 @@
+- generic [ref=f281e2]:
+  - banner [ref=f281e3]:
+    - generic [ref=f281e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f281e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f281e7]: Nadhir
+        - generic [ref=f281e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f281e9]:
+        - link "Live map" [ref=f281e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f281e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f281e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f281e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f281e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f281e15] [cursor=pointer]:
+          - /url: /contribute
+        - link "Admin" [ref=f281e16] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=f281e17]:
+        - 'button "Language: English" [ref=f281e18]': EN
+        - button "Area alerts" [ref=f281e19]
+        - 'button "Theme: light. Switch to dark" [ref=f281e23]'
+        - button "Account menu for local-admin" [ref=f281e30]:
+          - generic [aria-hidden] [ref=f281e31]: L
+          - generic [ref=f281e32]: local-admin
+  - main [ref=f281e35]:
+    - generic [ref=f281e36]:
+      - region "Hazards and warnings around you" [ref=f281e37]:
+        - region "Live map" [ref=f281e38]:
+          - generic [ref=f281e39]:
+            - region "Map" [ref=f281e40]
+            - generic:
+              - generic [ref=f281e41]:
+                - button "Zoom in" [ref=f281e42] [cursor=pointer]
+                - button "Zoom out" [ref=f281e44] [cursor=pointer]
+              - group [ref=f281e46]:
+                - generic "Toggle attribution" [ref=f281e47] [cursor=pointer]
+                - generic [ref=f281e48]:
+                  - text: ©
+                  - link "CARTO" [ref=f281e49] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f281e50] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f281e51]:
+        - button "Use my location" [ref=f281e52]
+        - button "Filters" [ref=f281e55]
+        - button "Weather forecast" [ref=f281e60]
+        - button "Help" [ref=f281e66]
+      - region "List" [ref=f281e69]:
+        - generic [ref=f281e70]:
+          - button "Back" [active] [ref=f281e121]
+          - generic [ref=f281e71]:
+            - heading "Source coverage" [level=1] [ref=f281e164]
+            - paragraph [ref=f281e73]: Around you
+          - button "Collapse list" [ref=f281e82]
+        - generic [ref=f281e86]:
+          - generic [ref=f281e165]:
+            - list [ref=f281e166]:
+              - listitem [ref=f281e167]:
+                - generic [ref=f281e168]: Protection Civile (DGPC) Telegram
+                - generic [ref=f281e173]: Unavailable
+                - generic [ref=f281e174]: No valid data yet
+                - generic [ref=f281e175]: Never validated
+                - generic [ref=f281e176]: "Last successful collection: No valid data yet · Processing: 0 queued · 0 need review"
+              - listitem [ref=f281e177]:
+                - generic [ref=f281e178]: EUMETSAT MTG FCI
+                - generic [ref=f281e183]: Stale
+                - generic [ref=f281e184]: Valid data 3 days ago
+                - generic [ref=f281e185]: Last validated 3 days ago · The latest run failed internally
+              - listitem [ref=f281e186]:
+                - generic [ref=f281e187]: NASA FIRMS (VIIRS/MODIS)
+                - generic [ref=f281e192]: Stale
+                - generic [ref=f281e193]: Valid data 3 days ago
+                - generic [ref=f281e194]: Last validated 3 days ago · The latest run failed internally
+              - listitem [ref=f281e195]:
+                - generic [ref=f281e196]: Detection fusion
+                - generic [ref=f281e201]: Unavailable
+                - generic [ref=f281e202]: No valid data yet
+                - generic [ref=f281e203]: Never validated
+              - listitem [ref=f281e204]:
+                - generic [ref=f281e205]: Info Trafic Algérie — website
+                - generic [ref=f281e210]: Unavailable
+                - generic [ref=f281e211]: No valid data yet
+                - generic [ref=f281e212]: Never validated
+                - generic [ref=f281e213]: "Last successful collection: No valid data yet · Processing: 0 queued · 0 need review"
+              - listitem [ref=f281e214]:
+                - generic [ref=f281e215]: ONM vigilance (Météo Algérie)
+                - generic [ref=f281e220]: Unavailable
+                - generic [ref=f281e221]: No valid data yet
+                - generic [ref=f281e222]: Never validated · The latest run failed internally
+            - paragraph [ref=f281e223]: Some sources are delayed or unavailable
+            - paragraph [ref=f281e224]: Checked this minute
+            - button "Refresh" [ref=f281e225]
+            - link "Source coverage" [ref=f281e231] [cursor=pointer]:
+              - /url: /status
+          - button "Some sources are delayed or unavailable" [ref=f281e117]

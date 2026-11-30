@@ -1,0 +1,129 @@
+- generic [ref=f233e2]:
+  - banner [ref=f233e3]:
+    - generic [ref=f233e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f233e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f233e7]: Nadhir
+        - generic [ref=f233e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f233e9]:
+        - link "Live map" [ref=f233e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f233e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f233e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f233e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f233e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f233e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f233e16]:
+        - 'button "Language: English" [ref=f233e17]': EN
+        - button "Area alerts" [ref=f233e18]
+        - 'button "Theme: follows your device. Switch to light" [ref=f233e22]'
+        - status [ref=f233e25]:
+          - generic [ref=f233e28]: Loading
+  - main [ref=f233e29]:
+    - generic [ref=f233e30]:
+      - generic [ref=f233e31]:
+        - heading "History & statistics" [level=1] [ref=f233e32]
+        - button "Export CSV" [ref=f233e33]
+      - generic [ref=f233e37]:
+        - generic [ref=f233e38]:
+          - generic [ref=f233e39]: Hazard
+          - combobox "Hazard" [ref=f233e40]:
+            - option "All hazards" [selected]
+            - option "Fires"
+            - option "ONM warnings"
+            - option "Road incidents"
+        - generic [ref=f233e41]:
+          - generic [ref=f233e42]: Wilaya
+          - combobox "Wilaya" [ref=f233e43]:
+            - option "All wilayas" [selected]
+            - option "Adrar"
+            - option "Chlef"
+            - option "Laghouat"
+            - option "Oum El Bouaghi"
+            - option "Batna"
+            - option "Bejaia"
+            - option "Biskra"
+            - option "Bechar"
+            - option "Blida"
+            - option "Bouira"
+            - option "Tamanrasset"
+            - option "Tébessa"
+            - option "Tlemcen"
+            - option "Tiaret"
+            - option "Tizi Ouzou"
+            - option "Algiers"
+            - option "Djelfa"
+            - option "Jijel"
+            - option "Setif"
+            - option "Saïda"
+            - option "Skikda"
+            - option "Sidi Bel Abbès"
+            - option "Annaba"
+            - option "Guelma"
+            - option "Constantine"
+            - option "Médéa"
+            - option "Mostaganem"
+            - option "M'Sila"
+            - option "Mascara"
+            - option "Ouargla"
+            - option "Oran"
+            - option "El Bayadh"
+            - option "Illizi"
+            - option "Bordj Bou Arreridj"
+            - option "Boumerdes"
+            - option "El Tarf"
+            - option "Tinduf"
+            - option "Tissemsilt"
+            - option "El Oued"
+            - option "Khenchela"
+            - option "Souk Ahras"
+            - option "Tipaza"
+            - option "Mila"
+            - option "Aïn Defla"
+            - option "Naâma"
+            - option "Aïn Témouchent"
+            - option "Ghardaia"
+            - option "Relizane"
+            - option "Timimoun"
+            - option "Bordj Badji Mokhtar"
+            - option "Ouled Djellal"
+            - option "Beni Abbes"
+            - option "In Salah"
+            - option "In Guezzam"
+            - option "Touggourt"
+            - option "Djanet"
+            - option "El M'Ghair"
+            - option "El Menia"
+            - option "Aflou"
+            - option "Barika"
+            - option "El Kantara"
+            - option "Bir El Ater"
+            - option "El Aricha"
+            - option "Ksar Chellala"
+            - option "Aïn Oussara"
+            - option "Messaad"
+            - option "Ksar El Boukhari"
+            - option "Bou Saâda"
+            - option "El Abiodh Sidi Cheikh"
+      - status [ref=f233e44]
+  - contentinfo [ref=f233e48]:
+    - generic [ref=f233e49]:
+      - generic [ref=f233e50]: Nadhir
+      - link "About" [ref=f233e51] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f233e52] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f233e53] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f233e54] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f233e55] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f233e56] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f233e57]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

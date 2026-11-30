@@ -1,0 +1,48 @@
+- generic [ref=f216e2]:
+  - banner [ref=f216e3]:
+    - generic [ref=f216e4]:
+      - button "القائمة" [ref=f216e5]
+      - link "نذير" [ref=f216e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f216e10]:
+        - 'button "اللغة: العربية" [ref=f216e11]': AR
+        - button "تنبيهات منطقتك" [ref=f216e12]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=f216e16]'
+        - status [ref=f216e19]:
+          - generic [ref=f216e22]: جارٍ التحميل
+  - main [ref=f216e23]:
+    - generic [ref=f216e24]:
+      - heading "توقعات المخاطر" [level=1] [ref=f216e25]
+      - status [ref=f216e27]
+      - generic [ref=f216e29]:
+        - heading "اختر بلدية" [level=2] [ref=f216e30]
+        - status [ref=f216e31]
+      - region [ref=f216e36]:
+        - heading "أين الوضع أسوأ في الجزائر" [level=2] [ref=f216e37]
+        - paragraph [ref=f216e38]: "اليوم وغدًا: كل تنبيهات الأرصاد الجوية، وخطر الحرائق من مستوى مرتفع فما فوق."
+        - status [ref=f216e39]
+  - contentinfo [ref=f216e44]:
+    - generic [ref=f216e45]:
+      - generic [ref=f216e46]: نذير
+      - link "حول" [ref=f216e47] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=f216e48] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=f216e49] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=f216e50] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=f216e51] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=f216e52] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f216e53]: "المصادر: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "الخريطة المباشرة" [ref=f216e54]:
+    - link "الخريطة المباشرة" [ref=f216e55] [cursor=pointer]:
+      - /url: /
+    - link "التوقعات" [ref=f216e59] [cursor=pointer]:
+      - /url: /forecast
+    - link "تنبيهاتي" [ref=f216e62] [cursor=pointer]:
+      - /url: /alerts
+    - link "الإعدادات" [ref=f216e66] [cursor=pointer]:
+      - /url: /settings

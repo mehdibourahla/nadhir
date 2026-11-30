@@ -1,0 +1,91 @@
+- generic [ref=f262e2]:
+  - banner [ref=f262e3]:
+    - generic [ref=f262e4]:
+      - button "Menu" [ref=f262e5]
+      - link "Nadhir" [ref=f262e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f262e10]:
+        - 'button "Language: English" [ref=f262e11]': EN
+        - button "Area alerts" [ref=f262e12]
+        - 'button "Theme: light. Switch to dark" [ref=f262e80]'
+        - button "Account menu for local-admin" [ref=f262e87]:
+          - generic [aria-hidden] [ref=f262e88]: L
+  - main [ref=f262e23]:
+    - generic [ref=f262e24]:
+      - region "Hazards and warnings around you" [ref=f262e25]:
+        - region "Live map" [ref=f262e89]:
+          - generic [ref=f262e90]:
+            - region "Map" [ref=f262e91]
+            - generic:
+              - generic [ref=f262e92]:
+                - button "Zoom in" [ref=f262e93] [cursor=pointer]
+                - button "Zoom out" [ref=f262e95] [cursor=pointer]
+              - group [ref=f262e97]:
+                - generic "Toggle attribution" [ref=f262e98] [cursor=pointer]
+                - generic [ref=f262e99]:
+                  - text: ©
+                  - link "CARTO" [ref=f262e100] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f262e101] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f262e27]:
+        - button "Use my location" [ref=f262e28]
+        - button "Filters" [ref=f262e31]
+        - button "Weather forecast" [ref=f262e36]
+        - button "Help" [ref=f262e42]
+      - button "Search a commune or wilaya" [ref=f262e45]
+      - region "List" [ref=f262e49]:
+        - button "Collapse list" [expanded] [active] [ref=f262e103]
+        - generic [ref=f262e52]:
+          - generic [ref=f262e53]:
+            - heading "Tizi Ouzou" [level=1] [ref=f262e102]
+            - paragraph [ref=f262e55]: "Wilayas under ONM warning: 1 · Road reports: 1"
+          - link "Report" [ref=f262e56] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=f262e60]
+        - generic [ref=f262e104]:
+          - generic [ref=f262e105]:
+            - generic [ref=f262e106]:
+              - searchbox "Search a commune or wilaya" [ref=f262e107]
+              - button "Save this place" [ref=f262e108]
+            - generic "Filters" [ref=f262e111]:
+              - button "All" [pressed] [ref=f262e112]
+              - button "Fire" [ref=f262e116]
+              - button "Weather" [ref=f262e119]
+              - button "Road" [ref=f262e123]
+              - button "Other" [ref=f262e128]
+          - generic [ref=f262e131]:
+            - paragraph [ref=f262e132]: Citizen reports within 20 km of a commune centre are nearby reports, not verified administrative matches.
+            - generic [ref=f262e134]:
+              - heading "Official warnings and reports" [level=2] [ref=f262e135]
+              - generic [ref=f262e136]:
+                - button "ONM warning Pluies orageuses sur Tizi Ouzou Current Tizi Ouzou 30 minutes ago Area-level information. The marker shows the area centre, not the exact incident location." [ref=f262e137]:
+                  - generic [ref=f262e143]:
+                    - generic [ref=f262e144]: ONM warning
+                    - generic [ref=f262e145]: Pluies orageuses sur Tizi Ouzou
+                    - generic [ref=f262e146]: Current
+                  - generic [ref=f262e147]:
+                    - generic [ref=f262e148]: Tizi Ouzou
+                    - time [ref=f262e149]: 30 minutes ago
+                  - generic [ref=f262e150]: Area-level information. The marker shows the area centre, not the exact incident location.
+                - button "Official source Road · Tizi Ouzou Ongoing Tizi Ouzou 1 hour ago Area-level information. The marker shows the area centre, not the exact incident location." [ref=f262e151]:
+                  - generic [ref=f262e158]:
+                    - generic [ref=f262e159]: Official source
+                    - generic [ref=f262e160]: Road · Tizi Ouzou
+                    - generic [ref=f262e161]: Ongoing
+                  - generic [ref=f262e162]:
+                    - generic [ref=f262e163]: Tizi Ouzou
+                    - time [ref=f262e164]: 1 hour ago
+                  - generic [ref=f262e165]: Area-level information. The marker shows the area centre, not the exact incident location.
+          - button "Some sources are delayed or unavailable" [ref=f262e166]
+  - navigation "Live map" [ref=f262e64]:
+    - link "Live map" [ref=f262e65] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f262e69] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f262e72] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f262e76] [cursor=pointer]:
+      - /url: /settings

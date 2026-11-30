@@ -1,0 +1,135 @@
+- generic [active] [ref=f231e1]:
+  - generic [ref=f231e2]:
+    - banner [ref=f231e3]:
+      - generic [ref=f231e4]:
+        - link "Nadhir Local hazards and alerts for Algeria" [ref=f231e5] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f231e7]: Nadhir
+          - generic [ref=f231e8]: Local hazards and alerts for Algeria
+        - navigation "Live map" [ref=f231e9]:
+          - link "Live map" [ref=f231e10] [cursor=pointer]:
+            - /url: /
+          - link "Forecast" [ref=f231e11] [cursor=pointer]:
+            - /url: /forecast
+          - link "History" [ref=f231e12] [cursor=pointer]:
+            - /url: /history
+          - link "Sources" [ref=f231e13] [cursor=pointer]:
+            - /url: /status
+          - link "About" [ref=f231e14] [cursor=pointer]:
+            - /url: /about
+          - link "Contribute" [ref=f231e15] [cursor=pointer]:
+            - /url: /contribute
+          - link "Admin" [ref=f231e58] [cursor=pointer]:
+            - /url: /admin
+        - generic [ref=f231e16]:
+          - 'button "Language: English" [ref=f231e17]': EN
+          - button "Area alerts" [ref=f231e18]
+          - 'button "Theme: dark. Switch to follow your device" [ref=f231e59]'
+          - button "Account menu for local-admin" [ref=f231e62]:
+            - generic [aria-hidden] [ref=f231e63]: L
+            - generic [ref=f231e64]: local-admin
+    - main [ref=f231e29]:
+      - generic [ref=f231e30]:
+        - generic [ref=f231e31]:
+          - heading "History & statistics" [level=1] [ref=f231e32]
+          - button "Export CSV" [disabled] [ref=f231e33]
+        - generic [ref=f231e37]:
+          - generic [ref=f231e38]:
+            - generic [ref=f231e39]: Hazard
+            - combobox "Hazard" [ref=f231e40]:
+              - option "All hazards"
+              - option "Fires"
+              - option "ONM warnings" [selected]
+              - option "Road incidents"
+          - generic [ref=f231e41]:
+            - generic [ref=f231e42]: Wilaya
+            - combobox "Wilaya" [ref=f231e43]:
+              - option "All wilayas"
+              - option "Adrar"
+              - option "Chlef"
+              - option "Laghouat"
+              - option "Oum El Bouaghi"
+              - option "Batna"
+              - option "Bejaia"
+              - option "Biskra"
+              - option "Bechar"
+              - option "Blida"
+              - option "Bouira"
+              - option "Tamanrasset"
+              - option "Tébessa"
+              - option "Tlemcen"
+              - option "Tiaret"
+              - option "Tizi Ouzou"
+              - option "Algiers"
+              - option "Djelfa"
+              - option "Jijel"
+              - option "Setif"
+              - option "Saïda"
+              - option "Skikda"
+              - option "Sidi Bel Abbès"
+              - option "Annaba"
+              - option "Guelma"
+              - option "Constantine"
+              - option "Médéa"
+              - option "Mostaganem"
+              - option "M'Sila"
+              - option "Mascara"
+              - option "Ouargla"
+              - option "Oran"
+              - option "El Bayadh"
+              - option "Illizi"
+              - option "Bordj Bou Arreridj"
+              - option "Boumerdes"
+              - option "El Tarf"
+              - option "Tinduf"
+              - option "Tissemsilt"
+              - option "El Oued"
+              - option "Khenchela"
+              - option "Souk Ahras"
+              - option "Tipaza"
+              - option "Mila"
+              - option "Aïn Defla"
+              - option "Naâma"
+              - option "Aïn Témouchent"
+              - option "Ghardaia"
+              - option "Relizane"
+              - option "Timimoun"
+              - option "Bordj Badji Mokhtar"
+              - option "Ouled Djellal"
+              - option "Beni Abbes"
+              - option "In Salah"
+              - option "In Guezzam"
+              - option "Touggourt"
+              - option "Djanet"
+              - option "El M'Ghair"
+              - option "El Menia"
+              - option "Aflou"
+              - option "Barika"
+              - option "El Kantara"
+              - option "Bir El Ater"
+              - option "El Aricha"
+              - option "Ksar Chellala"
+              - option "Aïn Oussara"
+              - option "Messaad"
+              - option "Ksar El Boukhari"
+              - option "Bou Saâda"
+              - option "El Abiodh Sidi Cheikh" [selected]
+        - paragraph [ref=f231e67]: "Records start: Fires on September 21, 2026, ONM warnings on August 31, 2026, Road incidents on September 21, 2026. Nothing earlier is known to Nadhir, so no earlier period is shown as quiet."
+        - paragraph [ref=f231e194]: Nothing recorded for this selection. Try all hazards or all wilayas.
+    - contentinfo [ref=f231e48]:
+      - generic [ref=f231e49]:
+        - generic [ref=f231e50]: Nadhir
+        - link "About" [ref=f231e51] [cursor=pointer]:
+          - /url: /about
+        - link "API" [ref=f231e52] [cursor=pointer]:
+          - /url: /developers
+        - link "Sources" [ref=f231e53] [cursor=pointer]:
+          - /url: /status
+        - link "Contribute" [ref=f231e54] [cursor=pointer]:
+          - /url: /contribute
+        - link "Terms of use" [ref=f231e55] [cursor=pointer]:
+          - /url: /terms
+        - link "Privacy" [ref=f231e56] [cursor=pointer]:
+          - /url: /privacy
+        - generic [ref=f231e57]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - generic [aria-hidden] [ref=f231e192]: "1"

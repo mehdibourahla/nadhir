@@ -1,0 +1,66 @@
+<h2>Beyond points: roads, areas, motion</h2>
+<p class="subtitle">Checked against prod data. Where it's a hypothesis, it says so.</p>
+
+<h3>1. Roads: highlight a segment, not the whole road</h3>
+<div class="split">
+  <div class="mockup">
+    <div class="mockup-header">A. Whole road highlighted</div>
+    <div class="mockup-body">
+      <svg viewBox="0 0 300 160" style="width:100%;background:#f4f4f2">
+        <path d="M10 130 C 80 120, 110 60, 170 70 S 260 40, 290 20" stroke="#e67e22" stroke-width="6" fill="none"/>
+        <text x="150" y="150" font-size="11" font-family="sans-serif" fill="#555">RN12: 250 km red for a crash at Naciria</text>
+      </svg>
+    </div>
+  </div>
+  <div class="mockup">
+    <div class="mockup-header">B. 3–5 km segment + direction (recommended)</div>
+    <div class="mockup-body">
+      <svg viewBox="0 0 300 160" style="width:100%;background:#f4f4f2">
+        <path d="M10 130 C 80 120, 110 60, 170 70 S 260 40, 290 20" stroke="#ccc" stroke-width="4" fill="none"/>
+        <path d="M120 80 C 140 68, 155 68, 170 70" stroke="#e67e22" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <text x="175" y="88" font-size="16">→</text>
+        <text x="120" y="105" font-size="11" font-family="sans-serif" fill="#555">Crash · RN12 Naciria → Alger · 08:10</text>
+      </svg>
+    </div>
+  </div>
+</div>
+<ul style="font-size:13px">
+  <li><b>What ITA gives us:</b> 7 of the last 8 road posts name the road and a place: "RN12 à Naciria, direction Alger", "A2 au PK…", "autoroute Est-Ouest avant Babor". The agent can extract <i>{road, place, direction}</i>.</li>
+  <li><b>What the basemap gives us:</b> Carto's tiles have <code>ref</code> and <code>name</code> on roads. <i>Hypothesis:</i> the Algerian refs look like "RN12" / "A1". Check: decode one tile around Naciria.</li>
+  <li><b>What's missing:</b> snapping "RN12 + Naciria" to a segment. Proposal: a static OSM extract of motorways and RN roads, with the snap done at publication time. If it can't be placed, fall back to a point on the commune, labelled "location approximate".</li>
+</ul>
+
+<h3 style="margin-top:18px">2. Weather: the real ONM shape, already in the database</h3>
+<p style="font-size:13px">All 188 active ONM warnings carry a <code>polygon</code> (the wilaya outline, a few hundred points). <b>The ONM tint needs no new data.</b> Commune polygons are only needed for DGPC-by-commune and FWI.</p>
+
+<h3 style="margin-top:18px">3. Motion: animate, or use a texture?</h3>
+<div class="cards">
+  <div class="card" data-choice="anim" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:10px">
+      <svg viewBox="0 0 200 90" style="width:100%;background:#eef3f7">
+        <style>@keyframes fall{from{transform:translateY(-10px)}to{transform:translateY(90px)}} .d{animation:fall 1s linear infinite} @media (prefers-reduced-motion:reduce){.d{animation:none}}</style>
+        <g stroke="#4a7fa8" stroke-width="1.5">
+          <line class="d" x1="20" y1="0" x2="16" y2="10"/><line class="d" x1="60" y1="0" x2="56" y2="10" style="animation-delay:.3s"/><line class="d" x1="100" y1="0" x2="96" y2="10" style="animation-delay:.6s"/><line class="d" x1="140" y1="0" x2="136" y2="10" style="animation-delay:.2s"/><line class="d" x1="180" y1="0" x2="176" y2="10" style="animation-delay:.8s"/>
+        </g>
+      </svg>
+    </div>
+    <div class="card-body"><h3>A. Animated rain, lightning, sand</h3><p>Instantly readable. But across 30 wilayas it becomes the loudest thing on the map, louder than a confirmed fire. It also costs battery and frame rate on entry-level Android.</p></div>
+  </div>
+  <div class="card" data-choice="texture" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:10px">
+      <svg viewBox="0 0 200 90" style="width:100%">
+        <defs>
+          <pattern id="rain" width="10" height="10" patternUnits="userSpaceOnUse"><line x1="7" y1="1" x2="4" y2="8" stroke="#4a7fa8" stroke-width="1.2"/></pattern>
+          <pattern id="storm" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M9 2 L5 9 L9 9 L6 15" stroke="#b8860b" stroke-width="1.2" fill="none"/></pattern>
+          <pattern id="sand" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c79a5b"/><circle cx="6" cy="6" r="1" fill="#c79a5b"/></pattern>
+        </defs>
+        <rect x="0" y="0" width="66" height="90" fill="#f2c94c44"/><rect x="0" y="0" width="66" height="90" fill="url(#rain)"/>
+        <rect x="67" y="0" width="66" height="90" fill="#f2994a44"/><rect x="67" y="0" width="66" height="90" fill="url(#storm)"/>
+        <rect x="134" y="0" width="66" height="90" fill="#f2c94c44"/><rect x="134" y="0" width="66" height="90" fill="url(#sand)"/>
+        <g font-size="9" font-family="sans-serif" fill="#333"><text x="4" y="86">rain</text><text x="71" y="86">storm</text><text x="138" y="86">sand</text></g>
+      </svg>
+    </div>
+    <div class="card-body"><h3>B. Static texture per phenomenon (recommended)</h3><p>Same instant readability, including for color-blind users. Costs nothing. Motion is kept for <b>one</b> thing: a pulse on a live fire near the user.</p></div>
+  </div>
+</div>
+<p class="subtitle" style="margin-top:10px">Motion is the strongest visual channel there is: the eye goes to what moves before it reads a color. Whatever animates becomes the priority, so animate only the most urgent thing.</p>

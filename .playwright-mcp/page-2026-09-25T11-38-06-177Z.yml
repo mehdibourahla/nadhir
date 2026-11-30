@@ -1,0 +1,43 @@
+- generic [ref=f227e2]:
+  - banner [ref=f227e3]:
+    - generic [ref=f227e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f227e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f227e7]: Nadhir
+        - generic [ref=f227e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f227e9]:
+        - link "Live map" [ref=f227e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f227e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f227e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f227e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f227e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f227e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f227e16]:
+        - 'button "Language: English" [ref=f227e17]': EN
+        - button "Area alerts" [ref=f227e18]
+        - 'button "Theme: follows your device. Switch to light" [ref=f227e22]'
+        - status [ref=f227e25]:
+          - generic [ref=f227e28]: Loading
+  - main [ref=f227e29]
+  - contentinfo [ref=f227e30]:
+    - generic [ref=f227e31]:
+      - generic [ref=f227e32]: Nadhir
+      - link "About" [ref=f227e33] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f227e34] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f227e35] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f227e36] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f227e37] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f227e38] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f227e39]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

@@ -1,0 +1,90 @@
+- generic [ref=f234e2]:
+  - banner [ref=f234e3]:
+    - generic [ref=f234e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f234e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f234e7]: Nadhir
+        - generic [ref=f234e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f234e9]:
+        - link "Live map" [ref=f234e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f234e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f234e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f234e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f234e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f234e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f234e16]:
+        - 'button "Language: English" [ref=f234e17]': EN
+        - button "Area alerts" [ref=f234e18]
+        - 'button "Theme: light. Switch to dark" [ref=f234e22]'
+        - status [ref=f234e29]:
+          - generic [ref=f234e32]: Loading
+  - main [ref=f234e33]:
+    - generic [ref=f234e34]:
+      - generic [ref=f234e35]:
+        - generic [ref=f234e36]:
+          - link "← Back" [ref=f234e37] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f234e38]:
+            - generic [ref=f234e39]: Not seen recently
+            - generic [ref=f234e40]: Last detection 21 hours ago
+          - heading "36.7°N 6.3°E" [level=1] [ref=f234e41]
+          - paragraph [ref=f234e42]: DZ445Z6
+          - paragraph [ref=f234e43]: First seen 24/09 02:48 PM, last seen 21 hours ago.
+        - generic [ref=f234e44]:
+          - link "Alert me about this area" [ref=f234e45] [cursor=pointer]:
+            - /url: /zones?lat=36.6651&lon=6.2783
+          - button "Share" [ref=f234e46] [cursor=pointer]
+          - link "Report what you see" [ref=f234e47] [cursor=pointer]:
+            - /url: /report
+        - generic [ref=f234e48]:
+          - heading "Emergency numbers" [level=2] [ref=f234e49]
+          - list [ref=f234e52]:
+            - listitem [ref=f234e53]:
+              - generic [ref=f234e54]: Civil Protection
+              - link "14" [ref=f234e55] [cursor=pointer]:
+                - /url: tel:14
+            - listitem [ref=f234e56]:
+              - generic [ref=f234e57]: Forest fires green line
+              - link "1070" [ref=f234e58] [cursor=pointer]:
+                - /url: tel:1070
+            - listitem [ref=f234e59]:
+              - generic [ref=f234e60]: General emergency
+              - link "112" [ref=f234e61] [cursor=pointer]:
+                - /url: tel:112
+        - status "Loading" [ref=f234e63]
+        - generic [ref=f234e64]:
+          - generic [ref=f234e65]:
+            - generic [ref=f234e66]: Estimated area
+            - generic [ref=f234e67]: 42 ha
+          - generic [ref=f234e68]:
+            - generic [ref=f234e69]: Detections
+            - generic [ref=f234e70]: "5"
+          - generic [ref=f234e71]:
+            - generic [ref=f234e72]: Peak radiative power
+            - generic [ref=f234e73]: 11 MW
+          - generic [ref=f234e74]:
+            - generic [ref=f234e75]: Sources
+            - generic [ref=f234e76]: FCI
+      - complementary [ref=f234e77]
+  - contentinfo [ref=f234e78]:
+    - generic [ref=f234e79]:
+      - generic [ref=f234e80]: Nadhir
+      - link "About" [ref=f234e81] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f234e82] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f234e83] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f234e84] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f234e85] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f234e86] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f234e87]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

@@ -1,0 +1,47 @@
+- generic [ref=f244e2]:
+  - banner [ref=f244e3]:
+    - generic [ref=f244e4]:
+      - button "Menu" [ref=f244e5]
+      - link "Nadhir" [ref=f244e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f244e10]:
+        - 'button "Language: English" [ref=f244e11]': EN
+        - button "Area alerts" [ref=f244e12]
+        - 'button "Theme: light. Switch to dark" [ref=f244e50]'
+        - button "Account menu for local-admin" [ref=f244e57]:
+          - generic [aria-hidden] [ref=f244e58]: L
+  - main [ref=f244e23]:
+    - generic [ref=f244e59]:
+      - button "Back" [ref=f244e60]
+      - region [ref=f244e63]:
+        - heading "Call 14 first" [level=1] [ref=f244e64]
+        - paragraph [ref=f244e65]: Civil Protection carries out rescues. Nadhir records where the person is, but nobody watches it in real time.
+        - link "Call 14" [ref=f244e66] [cursor=pointer]:
+          - /url: tel:14
+        - button "Record where they are" [ref=f244e69] [cursor=pointer]
+        - paragraph [ref=f244e70]: This report stays private and never appears on the map.
+  - contentinfo [ref=f244e24]:
+    - generic [ref=f244e25]:
+      - generic [ref=f244e26]: Nadhir
+      - link "About" [ref=f244e27] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f244e28] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f244e29] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f244e30] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f244e31] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f244e32] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f244e33]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "Live map" [ref=f244e34]:
+    - link "Live map" [ref=f244e35] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f244e39] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f244e42] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f244e46] [cursor=pointer]:
+      - /url: /settings

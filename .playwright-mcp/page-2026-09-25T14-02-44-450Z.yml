@@ -1,0 +1,67 @@
+- generic [ref=f246e2]:
+  - banner [ref=f246e3]:
+    - generic [ref=f246e4]:
+      - button "Menu" [ref=f246e5]
+      - link "Nadhir" [ref=f246e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f246e10]:
+        - 'button "Language: English" [ref=f246e11]': EN
+        - button "Area alerts" [ref=f246e12]
+        - 'button "Theme: light. Switch to dark" [ref=f246e16]'
+        - button "Account menu for local-admin" [ref=f246e23]:
+          - generic [aria-hidden] [ref=f246e24]: L
+  - main [ref=f246e25]:
+    - generic [ref=f246e26]:
+      - region "Hazards and warnings around you" [ref=f246e27]:
+        - region "Live map" [ref=f246e82]:
+          - generic [ref=f246e83]:
+            - region "Map" [ref=f246e84]
+            - generic:
+              - generic [ref=f246e85]:
+                - button "Zoom in" [ref=f246e86] [cursor=pointer]
+                - button "Zoom out" [ref=f246e88] [cursor=pointer]
+              - group [ref=f246e90]:
+                - generic "Toggle attribution" [ref=f246e91] [cursor=pointer]
+                - generic [ref=f246e92]:
+                  - text: ©
+                  - link "CARTO" [ref=f246e93] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f246e94] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f246e29]:
+        - button "Use my location" [ref=f246e30]
+        - button "Filters" [ref=f246e33]
+        - button "Weather forecast" [ref=f246e38]
+        - button "Help" [ref=f246e44]
+      - button "Search a commune or wilaya" [ref=f246e47]
+      - region "List" [ref=f246e51]:
+        - button "Collapse list" [expanded] [ref=f246e95]
+        - generic [ref=f246e54]:
+          - button "Back" [active] [ref=f246e155]
+          - generic [ref=f246e55]:
+            - heading "Weather · 36.715, 4.060" [level=1] [ref=f246e158]
+            - paragraph [ref=f246e57]: Around you
+        - generic [ref=f246e96]:
+          - generic [ref=f246e120]:
+            - generic [ref=f246e159]:
+              - paragraph [ref=f246e160]: Citizen report, not verified by authorities
+              - heading "Flooding" [level=2] [ref=f246e161]
+              - paragraph [ref=f246e162]:
+                - time [ref=f246e163]: Seen 1 minute ago
+              - generic [ref=f246e165]:
+                - button "I see it too" [ref=f246e166] [cursor=pointer]
+                - button "It’s gone" [ref=f246e167] [cursor=pointer]
+              - paragraph [ref=f246e168]: Unverified — shown as received, with its age. Moderators can confirm or remove it.
+            - button "Share" [ref=f246e169]
+          - button "Some sources are delayed or unavailable" [ref=f246e151]
+  - navigation "Live map" [ref=f246e66]:
+    - link "Live map" [ref=f246e67] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f246e71] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f246e74] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f246e78] [cursor=pointer]:
+      - /url: /settings

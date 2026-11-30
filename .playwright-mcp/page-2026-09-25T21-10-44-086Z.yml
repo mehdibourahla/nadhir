@@ -1,0 +1,162 @@
+- generic [ref=f285e2]:
+  - banner [ref=f285e3]:
+    - generic [ref=f285e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f285e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f285e7]: Nadhir
+        - generic [ref=f285e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f285e9]:
+        - link "Live map" [ref=f285e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f285e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f285e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f285e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f285e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f285e15] [cursor=pointer]:
+          - /url: /contribute
+        - link "Admin" [ref=f285e45] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=f285e16]:
+        - 'button "Language: English" [ref=f285e17]': EN
+        - button "Area alerts" [ref=f285e18]
+        - 'button "Theme: light. Switch to dark" [ref=f285e22]'
+        - button "Account menu for local-admin" [ref=f285e29]:
+          - generic [aria-hidden] [ref=f285e30]: L
+          - generic [ref=f285e31]: local-admin
+  - main [ref=f285e34]:
+    - generic [ref=f285e46]:
+      - generic [ref=f285e47]:
+        - complementary [ref=f285e48]:
+          - navigation "Operations" [ref=f285e49]:
+            - list [ref=f285e51]:
+              - listitem [ref=f285e52]:
+                - link "Overview" [ref=f285e53] [cursor=pointer]:
+                  - /url: /admin
+            - generic [ref=f285e58]:
+              - paragraph [ref=f285e59]: Review
+              - list [ref=f285e60]:
+                - listitem [ref=f285e61]:
+                  - link "ITA publications 1" [ref=f285e62] [cursor=pointer]:
+                    - /url: /admin/ita
+                    - generic [ref=f285e66]: ITA publications
+                    - generic [ref=f285e67]: "1"
+                - listitem [ref=f285e68]:
+                  - link "Fires 21" [ref=f285e69] [cursor=pointer]:
+                    - /url: /admin/fires
+                    - generic [ref=f285e72]: Fires
+                    - generic [ref=f285e73]: "21"
+                - listitem [ref=f285e74]:
+                  - link "Citizen reports" [ref=f285e75] [cursor=pointer]:
+                    - /url: /admin/reports
+                - listitem [ref=f285e79]:
+                  - link "Translations" [ref=f285e80] [cursor=pointer]:
+                    - /url: /admin/translations
+                - listitem [ref=f285e86]:
+                  - link "Ideas" [ref=f285e87] [cursor=pointer]:
+                    - /url: /admin/ideas
+            - generic [ref=f285e91]:
+              - paragraph [ref=f285e92]: Operations
+              - list [ref=f285e93]:
+                - listitem [ref=f285e94]:
+                  - link "Sources 4" [ref=f285e95] [cursor=pointer]:
+                    - /url: /admin/sources
+                    - generic [ref=f285e98]: Sources
+                    - generic [ref=f285e99]: "4"
+                - listitem [ref=f285e100]:
+                  - link "Broadcasts" [ref=f285e101] [cursor=pointer]:
+                    - /url: /admin/broadcasts
+                - listitem [ref=f285e106]:
+                  - link "Risk" [ref=f285e107] [cursor=pointer]:
+                    - /url: /admin/risk
+            - generic [ref=f285e112]:
+              - paragraph [ref=f285e113]: Reference
+              - list [ref=f285e114]:
+                - listitem [ref=f285e115]:
+                  - link "Incidents" [ref=f285e116] [cursor=pointer]:
+                    - /url: /admin/incidents
+                - listitem [ref=f285e123]:
+                  - link "Places" [ref=f285e124] [cursor=pointer]:
+                    - /url: /admin/places
+            - generic [ref=f285e129]:
+              - paragraph [ref=f285e130]: Administration
+              - list [ref=f285e131]:
+                - listitem [ref=f285e132]:
+                  - link "People" [ref=f285e133] [cursor=pointer]:
+                    - /url: /admin/people
+                - listitem [ref=f285e140]:
+                  - link "Tools" [ref=f285e141] [cursor=pointer]:
+                    - /url: /admin/tools
+                - listitem [ref=f285e145]:
+                  - link "Audit" [ref=f285e146] [cursor=pointer]:
+                    - /url: /admin/audit
+        - main [ref=f285e151]:
+          - generic [ref=f285e152]:
+            - generic [ref=f285e154]:
+              - heading "Tools" [level=1] [ref=f285e155]
+              - paragraph [ref=f285e156]: "Diagnostics and recovery for administrators: archived source payloads, text interpretation retries, device push test and the ensemble weather preview."
+            - region [ref=f285e157]:
+              - heading "Text interpretation recovery" [level=2] [ref=f285e158]
+              - paragraph [ref=f285e159]: Oldest 50 reports that exhausted automatic interpretation. Administrators may retry each report once per day, after the current source run finishes.
+              - paragraph [ref=f285e160]: No exhausted text reports.
+            - region [ref=f285e161]:
+              - heading "Raw source archive" [level=2] [ref=f285e162]
+              - paragraph [ref=f285e163]: Latest 50 collection attempts. Original payloads are retained for analysis and reprocessing, with no automatic expiry. Times are UTC. Administrator access only.
+              - generic [ref=f285e164]:
+                - generic [ref=f285e165]:
+                  - text: Source key (blank for all)
+                  - textbox "Source key (blank for all)" [ref=f285e166]:
+                    - /placeholder: ita_website
+                - button "Filter" [ref=f285e167]
+                - generic [ref=f285e168]:
+                  - checkbox "Errors only (HTTP 400 and above)" [ref=f285e169]
+                  - text: Errors only (HTTP 400 and above)
+              - generic [ref=f285e170]:
+                - group [ref=f285e171]:
+                  - generic "metar · metar_json · 2026-09-25T17:24:30.245+00:00 · Payload archived" [ref=f285e172] [cursor=pointer]
+                - group [ref=f285e173]:
+                  - generic "metar · metar_json · 2026-09-25T17:21:21.257+00:00 · Payload archived" [ref=f285e174] [cursor=pointer]
+                - group [ref=f285e175]:
+                  - generic "metar · metar_json · 2026-09-25T17:12:44.489+00:00 · Payload archived" [ref=f285e176] [cursor=pointer]
+                - group [ref=f285e177]:
+                  - generic "emsc · fdsn_events · 2026-09-25T17:00:45.507+00:00 · Payload archived" [ref=f285e178] [cursor=pointer]
+                - group [ref=f285e179]:
+                  - generic "emsc · fdsn_events · 2026-09-25T17:00:33.403+00:00 · Payload archived" [ref=f285e180] [cursor=pointer]
+            - generic [ref=f285e181]:
+              - heading "Private push test" [level=2] [ref=f285e182]
+              - paragraph [ref=f285e183]: Tap the button, then return to your iPhone Home Screen. One test notification goes to this device only.
+              - button "Test this device" [active] [ref=f285e184]
+              - alert [ref=f285e185]: Turn on notifications for Nadhir on this device first.
+            - region [ref=f285e186]:
+              - heading "Ensemble weather preview" [level=2] [ref=f285e187]
+              - paragraph [ref=f285e188]: ICON global model · 40 members · one UTC day. Member ranges describe forecast variation; they are not calibrated probabilities.
+              - generic [ref=f285e189]:
+                - generic [ref=f285e190]:
+                  - text: Commune code
+                  - textbox "Commune code" [ref=f285e191]:
+                    - /placeholder: "0601"
+                - button "Preview commune" [disabled] [ref=f285e192]
+              - paragraph [ref=f285e193]:
+                - link "Open-Meteo / DWD ICON" [ref=f285e194] [cursor=pointer]:
+                  - /url: https://open-meteo.com/en/docs/ensemble-api
+                - text: · CC BY 4.0 · interactive preview, no automatic polling.
+      - region "Notifications alt+T"
+  - contentinfo [ref=f285e35]:
+    - generic [ref=f285e36]:
+      - generic [ref=f285e37]: Nadhir
+      - link "About" [ref=f285e38] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f285e39] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f285e40] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f285e41] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f285e42] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f285e43] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f285e44]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

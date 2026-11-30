@@ -1,0 +1,62 @@
+- generic [ref=f11e2]:
+  - banner [ref=f11e3]:
+    - generic [ref=f11e4]:
+      - button "Menu" [ref=f11e5]
+      - link "Nadhir" [ref=f11e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f11e10]:
+        - group "Language" [ref=f11e11]:
+          - button "AR" [ref=f11e12]
+          - button "FR" [ref=f11e13]
+          - button "EN" [ref=f11e14]
+        - button "Area alerts" [ref=f11e15]
+        - 'button "Theme: follows your device — switch to light" [ref=f11e19]'
+        - status [ref=f11e22]:
+          - generic [ref=f11e25]: Loading
+  - main [ref=f11e26]:
+    - generic [ref=f11e27]:
+      - heading "Weather and fire danger" [level=1] [ref=f11e28]
+      - region [ref=f11e29]:
+        - heading "Weather forecast · 48 hours" [level=2] [ref=f11e30]
+        - generic [ref=f11e31]: Choose a commune
+        - combobox "Choose a commune" [disabled] [ref=f11e32]:
+          - option "Select a commune" [selected]
+        - paragraph [ref=f11e34]: Loading forecast…
+        - paragraph [ref=f11e35]: Model forecast at a grid point near the commune, not observations or lightning detection. It does not describe the entire wilaya.
+        - link "Open-Meteo" [ref=f11e36] [cursor=pointer]:
+          - /url: https://open-meteo.com/
+      - region [ref=f11e37]:
+        - heading "Fire danger forecast" [level=2] [ref=f11e38]
+        - paragraph [ref=f11e39]: 6-day outlook
+        - status [ref=f11e40]
+        - textbox "Search a commune" [ref=f11e45]
+        - generic [ref=f11e46]:
+          - paragraph [ref=f11e47]: The fire danger forecast is unavailable
+          - paragraph [ref=f11e48]: The latest refresh did not complete, so no forecast is published right now. Check the source status page for details.
+          - link "Sources" [ref=f11e49] [cursor=pointer]:
+            - /url: /status
+  - contentinfo [ref=f11e50]:
+    - generic [ref=f11e51]:
+      - generic [ref=f11e52]: Nadhir
+      - link "About" [ref=f11e53] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f11e54] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f11e55] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f11e56] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f11e57] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f11e58] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f11e59]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "Live map" [ref=f11e60]:
+    - link "Live map" [ref=f11e61] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f11e65] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f11e68] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f11e72] [cursor=pointer]:
+      - /url: /settings

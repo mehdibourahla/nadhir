@@ -1,0 +1,251 @@
+- generic:
+  - generic:
+    - banner [aria-hidden]:
+      - generic:
+        - link:
+          - /url: /
+          - generic: Nadhir
+        - navigation:
+          - link:
+            - /url: /
+            - text: Live map
+          - link:
+            - /url: /forecast
+            - text: Forecast
+          - link:
+            - /url: /history
+            - text: History
+          - link:
+            - /url: /status
+            - text: Sources
+          - link:
+            - /url: /about
+            - text: About
+          - link:
+            - /url: /contribute
+            - text: Contribute
+          - link:
+            - /url: /admin
+            - text: Admin
+        - generic:
+          - button: EN
+          - button
+          - button
+          - button:
+            - generic [aria-hidden]: L
+    - main:
+      - generic:
+        - generic [aria-hidden]:
+          - complementary:
+            - navigation:
+              - generic:
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /admin
+                      - generic: Overview
+              - generic:
+                - paragraph: Review
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /admin/ita
+                      - generic: ITA publications
+                      - generic: "1"
+                  - listitem:
+                    - link:
+                      - /url: /admin/fires
+                      - generic: Fires
+                      - generic: "21"
+                  - listitem:
+                    - link:
+                      - /url: /admin/reports
+                      - generic: Citizen reports
+                      - generic: "3"
+                  - listitem:
+                    - link:
+                      - /url: /admin/translations
+                      - generic: Translations
+                  - listitem:
+                    - link:
+                      - /url: /admin/ideas
+                      - generic: Ideas
+              - generic:
+                - paragraph: Operations
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /admin/sources
+                      - generic: Sources
+                      - generic: "4"
+                  - listitem:
+                    - link:
+                      - /url: /admin/broadcasts
+                      - generic: Broadcasts
+                  - listitem:
+                    - link:
+                      - /url: /admin/risk
+                      - generic: Risk
+              - generic:
+                - paragraph: Reference
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /admin/incidents
+                      - generic: Incidents
+                  - listitem:
+                    - link:
+                      - /url: /admin/places
+                      - generic: Places
+              - generic:
+                - paragraph: Administration
+                - list:
+                  - listitem:
+                    - link:
+                      - /url: /admin/people
+                      - generic: People
+                  - listitem:
+                    - link:
+                      - /url: /admin/tools
+                      - generic: Tools
+                  - listitem:
+                    - link:
+                      - /url: /admin/audit
+                      - generic: Audit
+          - main:
+            - generic:
+              - generic:
+                - generic:
+                  - heading [level=1]: Team & roles
+                  - paragraph: Who can do what in this console. Every role change is audited.
+              - generic:
+                - paragraph: 2 accounts · 2 with a role · 2 shown
+                - generic:
+                  - searchbox
+                  - combobox
+                - generic:
+                  - button [pressed]: All
+                  - button: operator
+                  - button: report moderator
+                  - button: translator
+                  - button: incident editor
+                  - button: administrator
+                  - button: No role
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - table:
+                          - rowgroup:
+                            - row:
+                              - columnheader: Member
+                              - columnheader: Roles
+                              - columnheader: Watch zones
+                              - columnheader: Last seen
+                          - rowgroup:
+                            - row:
+                              - cell:
+                                - button: local-reporter@example.invalid
+                              - cell:
+                                - generic:
+                                  - generic: administrator
+                                  - generic: operator
+                              - cell: "0"
+                              - cell: Never signed in
+                            - row:
+                              - cell:
+                                - button: local-admin@example.invalid
+                              - cell:
+                                - generic: administrator
+                              - cell: "0"
+                              - cell:
+                                - time: 1 minute ago
+                  - complementary:
+                    - generic:
+                      - generic:
+                        - paragraph: local-reporter@example.invalid
+                        - paragraph:
+                          - text: Joined
+                          - time: 1 minute ago
+                      - group:
+                        - generic: Roles
+                        - generic:
+                          - checkbox
+                          - generic:
+                            - generic: operator
+                            - generic: ITA, fires, sources, risk, DGPC incidents and places.
+                        - generic:
+                          - checkbox
+                          - generic:
+                            - generic: report moderator
+                            - generic: Citizen reports and ideas.
+                        - generic:
+                          - checkbox
+                          - generic:
+                            - generic: translator
+                            - generic: Translation suggestions.
+                        - generic:
+                          - checkbox
+                          - generic:
+                            - generic: incident editor
+                            - generic: Corrections to DGPC incidents.
+                        - generic:
+                          - checkbox
+                          - generic:
+                            - generic: administrator
+                            - generic: Everything, including the alert kill switch, team roles and tools.
+                        - generic:
+                          - button: Review changes
+                          - button: Undo
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Can they be reached
+                            - generic:
+                              - term: Email alerts
+                              - definition: "Yes"
+                              - term: Push alerts
+                              - definition: "No"
+                              - term: Phone on file
+                              - definition: "No"
+                              - term: Minimum danger level
+                              - definition: "3"
+                            - paragraph: 0 alerts received
+                          - generic:
+                            - paragraph: Watch zones
+                            - paragraph: No zones set — nothing would reach them.
+                          - generic:
+                            - paragraph: Recent actions
+                            - paragraph: No recorded actions.
+        - region "Notifications alt+T"
+    - contentinfo [aria-hidden]:
+      - generic:
+        - generic: Nadhir
+        - link:
+          - /url: /about
+          - text: About
+        - link:
+          - /url: /developers
+          - text: API
+        - link:
+          - /url: /status
+          - text: Sources
+        - link:
+          - /url: /contribute
+          - text: Contribute
+        - link:
+          - /url: /terms
+          - text: Terms of use
+        - link:
+          - /url: /privacy
+          - text: Privacy
+        - generic: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - alertdialog [ref=f35e330]:
+    - generic [ref=f35e331]:
+      - heading "Change local-reporter@example.invalid's roles?" [level=2] [ref=f35e332]
+      - list [ref=f35e333]:
+        - listitem [ref=f35e334]: Remove administrator
+        - listitem [ref=f35e335]: Remove operator
+    - generic [ref=f35e336]:
+      - button "Cancel" [active] [ref=f35e337] [cursor=pointer]
+      - button "Apply" [ref=f35e338] [cursor=pointer]

@@ -1,0 +1,332 @@
+[    1115ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:8080/node_modules/.vite/deps/seroval.js?v=73e19886:0
+[    1117ms] Failed to fetch dynamically imported module: http://localhost:8080/node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx
+[    1838ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  102674ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  104073ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  105146ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  106216ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  107268ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  108367ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  109370ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  109663ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  109896ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  110278ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  111388ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  112440ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  113483ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  115938ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  211649ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=60b8cf4d:14335
+[  240965ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=6bfa6293:14335
+[  288210ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002
+[  290823ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:8080/node_modules/.vite/deps/@supabase_ssr.js?v=a304cdfa:0
+[  290825ms] Failed to fetch dynamically imported module: http://localhost:8080/node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx
+[  290825ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:8080/node_modules/.vite/deps/@supabase_supabase-js.js?v=7f2ec00d:0
+[  291628ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  302673ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002
+[  307585ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  338352ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002
+[  341386ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  443768ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  491635ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  491708ms] Error: Switched to client rendering because the server rendering errored:
+
+window is not defined
+    at IncidentShareSheet (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/src/components/share/IncidentShareSheet.tsx:74:28)
+    at Object.react_stack_bottom_frame (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:10288:18)
+    at renderWithHooks (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:5298:19)
+    at renderElement (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:5733:23)
+    at retryNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6664:31)
+    at renderNodeDestructive (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6614:11)
+    at renderNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:7152:18)
+    at renderChildrenArray (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6921:11)
+    at retryNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6688:13)
+    at renderNodeDestructive (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6614:11)
+[  491914ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1790526799252:0
+[  491996ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1790526799252:0
+[  491999ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1790526799252:0
+[  521644ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  521710ms] Error: Switched to client rendering because the server rendering errored:
+
+window is not defined
+    at IncidentShareSheet (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/src/components/share/IncidentShareSheet.tsx:74:28)
+    at Object.react_stack_bottom_frame (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:10288:18)
+    at renderWithHooks (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:5298:19)
+    at renderElement (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:5733:23)
+    at retryNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6664:31)
+    at renderNodeDestructive (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6614:11)
+    at renderNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:7152:18)
+    at renderChildrenArray (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6921:11)
+    at retryNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6688:13)
+    at renderNodeDestructive (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6614:11)
+[  528879ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1790526799252:0
+[  528896ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1790526799252:0
+[  529041ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1790526799252:0
+[  529393ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  529457ms] Error: Switched to client rendering because the server rendering errored:
+
+window is not defined
+    at IncidentShareSheet (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/src/components/share/IncidentShareSheet.tsx:74:28)
+    at Object.react_stack_bottom_frame (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:10288:18)
+    at renderWithHooks (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:5298:19)
+    at renderElement (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:5733:23)
+    at retryNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6664:31)
+    at renderNodeDestructive (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6614:11)
+    at renderNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:7152:18)
+    at renderChildrenArray (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6921:11)
+    at retryNode (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6688:13)
+    at renderNodeDestructive (/Users/mehdibourahla/Documents/Workspace/Personal/fire-watcher-pro-share/node_modules/react-dom/cjs/react-dom-server.node.development.js:6614:11)
+[  544589ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  573976ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[  585101ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  598467ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  634692ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  647947ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  813923ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002
+[  816095ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[  870577ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002
+[  872372ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 1176979ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1176979ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1192786ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1192788ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1192789ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1192789ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1204742ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1204744ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1204746ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1204746ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1214415ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1214480ms] [ERROR] The final argument passed to %s changed size between renders. The order and size of this array must remain constant.
+
+Previous: %s
+Incoming: %s useEffect [] [false] @ http://localhost:8080/@vite/client:532
+[ 1214480ms] [ERROR] The final argument passed to %s changed size between renders. The order and size of this array must remain constant.
+
+Previous: %s
+Incoming: %s useEffect [] [false] @ http://localhost:8080/@vite/client:532
+[ 1214480ms] [ERROR] The final argument passed to %s changed size between renders. The order and size of this array must remain constant.
+
+Previous: %s
+Incoming: %s useEffect [] [false] @ http://localhost:8080/@vite/client:532
+[ 1228132ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1228135ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1229436ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1229536ms] ReferenceError: document is not defined
+    at http://localhost:8080/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:8080/@vite/client:976:38)
+[ 1265384ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 1283477ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 1286228ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 1346786ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002
+[ 2368593ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2370946ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2371961ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2372474ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2372989ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2373537ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2374127ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2428081ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2444893ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2445157ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2445423ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2445627ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2445858ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 2446092ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 3014467ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002
+[ 4912743ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:8080/node_modules/.vite/deps/@supabase_ssr.js?v=07509266:0
+[ 4912743ms] [ERROR] Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep) @ http://localhost:8080/node_modules/.vite/deps/@supabase_supabase-js.js?v=36e437b6:0
+[ 4912745ms] Failed to fetch dynamically imported module: http://localhost:8080/node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx
+[ 4913863ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4926072ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4936149ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4964904ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4967395ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4969710ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4972073ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4976667ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4979635ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4982024ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4984397ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4986792ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 4998754ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5073892ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5076535ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5079205ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5081843ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5084407ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5086979ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5089636ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5092217ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5096808ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5099591ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5100464ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=ar&v=1.1790526799252:0
+[ 5100536ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=ar&v=1.1790526799252:0
+[ 5100540ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=ar&v=1.1790526799252:0
+[ 5145103ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5147689ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5150313ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5153006ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5158051ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5160689ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5163314ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5165957ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5168538ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5170840ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5171583ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=ar&v=1.1790526799252:0
+[ 5171672ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=ar&v=1.1790526799252:0
+[ 5171723ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=ar&v=1.1790526799252:0
+[ 5173149ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5173845ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5173849ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5173861ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5175441ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5176206ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1.1790526799252:0
+[ 5176206ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1.1790526799252:0
+[ 5176210ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1.1790526799252:0
+[ 5177732ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5178414ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=ar&v=1.1790526799252:0
+[ 5178423ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=ar&v=1.1790526799252:0
+[ 5178444ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=ar&v=1.1790526799252:0
+[ 5179986ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5180679ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5180683ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5180688ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5182289ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5183020ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1.1790526799252:0
+[ 5183020ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1.1790526799252:0
+[ 5183025ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1.1790526799252:0
+[ 5185734ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5187244ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=ar&v=1.1790526799252:0
+[ 5187568ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=ar&v=1.1790526799252:0
+[ 5187573ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=ar&v=1.1790526799252:0
+[ 5188254ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5188929ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5188933ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5188950ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5190553ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5191237ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1.1790526799252:0
+[ 5191245ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1.1790526799252:0
+[ 5191249ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1.1790526799252:0
+[ 5192804ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5234515ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5237151ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5239687ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5242230ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5246675ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5249598ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5252140ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5254812ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5257381ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5259845ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5260614ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=ar&v=1.1790526799252:0
+[ 5260638ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=ar&v=1.1790526799252:0
+[ 5260837ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=ar&v=1.1790526799252:0
+[ 5262125ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5262826ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5262826ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5262886ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5264503ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5265201ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1.1790526799252:0
+[ 5265205ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1.1790526799252:0
+[ 5265331ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1.1790526799252:0
+[ 5266754ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5267529ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=ar&v=1.1790526799252:0
+[ 5267542ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=ar&v=1.1790526799252:0
+[ 5267542ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=ar&v=1.1790526799252:0
+[ 5269013ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5269693ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5269714ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5269718ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5271308ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5271984ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1.1790526799252:0
+[ 5271996ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1.1790526799252:0
+[ 5272020ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1.1790526799252:0
+[ 5273546ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5274438ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=ar&v=1.1790526799252:0
+[ 5274484ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=ar&v=1.1790526799252:0
+[ 5274484ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=ar&v=1.1790526799252:0
+[ 5276800ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5277569ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5277577ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5277583ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5279438ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5280195ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1.1790526799252:0
+[ 5280205ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1.1790526799252:0
+[ 5280206ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1.1790526799252:0
+[ 5295094ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5295853ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5295907ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5295939ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5306607ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5307530ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5307613ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5307614ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5361660ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5362423ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5362518ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5362524ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5365164ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5366430ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5366749ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5366835ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5386641ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002
+[ 5768443ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5775950ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5776684ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=ar&v=1.1790526799252:0
+[ 5776760ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=ar&v=1.1790526799252:0
+[ 5776781ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=ar&v=1.1790526799252:0
+[ 5778740ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5779436ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=fr&v=1.1790526799252:0
+[ 5779440ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=fr&v=1.1790526799252:0
+[ 5779444ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=fr&v=1.1790526799252:0
+[ 5781417ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8080/node_modules/.vite/deps/react-dom_client.js?v=f0e6f43d:14335
+[ 5782115ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/sticker?lang=en&v=1.1790526799252:0
+[ 5782129ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/post?lang=en&v=1.1790526799252:0
+[ 5782133ms] [ERROR] Failed to load resource: the server responded with a status of 501 () @ http://localhost:8080/api/public/share/incident/898c4601-1ade-4a1a-adf9-83383956fc82/story?lang=en&v=1.1790526799252:0
+[ 5800691ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:8080/@vite/client:1002

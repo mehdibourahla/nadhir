@@ -1,0 +1,43 @@
+[     858ms] [ERROR] Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://nadhir.app/auth?returnTo=%2Falerts:0
+[   34879ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://kuukthyenirwgdfkltlm.supabase.co/auth/v1/token?grant_type=password:0
+[   34880ms] [ERROR] AuthApiError: Invalid login credentials
+    at Vr (https://nadhir.app/assets/client-tD8FjsaH.js:8:10385)
+    at async Ur (https://nadhir.app/assets/client-tD8FjsaH.js:8:11204)
+    at async q (https://nadhir.app/assets/client-tD8FjsaH.js:8:10876)
+    at async oa.signInWithPassword (https://nadhir.app/assets/client-tD8FjsaH.js:10:20485)
+    at async E (https://nadhir.app/assets/auth-x5vZMMEO.js:1:1516) @ https://nadhir.app/assets/auth-x5vZMMEO.js:0
+[   39236ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://kuukthyenirwgdfkltlm.supabase.co/auth/v1/token?grant_type=password:0
+[   39236ms] [ERROR] AuthApiError: Invalid login credentials
+    at Vr (https://nadhir.app/assets/client-tD8FjsaH.js:8:10385)
+    at async Ur (https://nadhir.app/assets/client-tD8FjsaH.js:8:11204)
+    at async q (https://nadhir.app/assets/client-tD8FjsaH.js:8:10876)
+    at async oa.signInWithPassword (https://nadhir.app/assets/client-tD8FjsaH.js:10:20485)
+    at async E (https://nadhir.app/assets/auth-x5vZMMEO.js:1:1516) @ https://nadhir.app/assets/auth-x5vZMMEO.js:0
+[   49313ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://kuukthyenirwgdfkltlm.supabase.co/auth/v1/token?grant_type=password:0
+[   49314ms] [ERROR] AuthApiError: Invalid login credentials
+    at Vr (https://nadhir.app/assets/client-tD8FjsaH.js:8:10385)
+    at async Ur (https://nadhir.app/assets/client-tD8FjsaH.js:8:11204)
+    at async q (https://nadhir.app/assets/client-tD8FjsaH.js:8:10876)
+    at async oa.signInWithPassword (https://nadhir.app/assets/client-tD8FjsaH.js:10:20485)
+    at async E (https://nadhir.app/assets/auth-x5vZMMEO.js:1:1516) @ https://nadhir.app/assets/auth-x5vZMMEO.js:0
+[   53111ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://kuukthyenirwgdfkltlm.supabase.co/auth/v1/token?grant_type=password:0
+[   53111ms] [ERROR] AuthApiError: Invalid login credentials
+    at Vr (https://nadhir.app/assets/client-tD8FjsaH.js:8:10385)
+    at async Ur (https://nadhir.app/assets/client-tD8FjsaH.js:8:11204)
+    at async q (https://nadhir.app/assets/client-tD8FjsaH.js:8:10876)
+    at async oa.signInWithPassword (https://nadhir.app/assets/client-tD8FjsaH.js:10:20485)
+    at async E (https://nadhir.app/assets/auth-x5vZMMEO.js:1:1516) @ https://nadhir.app/assets/auth-x5vZMMEO.js:0
+[   67885ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://kuukthyenirwgdfkltlm.supabase.co/auth/v1/token?grant_type=password:0
+[   67886ms] [ERROR] AuthApiError: Invalid login credentials
+    at Vr (https://nadhir.app/assets/client-tD8FjsaH.js:8:10385)
+    at async Ur (https://nadhir.app/assets/client-tD8FjsaH.js:8:11204)
+    at async q (https://nadhir.app/assets/client-tD8FjsaH.js:8:10876)
+    at async oa.signInWithPassword (https://nadhir.app/assets/client-tD8FjsaH.js:10:20485)
+    at async E (https://nadhir.app/assets/auth-x5vZMMEO.js:1:1516) @ https://nadhir.app/assets/auth-x5vZMMEO.js:0
+[   71815ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://kuukthyenirwgdfkltlm.supabase.co/auth/v1/token?grant_type=password:0
+[   71816ms] [ERROR] AuthApiError: Invalid login credentials
+    at Vr (https://nadhir.app/assets/client-tD8FjsaH.js:8:10385)
+    at async Ur (https://nadhir.app/assets/client-tD8FjsaH.js:8:11204)
+    at async q (https://nadhir.app/assets/client-tD8FjsaH.js:8:10876)
+    at async oa.signInWithPassword (https://nadhir.app/assets/client-tD8FjsaH.js:10:20485)
+    at async E (https://nadhir.app/assets/auth-x5vZMMEO.js:1:1516) @ https://nadhir.app/assets/auth-x5vZMMEO.js:0

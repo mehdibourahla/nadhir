@@ -1,0 +1,896 @@
+- generic [active] [ref=f30e1]:
+  - generic [ref=f30e2]:
+    - navigation [ref=f30e3]:
+      - link "Mobbin" [ref=f30e5] [cursor=pointer]:
+        - /url: /
+        - img "Mobbin" [ref=f30e6]
+      - link "Pricing" [ref=f30e9] [cursor=pointer]:
+        - /url: /pricing
+      - link "MCP" [ref=f30e11] [cursor=pointer]:
+        - /url: /mcp
+      - link "Log in" [ref=f30e13] [cursor=pointer]:
+        - /url: /login
+      - link "Join for free" [ref=f30e15] [cursor=pointer]:
+        - /url: /signup
+    - main [ref=f30e18]:
+      - generic [ref=f30e20]:
+        - generic [ref=f30e22]:
+          - link "Explore" [ref=f30e24] [cursor=pointer]:
+            - /url: /explore/mobile
+          - link "Mobile" [ref=f30e28] [cursor=pointer]:
+            - /url: /explore/mobile
+          - link "Flows" [ref=f30e32] [cursor=pointer]:
+            - /url: /explore/mobile/flows
+          - link "Logging In" [ref=f30e36] [cursor=pointer]:
+            - /url: /explore/mobile/flows/logging-in
+        - generic [ref=f30e37]:
+          - generic [ref=f30e38]:
+            - generic [ref=f30e39]:
+              - heading "Mobile Login UX Designs" [level=1] [ref=f30e40]
+              - paragraph [ref=f30e41]: Discover best mobile app designs for Logging In flows. Get inspired by the best apps in the world.
+            - navigation [ref=f30e42]:
+              - link "Switching Account" [ref=f30e43] [cursor=pointer]:
+                - /url: /explore/mobile/flows/switching-account
+              - link "Deleting & Deactivating Account" [ref=f30e44] [cursor=pointer]:
+                - /url: /explore/mobile/flows/deleting-deactivating-account
+              - link "Resetting Password" [ref=f30e45] [cursor=pointer]:
+                - /url: /explore/mobile/flows/resetting-password
+          - list [ref=f30e47]:
+            - listitem [ref=f30e48]:
+              - generic [ref=f30e51]:
+                - generic [ref=f30e52]:
+                  - link [ref=f30e53]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                  - link [ref=f30e55]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e57]
+                  - link [ref=f30e59]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e61]
+                  - link [ref=f30e63]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e65]
+                  - link [ref=f30e67]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e69]
+                  - link [ref=f30e71]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e73]
+                  - link [ref=f30e75]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e77]
+                  - link [ref=f30e79]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e81]
+                  - link [ref=f30e83]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e85]
+                  - link [ref=f30e87]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e89]
+                  - link [ref=f30e91]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e93]
+                  - link [ref=f30e95]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e97]
+                  - link [ref=f30e99]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e101]
+                  - link [ref=f30e103]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e105]
+                  - link [ref=f30e107]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e109]
+                  - link [ref=f30e111]:
+                    - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - img "Plata Card Onboarding screen" [ref=f30e113]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e114]:
+                - generic [ref=f30e115]:
+                  - heading "Onboarding on Plata Card" [level=2] [ref=f30e116]:
+                    - link "Onboarding" [ref=f30e117] [cursor=pointer]:
+                      - /url: /explore/flows/30b5de91-2ef8-4caf-820b-0629c419de5b
+                    - generic [ref=f30e118]: "on"
+                    - link "Plata Card" [ref=f30e120] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e123]: The user flow demonstrates the onboarding process, from authentication and card delivery scheduling to exploring card features and reaching the home screen. It highlights key features and benefits.
+                - generic [ref=f30e124]:
+                  - link "Logging In" [ref=f30e125] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Onboarding" [ref=f30e126] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/onboarding
+                  - link "Splash Screen" [ref=f30e127] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/splash-screen
+                  - link "Login" [ref=f30e128] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Acknowledgement & Success" [ref=f30e129] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/acknowledgement-success
+                  - link "Logo" [ref=f30e130] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/logo
+                  - link "Photo" [ref=f30e131] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/photo
+                  - link "Bottom Sheet" [ref=f30e132] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/bottom-sheet
+            - listitem [ref=f30e133]:
+              - generic [ref=f30e136]:
+                - generic [ref=f30e137]:
+                  - link [ref=f30e138]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                  - link [ref=f30e140]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                  - link [ref=f30e145]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e147]
+                  - link [ref=f30e149]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e151]
+                  - link [ref=f30e153]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e155]
+                  - link [ref=f30e157]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e159]
+                  - link [ref=f30e161]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e163]
+                  - link [ref=f30e165]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e167]
+                  - link [ref=f30e169]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e171]
+                  - link [ref=f30e173]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e175]
+                  - link [ref=f30e177]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e179]
+                  - link [ref=f30e181]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e183]
+                  - link [ref=f30e185]:
+                    - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - img "Trust Wallet Adding an existing wallet screen" [ref=f30e187]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e188]:
+                - generic [ref=f30e189]:
+                  - heading "Adding an existing wallet on Trust Wallet" [level=2] [ref=f30e190]:
+                    - link "Adding an existing wallet" [ref=f30e191] [cursor=pointer]:
+                      - /url: /explore/flows/1b3b0475-a402-4821-8291-3ed5bfea8762
+                    - generic [ref=f30e192]: "on"
+                    - link "Trust Wallet" [ref=f30e194] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e197]: The user adds an existing wallet by creating a passcode, selecting the secret phrase option, selecting a network, and entering the wallet name and secret phrase. The user is then taken to the main wallet screen.
+                - generic [ref=f30e198]:
+                  - link "Logging In" [ref=f30e199] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Welcome & Get Started" [ref=f30e200] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/welcome-get-started
+                  - link "Add & Create" [ref=f30e201] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/add-create
+                  - link "Illustration" [ref=f30e202] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/illustration
+                  - link "Button" [ref=f30e203] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/button
+                  - link "Badge" [ref=f30e204] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/badge
+            - listitem [ref=f30e205]:
+              - generic [ref=f30e208]:
+                - generic [ref=f30e209]:
+                  - link [ref=f30e210]:
+                    - /url: /explore/flows/07df942c-3fa9-4cb0-9e6a-acc6b659483c
+                  - link [ref=f30e212]:
+                    - /url: /explore/flows/07df942c-3fa9-4cb0-9e6a-acc6b659483c
+                  - link [ref=f30e217]:
+                    - /url: /explore/flows/07df942c-3fa9-4cb0-9e6a-acc6b659483c
+                    - img "On Logging in screen" [ref=f30e219]
+                  - link [ref=f30e221]:
+                    - /url: /explore/flows/07df942c-3fa9-4cb0-9e6a-acc6b659483c
+                    - img "On Logging in screen" [ref=f30e223]
+                  - link [ref=f30e225]:
+                    - /url: /explore/flows/07df942c-3fa9-4cb0-9e6a-acc6b659483c
+                    - img "On Logging in screen" [ref=f30e227]
+                  - link [ref=f30e229]:
+                    - /url: /explore/flows/07df942c-3fa9-4cb0-9e6a-acc6b659483c
+                    - img "On Logging in screen" [ref=f30e231]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e232]:
+                - generic [ref=f30e233]:
+                  - heading "Logging in on On" [level=2] [ref=f30e234]:
+                    - link "Logging in" [ref=f30e235] [cursor=pointer]:
+                      - /url: /explore/flows/07df942c-3fa9-4cb0-9e6a-acc6b659483c
+                    - generic [ref=f30e236]: "on"
+                    - link "On" [ref=f30e238] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e241]: The user flow demonstrates logging into an app. It starts from a promotional page, goes through the login process, and ends on a product listing page.
+                - generic [ref=f30e242]:
+                  - link "Logging In" [ref=f30e243] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Login" [ref=f30e244] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Shop & Storefront" [ref=f30e245] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/shop-storefront
+                  - link "Browse & Discover" [ref=f30e246] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/browse-discover
+                  - link "Tab Bar" [ref=f30e247] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/tab-bar
+                  - link "Top Navigation Bar" [ref=f30e248] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/top-navigation-bar
+                  - link "Toolbar" [ref=f30e249] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/toolbar
+            - listitem [ref=f30e250]:
+              - generic [ref=f30e253]:
+                - generic [ref=f30e254]:
+                  - link [ref=f30e255]:
+                    - /url: /explore/flows/21965f04-c445-4cb6-9f96-7205b9d5c981
+                  - link [ref=f30e257]:
+                    - /url: /explore/flows/21965f04-c445-4cb6-9f96-7205b9d5c981
+                    - img "Plata Card Logging in screen" [ref=f30e259]
+                  - link [ref=f30e261]:
+                    - /url: /explore/flows/21965f04-c445-4cb6-9f96-7205b9d5c981
+                    - img "Plata Card Logging in screen" [ref=f30e263]
+                  - link [ref=f30e265]:
+                    - /url: /explore/flows/21965f04-c445-4cb6-9f96-7205b9d5c981
+                    - img "Plata Card Logging in screen" [ref=f30e267]
+                  - link [ref=f30e269]:
+                    - /url: /explore/flows/21965f04-c445-4cb6-9f96-7205b9d5c981
+                    - img "Plata Card Logging in screen" [ref=f30e271]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e272]:
+                - generic [ref=f30e273]:
+                  - heading "Logging in on Plata Card" [level=2] [ref=f30e274]:
+                    - link "Logging in" [ref=f30e275] [cursor=pointer]:
+                      - /url: /explore/flows/21965f04-c445-4cb6-9f96-7205b9d5c981
+                    - generic [ref=f30e276]: "on"
+                    - link "Plata Card" [ref=f30e278] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e281]: The user flow demonstrates the process of logging into an account. It includes phone number verification, optional Face ID setup, and access to the account dashboard.
+                - generic [ref=f30e282]:
+                  - link "Logging In" [ref=f30e283] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Verifying" [ref=f30e284] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/verifying
+                  - link "Login" [ref=f30e285] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Verification" [ref=f30e286] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+                  - link "Timer & Clock" [ref=f30e287] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/timer-clock
+                  - link "Text Field" [ref=f30e288] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/text-field
+            - listitem [ref=f30e289]:
+              - generic [ref=f30e292]:
+                - generic [ref=f30e293]:
+                  - link [ref=f30e294]:
+                    - /url: /explore/flows/51617ea5-3575-4676-86bd-e3a8caa7ae52
+                  - link [ref=f30e296]:
+                    - /url: /explore/flows/51617ea5-3575-4676-86bd-e3a8caa7ae52
+                    - img "Nextdoor Logging in screen" [ref=f30e298]
+                  - link [ref=f30e300]:
+                    - /url: /explore/flows/51617ea5-3575-4676-86bd-e3a8caa7ae52
+                    - img "Nextdoor Logging in screen" [ref=f30e302]
+                  - link [ref=f30e304]:
+                    - /url: /explore/flows/51617ea5-3575-4676-86bd-e3a8caa7ae52
+                    - img "Nextdoor Logging in screen" [ref=f30e306]
+                  - link [ref=f30e308]:
+                    - /url: /explore/flows/51617ea5-3575-4676-86bd-e3a8caa7ae52
+                    - img "Nextdoor Logging in screen" [ref=f30e310]
+                  - link [ref=f30e312]:
+                    - /url: /explore/flows/51617ea5-3575-4676-86bd-e3a8caa7ae52
+                    - img "Nextdoor Logging in screen" [ref=f30e314]
+                  - link [ref=f30e316]:
+                    - /url: /explore/flows/51617ea5-3575-4676-86bd-e3a8caa7ae52
+                    - img "Nextdoor Logging in screen" [ref=f30e318]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e319]:
+                - generic [ref=f30e320]:
+                  - heading "Logging in on Nextdoor" [level=2] [ref=f30e321]:
+                    - link "Logging in" [ref=f30e322] [cursor=pointer]:
+                      - /url: /explore/flows/51617ea5-3575-4676-86bd-e3a8caa7ae52
+                    - generic [ref=f30e323]: "on"
+                    - link "Nextdoor" [ref=f30e325] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e328]: The user logs in via email, enters a verification code, and is directed to the application's homepage. The flow showcases email login and account verification.
+                - generic [ref=f30e329]:
+                  - link "Logging In" [ref=f30e330] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Verifying" [ref=f30e331] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/verifying
+                  - link "Signup" [ref=f30e332] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/signup
+                  - link "Login" [ref=f30e333] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Verification" [ref=f30e334] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+                  - link "Text Field" [ref=f30e335] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/text-field
+                  - link "Loading Indicator" [ref=f30e336] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/loading-indicator
+                  - link "Tab Bar" [ref=f30e337] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/tab-bar
+            - listitem [ref=f30e338]:
+              - generic [ref=f30e341]:
+                - generic [ref=f30e342]:
+                  - link [ref=f30e343]:
+                    - /url: /explore/flows/073cdbfb-9d40-47ba-b23d-b0e9c585278f
+                  - link [ref=f30e345]:
+                    - /url: /explore/flows/073cdbfb-9d40-47ba-b23d-b0e9c585278f
+                    - img "Turo Logging in screen" [ref=f30e347]
+                  - link [ref=f30e349]:
+                    - /url: /explore/flows/073cdbfb-9d40-47ba-b23d-b0e9c585278f
+                    - img "Turo Logging in screen" [ref=f30e351]
+                  - link [ref=f30e353]:
+                    - /url: /explore/flows/073cdbfb-9d40-47ba-b23d-b0e9c585278f
+                    - img "Turo Logging in screen" [ref=f30e355]
+                  - link [ref=f30e357]:
+                    - /url: /explore/flows/073cdbfb-9d40-47ba-b23d-b0e9c585278f
+                    - img "Turo Logging in screen" [ref=f30e359]
+                  - link [ref=f30e361]:
+                    - /url: /explore/flows/073cdbfb-9d40-47ba-b23d-b0e9c585278f
+                    - img "Turo Logging in screen" [ref=f30e363]
+                  - link [ref=f30e365]:
+                    - /url: /explore/flows/073cdbfb-9d40-47ba-b23d-b0e9c585278f
+                    - img "Turo Logging in screen" [ref=f30e367]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e368]:
+                - generic [ref=f30e369]:
+                  - heading "Logging in on Turo" [level=2] [ref=f30e370]:
+                    - link "Logging in" [ref=f30e371] [cursor=pointer]:
+                      - /url: /explore/flows/073cdbfb-9d40-47ba-b23d-b0e9c585278f
+                    - generic [ref=f30e372]: "on"
+                    - link "Turo" [ref=f30e374] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e377]: The user flow demonstrates the process of logging into the Turo application using phone number verification. The user successfully logs in and is directed to their account page.
+                - generic [ref=f30e378]:
+                  - link "Logging In" [ref=f30e379] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Verifying" [ref=f30e380] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/verifying
+                  - link "Welcome & Get Started" [ref=f30e381] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/welcome-get-started
+                  - link "Login" [ref=f30e382] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Button" [ref=f30e383] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/button
+                  - link "Full-Screen Overlay" [ref=f30e384] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/full-screen-overlay
+                  - link "Divider" [ref=f30e385] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/divider
+            - listitem [ref=f30e386]:
+              - generic [ref=f30e389]:
+                - generic [ref=f30e390]:
+                  - link [ref=f30e391]:
+                    - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                  - link [ref=f30e393]:
+                    - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                    - img "Walmart Logging in screen" [ref=f30e395]
+                  - link [ref=f30e397]:
+                    - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                    - img "Walmart Logging in screen" [ref=f30e399]
+                  - link [ref=f30e401]:
+                    - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                    - img "Walmart Logging in screen" [ref=f30e403]
+                  - link [ref=f30e405]:
+                    - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                    - img "Walmart Logging in screen" [ref=f30e407]
+                  - link [ref=f30e409]:
+                    - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                    - img "Walmart Logging in screen" [ref=f30e411]
+                  - link [ref=f30e413]:
+                    - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                    - img "Walmart Logging in screen" [ref=f30e415]
+                  - link [ref=f30e417]:
+                    - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                    - img "Walmart Logging in screen" [ref=f30e419]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e420]:
+                - generic [ref=f30e421]:
+                  - heading "Logging in on Walmart" [level=2] [ref=f30e422]:
+                    - link "Logging in" [ref=f30e423] [cursor=pointer]:
+                      - /url: /explore/flows/e7e3e236-5823-4025-92a0-f8c7281e184f
+                    - generic [ref=f30e424]: "on"
+                    - link "Walmart" [ref=f30e426] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e429]: The user flow demonstrates the process of logging into the Walmart app by entering their email and password. The user successfully navigates through the authentication process and lands on the signed-in homepage.
+                - generic [ref=f30e430]:
+                  - link "Logging In" [ref=f30e431] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Signup" [ref=f30e432] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/signup
+                  - link "Login" [ref=f30e433] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Verification" [ref=f30e434] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+                  - link "Tab Bar" [ref=f30e435] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/tab-bar
+                  - link "Top Navigation Bar" [ref=f30e436] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/top-navigation-bar
+                  - link "Status Dot" [ref=f30e437] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/status-dot
+            - listitem [ref=f30e438]:
+              - generic [ref=f30e441]:
+                - generic [ref=f30e442]:
+                  - link [ref=f30e443]:
+                    - /url: /explore/flows/d217a2f9-fe2a-4fae-bf52-943f2a3b4481
+                  - link [ref=f30e445]:
+                    - /url: /explore/flows/d217a2f9-fe2a-4fae-bf52-943f2a3b4481
+                    - img "The Atlantic Magazine Logging in screen" [ref=f30e447]
+                  - link [ref=f30e449]:
+                    - /url: /explore/flows/d217a2f9-fe2a-4fae-bf52-943f2a3b4481
+                    - img "The Atlantic Magazine Logging in screen" [ref=f30e451]
+                  - link [ref=f30e453]:
+                    - /url: /explore/flows/d217a2f9-fe2a-4fae-bf52-943f2a3b4481
+                    - img "The Atlantic Magazine Logging in screen" [ref=f30e455]
+                  - link [ref=f30e457]:
+                    - /url: /explore/flows/d217a2f9-fe2a-4fae-bf52-943f2a3b4481
+                    - img "The Atlantic Magazine Logging in screen" [ref=f30e459]
+                  - link [ref=f30e461]:
+                    - /url: /explore/flows/d217a2f9-fe2a-4fae-bf52-943f2a3b4481
+                    - img "The Atlantic Magazine Logging in screen" [ref=f30e463]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e464]:
+                - generic [ref=f30e465]:
+                  - heading "Logging in on The Atlantic Magazine" [level=2] [ref=f30e466]:
+                    - link "Logging in" [ref=f30e467] [cursor=pointer]:
+                      - /url: /explore/flows/d217a2f9-fe2a-4fae-bf52-943f2a3b4481
+                    - generic [ref=f30e468]: "on"
+                    - link "The Atlantic Magazine" [ref=f30e470] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e473]: The user navigates to the sign-in page from settings, enters credentials, and is redirected to the home page after successful login.
+                - generic [ref=f30e474]:
+                  - link "Logging In" [ref=f30e475] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Login" [ref=f30e476] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Loading" [ref=f30e477] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/loading
+                  - link "Home" [ref=f30e478] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/home
+                  - link "Loading Indicator" [ref=f30e479] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/loading-indicator
+                  - link "Tab Bar" [ref=f30e480] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/tab-bar
+                  - link "Top Navigation Bar" [ref=f30e481] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/top-navigation-bar
+            - listitem [ref=f30e482]:
+              - generic [ref=f30e485]:
+                - generic [ref=f30e486]:
+                  - link [ref=f30e487]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                  - link [ref=f30e489]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e491]
+                  - link [ref=f30e493]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e495]
+                  - link [ref=f30e497]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e499]
+                  - link [ref=f30e501]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e503]
+                  - link [ref=f30e505]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e507]
+                  - link [ref=f30e509]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e511]
+                  - link [ref=f30e513]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e515]
+                  - link [ref=f30e517]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e519]
+                  - link [ref=f30e521]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e523]
+                  - link [ref=f30e525]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e527]
+                  - link [ref=f30e529]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e531]
+                  - link [ref=f30e533]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e535]
+                  - link [ref=f30e537]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e539]
+                  - link [ref=f30e541]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e543]
+                  - link [ref=f30e545]:
+                    - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - img "KakaoBank Logging in screen" [ref=f30e547]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e548]:
+                - generic [ref=f30e549]:
+                  - heading "Logging in on KakaoBank" [level=2] [ref=f30e550]:
+                    - link "Logging in" [ref=f30e551] [cursor=pointer]:
+                      - /url: /explore/flows/193b0654-4106-415f-90cf-6847c606da6f
+                    - generic [ref=f30e552]: "on"
+                    - link "KakaoBank" [ref=f30e554] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e557]: The user logs in using phone verification, pattern and password authentication. They are then prompted to enable Face ID before accessing the account dashboard.
+                - generic [ref=f30e558]:
+                  - link "Logging In" [ref=f30e559] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Verifying" [ref=f30e560] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/verifying
+                  - link "Welcome & Get Started" [ref=f30e561] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/welcome-get-started
+                  - link "Verification" [ref=f30e562] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+                  - link "Login" [ref=f30e563] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Button" [ref=f30e564] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/button
+                  - link "Logo" [ref=f30e565] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/logo
+                  - link "Text Field" [ref=f30e566] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/text-field
+            - listitem [ref=f30e567]:
+              - generic [ref=f30e570]:
+                - generic [ref=f30e571]:
+                  - link [ref=f30e572]:
+                    - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                  - link [ref=f30e574]:
+                    - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                  - link [ref=f30e579]:
+                    - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                    - img "Abode Logging in screen" [ref=f30e581]
+                  - link [ref=f30e583]:
+                    - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                    - img "Abode Logging in screen" [ref=f30e585]
+                  - link [ref=f30e587]:
+                    - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                    - img "Abode Logging in screen" [ref=f30e589]
+                  - link [ref=f30e591]:
+                    - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                    - img "Abode Logging in screen" [ref=f30e593]
+                  - link [ref=f30e595]:
+                    - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                    - img "Abode Logging in screen" [ref=f30e597]
+                  - link [ref=f30e599]:
+                    - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                    - img "Abode Logging in screen" [ref=f30e601]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e602]:
+                - generic [ref=f30e603]:
+                  - heading "Logging in on Abode" [level=2] [ref=f30e604]:
+                    - link "Logging in" [ref=f30e605] [cursor=pointer]:
+                      - /url: /explore/flows/5b403911-62fd-4a60-8f92-5a64e9920310
+                    - generic [ref=f30e606]: "on"
+                    - link "Abode" [ref=f30e608] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e611]: The user flow demonstrates the process of logging in by entering a phone number and verification code. Upon successful verification, the user is directed to the main app interface.
+                - generic [ref=f30e612]:
+                  - link "Logging In" [ref=f30e613] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Verifying" [ref=f30e614] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/verifying
+                  - link "Welcome & Get Started" [ref=f30e615] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/welcome-get-started
+                  - link "Signup" [ref=f30e616] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/signup
+                  - link "Verification" [ref=f30e617] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+                  - link "Carousel" [ref=f30e618] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/carousel
+                  - link "Text Field" [ref=f30e619] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/text-field
+                  - link "Card" [ref=f30e620] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/card
+            - listitem [ref=f30e621]:
+              - generic [ref=f30e624]:
+                - generic [ref=f30e625]:
+                  - link [ref=f30e626]:
+                    - /url: /explore/flows/e91915a5-5419-4304-8e59-ddcd23d06cab
+                  - link [ref=f30e628]:
+                    - /url: /explore/flows/e91915a5-5419-4304-8e59-ddcd23d06cab
+                    - img "Swiggy Logging in screen" [ref=f30e630]
+                  - link [ref=f30e632]:
+                    - /url: /explore/flows/e91915a5-5419-4304-8e59-ddcd23d06cab
+                    - img "Swiggy Logging in screen" [ref=f30e634]
+                  - link [ref=f30e636]:
+                    - /url: /explore/flows/e91915a5-5419-4304-8e59-ddcd23d06cab
+                    - img "Swiggy Logging in screen" [ref=f30e638]
+                  - link [ref=f30e640]:
+                    - /url: /explore/flows/e91915a5-5419-4304-8e59-ddcd23d06cab
+                    - img "Swiggy Logging in screen" [ref=f30e642]
+                  - link [ref=f30e644]:
+                    - /url: /explore/flows/e91915a5-5419-4304-8e59-ddcd23d06cab
+                    - img "Swiggy Logging in screen" [ref=f30e646]
+                  - link [ref=f30e648]:
+                    - /url: /explore/flows/e91915a5-5419-4304-8e59-ddcd23d06cab
+                    - img "Swiggy Logging in screen" [ref=f30e650]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e651]:
+                - generic [ref=f30e652]:
+                  - heading "Logging in on Swiggy" [level=2] [ref=f30e653]:
+                    - link "Logging in" [ref=f30e654] [cursor=pointer]:
+                      - /url: /explore/flows/e91915a5-5419-4304-8e59-ddcd23d06cab
+                    - generic [ref=f30e655]: "on"
+                    - link "Swiggy" [ref=f30e657] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e660]: The user flow demonstrates the process of logging into the app using phone number and OTP verification. Upon successful login, the user is directed to the app's homepage.
+                - generic [ref=f30e661]:
+                  - link "Logging In" [ref=f30e662] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Verifying" [ref=f30e663] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/verifying
+                  - link "Welcome & Get Started" [ref=f30e664] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/welcome-get-started
+                  - link "Login" [ref=f30e665] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+                  - link "Verification" [ref=f30e666] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/verification
+                  - link "Text Field" [ref=f30e667] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/text-field
+                  - link "Tab Bar" [ref=f30e668] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/tab-bar
+                  - link "Segmented Control" [ref=f30e669] [cursor=pointer]:
+                    - /url: /explore/mobile/ui-elements/segmented-control
+            - listitem [ref=f30e670]:
+              - generic [ref=f30e673]:
+                - generic [ref=f30e674]:
+                  - link [ref=f30e675]:
+                    - /url: /explore/flows/856cac5a-2d83-4d9e-97fd-e1c72422ac86
+                  - link [ref=f30e677]:
+                    - /url: /explore/flows/856cac5a-2d83-4d9e-97fd-e1c72422ac86
+                  - link [ref=f30e682]:
+                    - /url: /explore/flows/856cac5a-2d83-4d9e-97fd-e1c72422ac86
+                    - img "Monarch Logging in screen" [ref=f30e684]
+                  - link [ref=f30e686]:
+                    - /url: /explore/flows/856cac5a-2d83-4d9e-97fd-e1c72422ac86
+                    - img "Monarch Logging in screen" [ref=f30e688]
+                  - link [ref=f30e690]:
+                    - /url: /explore/flows/856cac5a-2d83-4d9e-97fd-e1c72422ac86
+                    - img "Monarch Logging in screen" [ref=f30e692]
+                  - link [ref=f30e694]:
+                    - /url: /explore/flows/856cac5a-2d83-4d9e-97fd-e1c72422ac86
+                    - img "Monarch Logging in screen" [ref=f30e696]
+                - generic:
+                  - generic:
+                    - button "Previous" [disabled]
+                - generic:
+                  - generic:
+                    - button "Next" [disabled]
+              - generic [ref=f30e697]:
+                - generic [ref=f30e698]:
+                  - heading "Logging in on Monarch" [level=2] [ref=f30e699]:
+                    - link "Logging in" [ref=f30e700] [cursor=pointer]:
+                      - /url: /explore/flows/856cac5a-2d83-4d9e-97fd-e1c72422ac86
+                    - generic [ref=f30e701]: "on"
+                    - link "Monarch" [ref=f30e703] [cursor=pointer]:
+                      - /url: /signup/modal
+                  - paragraph [ref=f30e706]: The user flow demonstrates logging into the app. It starts from the landing page, proceeds through the sign-in form, and culminates in displaying the user's dashboard.
+                - generic [ref=f30e707]:
+                  - link "Logging In" [ref=f30e708] [cursor=pointer]:
+                    - /url: /explore/mobile/flows/logging-in
+                  - link "Login" [ref=f30e709] [cursor=pointer]:
+                    - /url: /explore/mobile/screens/login
+          - article [ref=f30e711]:
+            - heading "More Flows" [level=2] [ref=f30e712]
+            - list [ref=f30e713]:
+              - listitem [ref=f30e714]:
+                - article [ref=f30e715] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Messenger screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Messenger screen"
+                  - heading [level=3] [ref=f30e716]:
+                    - link "Switching Account" [ref=f30e717]:
+                      - /url: /explore/mobile/flows/switching-account
+                  - paragraph [ref=f30e718]: 106 Flows
+              - listitem [ref=f30e719]:
+                - article [ref=f30e720] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Monarch screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Monarch screen"
+                  - heading [level=3] [ref=f30e721]:
+                    - link "Deleting & Deactivating Account" [ref=f30e722]:
+                      - /url: /explore/mobile/flows/deleting-deactivating-account
+                  - paragraph [ref=f30e723]: 658 Flows
+              - listitem [ref=f30e724]:
+                - article [ref=f30e725] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "SSENSE screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "SSENSE screen"
+                  - heading [level=3] [ref=f30e726]:
+                    - link "Resetting Password" [ref=f30e727]:
+                      - /url: /explore/mobile/flows/resetting-password
+                  - paragraph [ref=f30e728]: 207 Flows
+              - listitem [ref=f30e729]:
+                - article [ref=f30e730] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Nextdoor screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Nextdoor screen"
+                  - heading [level=3] [ref=f30e731]:
+                    - link "Editing Profile" [ref=f30e732]:
+                      - /url: /explore/mobile/flows/editing-profile
+                  - paragraph [ref=f30e733]: 1263 Flows
+              - listitem [ref=f30e734]:
+                - article [ref=f30e735] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Turo screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Turo screen"
+                  - heading [level=3] [ref=f30e736]:
+                    - link "Logging Out" [ref=f30e737]:
+                      - /url: /explore/mobile/flows/logging-out
+                  - paragraph [ref=f30e738]: 1310 Flows
+              - listitem [ref=f30e739]:
+                - article [ref=f30e740] [cursor=pointer]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Tonal screen"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Tonal screen"
+                  - heading [level=3] [ref=f30e741]:
+                    - link "Creating Account" [ref=f30e742]:
+                      - /url: /explore/mobile/flows/creating-account
+                  - paragraph [ref=f30e743]: 1482 Flows
+          - generic [ref=f30e745]:
+            - generic [ref=f30e746]:
+              - img "ChatGPT logo" [ref=f30e749]
+              - img "Headspace logo" [ref=f30e752]
+              - img "Dropbox logo" [ref=f30e755]
+              - img "Mailchimp logo" [ref=f30e758]
+              - img "Airbnb logo" [ref=f30e761]
+              - img "Retro logo" [ref=f30e764]
+              - img "Wise logo" [ref=f30e767]
+              - img "Apple TV logo" [ref=f30e770]
+              - img "Cosmos logo" [ref=f30e773]
+              - img "Creme logo" [ref=f30e776]
+            - generic [ref=f30e780]:
+              - heading "Log in or join for free to continue browsing" [level=2] [ref=f30e781]
+              - generic [ref=f30e782]:
+                - generic [ref=f30e783]:
+                  - button "Continue with Google" [ref=f30e784] [cursor=pointer]
+                  - link "See other options" [ref=f30e793] [cursor=pointer]:
+                    - /url: /signup
+                - paragraph [ref=f30e796]:
+                  - text: By continuing, you agree to Mobbin’s
+                  - link "Terms of Service" [ref=f30e797] [cursor=pointer]:
+                    - /url: /terms
+                  - text: and
+                  - link "Privacy Policy" [ref=f30e798] [cursor=pointer]:
+                    - /url: /privacy
+                  - text: .
+    - contentinfo [ref=f30e799]:
+      - generic [ref=f30e800]:
+        - generic [ref=f30e801]:
+          - img "Mobbin" [ref=f30e802]
+          - paragraph [ref=f30e804]: Design better digital experiences with Mobbin.
+        - generic [ref=f30e805]:
+          - generic [ref=f30e806]:
+            - link "Explore" [ref=f30e807] [cursor=pointer]:
+              - /url: /explore
+            - link "Glossary" [ref=f30e808] [cursor=pointer]:
+              - /url: /glossary
+            - link "Awards" [ref=f30e809] [cursor=pointer]:
+              - /url: /awards
+            - link "Pricing" [ref=f30e810] [cursor=pointer]:
+              - /url: /pricing
+            - link "Changelog" [ref=f30e811] [cursor=pointer]:
+              - /url: /changelog
+            - link "Blog" [ref=f30e812] [cursor=pointer]:
+              - /url: /blog
+            - link "Colors" [ref=f30e813] [cursor=pointer]:
+              - /url: /colors
+            - link "MCP" [ref=f30e814] [cursor=pointer]:
+              - /url: /mcp
+            - link "Finance+" [ref=f30e815] [cursor=pointer]:
+              - /url: /finance
+          - generic [ref=f30e816]:
+            - link "Contact" [ref=f30e817] [cursor=pointer]:
+              - /url: mailto:support@mobbin.com
+            - link "Help center" [ref=f30e818] [cursor=pointer]:
+              - /url: https://help.mobbin.com
+            - link "Careers" [ref=f30e819] [cursor=pointer]:
+              - /url: https://careers.mobbin.com
+            - link "Merch" [ref=f30e820] [cursor=pointer]:
+              - /url: https://merch.mobbin.com
+            - link "X (Twitter)" [ref=f30e821] [cursor=pointer]:
+              - /url: https://x.com/mobbin
+            - link "LinkedIn" [ref=f30e822] [cursor=pointer]:
+              - /url: https://linkedin.com/company/mobbin
+        - paragraph [ref=f30e823]: © Mobbin 2018–2026. All rights reserved
+        - generic [ref=f30e824]:
+          - link "Privacy policy" [ref=f30e825] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms" [ref=f30e826] [cursor=pointer]:
+            - /url: /terms
+  - region "Notifications alt+T"
+  - generic:
+    - button "Scroll to top"

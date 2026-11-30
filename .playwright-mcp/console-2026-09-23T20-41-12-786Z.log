@@ -1,0 +1,18 @@
+[     519ms] [ERROR] Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://nadhir.app/?hazard=fire&ended=true&candidates=true:0
+[   23992ms] [ERROR] Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://nadhir.app/fire/DZSUWVB:0
+[   31061ms] [ERROR] Loading the script 'https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495' violates the following Content Security Policy directive: "script-src 'self' 'unsafe-inline'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://nadhir.app/history:0
+[ 1115252ms] [LOG] 🔄 Initializing auth system... @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:84
+[ 1115252ms] [LOG] 🔄 Attempting to refresh token... @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:84
+[ 1115254ms] [LOG] 👂 Listening for consent changes... @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:1556
+[ 1115375ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://infotraficalgerie.com/api/auth/refresh:0
+[ 1115379ms] [LOG] ❌ Token refresh failed: {status: 401, data: Object} @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:84
+[ 1115379ms] [LOG] 🔄 No valid session found, starting fresh @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:84
+[ 1115381ms] [LOG] null @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:471
+[ 1115413ms] [LOG] null @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:471
+[ 1115754ms] [LOG] 🚀 Initializing notifications... @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:1556
+[ 1115754ms] [LOG] 🔔 Notification API available: true @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:1556
+[ 1115754ms] [LOG] 🔔 Current notification permission: default @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:1556
+[ 1115754ms] [LOG] 🍪 Cookie consent check: {hasFull: false, hasBasic: false} @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:1556
+[ 1115755ms] [LOG] ⏸️ No consent given yet - waiting for consent before requesting notification permission @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:1556
+[ 1116684ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://infotraficalgerie.com/home:0
+[ 1117212ms] [LOG] null @ https://infotraficalgerie.com/assets/index-BUKDi8PT.js:471

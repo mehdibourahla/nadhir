@@ -1,0 +1,99 @@
+- generic [ref=f252e2]:
+  - banner [ref=f252e3]:
+    - generic [ref=f252e4]:
+      - button "Menu" [ref=f252e5]
+      - link "Nadhir" [ref=f252e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f252e10]:
+        - 'button "Language: English" [ref=f252e11]': EN
+        - button "Area alerts" [ref=f252e12]
+        - 'button "Theme: light. Switch to dark" [ref=f252e50]'
+        - button "Account menu for local-admin" [ref=f252e57]:
+          - generic [aria-hidden] [ref=f252e58]: L
+  - main [ref=f252e23]:
+    - generic [ref=f252e59]:
+      - button "Admin menu" [ref=f252e61] [cursor=pointer]: Citizen reports
+      - main [ref=f252e63]:
+        - generic [ref=f252e64]:
+          - generic [ref=f252e66]:
+            - heading "Citizen reports" [level=1] [ref=f252e67]
+            - paragraph [ref=f252e68]: Reports sent from the app. An automatic check publishes the clear ones. Decide on what it held, the private ones and the ones witnesses say are gone.
+          - generic [ref=f252e69]:
+            - generic [ref=f252e70]:
+              - button "Needs a decision 0" [ref=f252e71] [cursor=pointer]:
+                - text: Needs a decision
+                - generic [ref=f252e72]: "0"
+              - button "Pending 5" [active] [pressed] [ref=f252e73] [cursor=pointer]:
+                - text: Pending
+                - generic [ref=f252e74]: "5"
+              - button "Approved 0" [ref=f252e75] [cursor=pointer]:
+                - text: Approved
+                - generic [ref=f252e76]: "0"
+              - button "Rejected 0" [ref=f252e77] [cursor=pointer]:
+                - text: Rejected
+                - generic [ref=f252e78]: "0"
+              - button "All 5" [ref=f252e79] [cursor=pointer]:
+                - text: All
+                - generic [ref=f252e80]: "5"
+            - list [ref=f252e82]:
+              - listitem [ref=f252e83]:
+                - button "On the map Flooding 18 minutes ago 36.715, 4.060" [ref=f252e84]:
+                  - generic [ref=f252e85]:
+                    - generic [ref=f252e86]: On the map
+                    - generic [ref=f252e88]: Flooding
+                    - time [ref=f252e90]: 18 minutes ago
+                  - generic [ref=f252e91]: 36.715, 4.060
+              - listitem [ref=f252e92]:
+                - button "On the map Flooding 23 minutes ago Tizi Ouzou · Water is over the road near the bridge, cars are turning back" [ref=f252e93]:
+                  - generic [ref=f252e94]:
+                    - generic [ref=f252e95]: On the map
+                    - generic [ref=f252e97]: Flooding
+                    - time [ref=f252e99]: 23 minutes ago
+                  - generic [ref=f252e100]: Tizi Ouzou · Water is over the road near the bridge, cars are turning back
+              - listitem [ref=f252e101]:
+                - button "On the map Fire or smoke 18 hours ago 36.720, 3.050 · Fumée au-dessus de la forêt de Baïnem" [ref=f252e102]:
+                  - generic [ref=f252e103]:
+                    - generic [ref=f252e104]: On the map
+                    - generic [ref=f252e106]: Fire or smoke
+                    - time [ref=f252e108]: 18 hours ago
+                  - generic [ref=f252e109]: 36.720, 3.050 · Fumée au-dessus de la forêt de Baïnem
+              - listitem [ref=f252e110]:
+                - button "On the map Fire or smoke 19 hours ago 36.360, 6.610 · Flammes visibles depuis la route" [ref=f252e111]:
+                  - generic [ref=f252e112]:
+                    - generic [ref=f252e113]: On the map
+                    - generic [ref=f252e115]: Fire or smoke
+                    - time [ref=f252e117]: 19 hours ago
+                  - generic [ref=f252e118]: 36.360, 6.610 · Flammes visibles depuis la route
+              - listitem [ref=f252e119]:
+                - button "On the map Fire or smoke 22 hours ago 35.200, -0.630" [ref=f252e120]:
+                  - generic [ref=f252e121]:
+                    - generic [ref=f252e122]: On the map
+                    - generic [ref=f252e124]: Fire or smoke
+                    - time [ref=f252e126]: 22 hours ago
+                  - generic [ref=f252e127]: 35.200, -0.630
+      - region "Notifications alt+T"
+  - contentinfo [ref=f252e24]:
+    - generic [ref=f252e25]:
+      - generic [ref=f252e26]: Nadhir
+      - link "About" [ref=f252e27] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f252e28] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f252e29] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f252e30] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f252e31] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f252e32] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f252e33]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "Live map" [ref=f252e34]:
+    - link "Live map" [ref=f252e35] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f252e39] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f252e42] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f252e46] [cursor=pointer]:
+      - /url: /settings

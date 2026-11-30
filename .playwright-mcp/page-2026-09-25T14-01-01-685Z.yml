@@ -1,0 +1,54 @@
+- generic [ref=f245e2]:
+  - banner [ref=f245e3]:
+    - generic [ref=f245e4]:
+      - button "Menu" [ref=f245e5]
+      - link "Nadhir" [ref=f245e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f245e10]:
+        - 'button "Language: English" [ref=f245e11]': EN
+        - button "Area alerts" [ref=f245e12]
+        - 'button "Theme: light. Switch to dark" [ref=f245e76]'
+        - button "Account menu for local-admin" [ref=f245e83]:
+          - generic [aria-hidden] [ref=f245e84]: L
+  - main [ref=f245e23]:
+    - generic [ref=f245e24]:
+      - region "Hazards and warnings around you" [ref=f245e25]:
+        - region "Live map" [ref=f245e85]:
+          - generic [ref=f245e86]:
+            - region "Map" [ref=f245e87]
+            - generic:
+              - generic [ref=f245e88]:
+                - button "Zoom in" [ref=f245e89] [cursor=pointer]
+                - button "Zoom out" [ref=f245e91] [cursor=pointer]
+              - group [ref=f245e93]:
+                - generic "Toggle attribution" [ref=f245e94] [cursor=pointer]
+                - generic [ref=f245e95]:
+                  - text: ©
+                  - link "CARTO" [ref=f245e96] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f245e97] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f245e27]:
+        - button "Use my location" [ref=f245e28]
+        - button "Filters" [ref=f245e31]
+        - button "Weather forecast" [ref=f245e36]
+        - button "Help" [ref=f245e42]
+      - button "Search a commune or wilaya" [ref=f245e45]
+      - region "List" [ref=f245e49]:
+        - button "Expand list" [ref=f245e50]
+        - generic [ref=f245e52]:
+          - generic [ref=f245e53]:
+            - heading "Across Algeria" [level=1] [ref=f245e54]
+            - paragraph [ref=f245e55]: "Reports: 1"
+          - button "Receive area alerts" [ref=f245e56]
+  - navigation "Live map" [ref=f245e60]:
+    - link "Live map" [ref=f245e61] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f245e65] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f245e68] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f245e72] [cursor=pointer]:
+      - /url: /settings

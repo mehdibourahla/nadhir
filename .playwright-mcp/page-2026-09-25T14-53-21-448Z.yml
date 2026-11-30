@@ -1,0 +1,40 @@
+- generic [ref=f256e2]:
+  - banner [ref=f256e3]:
+    - generic [ref=f256e4]:
+      - button "القائمة" [ref=f256e5]
+      - link "نذير" [ref=f256e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f256e10]:
+        - 'button "اللغة: العربية" [ref=f256e11]': AR
+        - button "تنبيهات منطقتك" [ref=f256e12]
+        - 'button "المظهر: حسب جهازك. بدّل إلى الفاتح" [ref=f256e16]'
+        - link "تسجيل الدخول" [ref=f256e19] [cursor=pointer]:
+          - /url: /auth?returnTo=%2Fzones
+  - main [ref=f256e20]:
+    - generic [ref=f256e21]:
+      - region "المخاطر والتحذيرات من حولك" [ref=f256e22]:
+        - status "جارٍ التحميل" [ref=f256e23]
+      - generic "عوامل التصفية" [ref=f256e24]:
+        - button "استخدام موقعي" [disabled] [ref=f256e25]
+        - button "عوامل التصفية" [ref=f256e28]
+        - button "توقعات الطقس" [ref=f256e33]
+        - button "مساعدة" [ref=f256e39]
+      - button "ابحث عن بلدية أو ولاية" [ref=f256e42]
+      - region "القائمة" [ref=f256e46]:
+        - button "توسيع القائمة" [ref=f256e47]
+        - generic [ref=f256e49]:
+          - generic [ref=f256e50]:
+            - heading "في أنحاء الجزائر" [level=1] [ref=f256e51]
+            - paragraph [ref=f256e52]: جارٍ التحميل
+          - link "أبلغ" [ref=f256e53] [cursor=pointer]:
+            - /url: /report
+          - button "تلقي تنبيهات المنطقة" [ref=f256e57]
+  - navigation "الخريطة المباشرة" [ref=f256e61]:
+    - link "الخريطة المباشرة" [ref=f256e62] [cursor=pointer]:
+      - /url: /
+    - link "التوقعات" [ref=f256e66] [cursor=pointer]:
+      - /url: /forecast
+    - link "تنبيهاتي" [ref=f256e69] [cursor=pointer]:
+      - /url: /alerts
+    - link "الإعدادات" [ref=f256e73] [cursor=pointer]:
+      - /url: /settings

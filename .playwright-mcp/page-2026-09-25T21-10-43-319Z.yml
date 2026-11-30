@@ -1,0 +1,44 @@
+- generic [ref=f285e2]:
+  - banner [ref=f285e3]:
+    - generic [ref=f285e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f285e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f285e7]: Nadhir
+        - generic [ref=f285e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f285e9]:
+        - link "Live map" [ref=f285e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f285e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f285e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f285e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f285e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f285e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f285e16]:
+        - 'button "Language: English" [ref=f285e17]': EN
+        - button "Area alerts" [ref=f285e18]
+        - 'button "Theme: light. Switch to dark" [ref=f285e22]'
+        - button "Account menu for local-admin" [ref=f285e29]:
+          - generic [aria-hidden] [ref=f285e30]: L
+          - generic [ref=f285e31]: local-admin
+  - main [ref=f285e34]
+  - contentinfo [ref=f285e35]:
+    - generic [ref=f285e36]:
+      - generic [ref=f285e37]: Nadhir
+      - link "About" [ref=f285e38] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f285e39] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f285e40] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f285e41] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f285e42] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f285e43] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f285e44]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

@@ -1,0 +1,70 @@
+[      30ms] [INFO] DBG-DRAW 10.0 1 true @ http://localhost:5391/src/components/FireMap.tsx?t=1790118567071:501
+[     253ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5391/node_modules/.vite/deps/react-dom_client.js?v=9097526d:14335
+[  239242ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  253900ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  253902ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  284999ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  298023ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  364995ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  393562ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  393866ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  393866ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  423057ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  423060ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  423060ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  423060ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  482715ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  497074ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  497484ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)
+[  497587ms] ReferenceError: document is not defined
+    at http://localhost:5391/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5391/@vite/client:976:38)

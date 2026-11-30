@@ -1,0 +1,85 @@
+- generic [ref=f246e2]:
+  - banner [ref=f246e3]:
+    - generic [ref=f246e4]:
+      - button "Menu" [ref=f246e5]
+      - link "Nadhir" [ref=f246e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f246e10]:
+        - 'button "Language: English" [ref=f246e11]': EN
+        - button "Area alerts" [ref=f246e12]
+        - 'button "Theme: light. Switch to dark" [ref=f246e16]'
+        - button "Account menu for local-admin" [ref=f246e23]:
+          - generic [aria-hidden] [ref=f246e24]: L
+  - main [ref=f246e25]:
+    - generic [ref=f246e26]:
+      - region "Hazards and warnings around you" [ref=f246e27]:
+        - region "Live map" [ref=f246e82]:
+          - generic [ref=f246e83]:
+            - region "Map" [ref=f246e84]
+            - generic:
+              - generic [ref=f246e85]:
+                - button "Zoom in" [ref=f246e86] [cursor=pointer]
+                - button "Zoom out" [ref=f246e88] [cursor=pointer]
+              - group [ref=f246e90]:
+                - generic "Toggle attribution" [ref=f246e91] [cursor=pointer]
+                - generic [ref=f246e92]:
+                  - text: ©
+                  - link "CARTO" [ref=f246e93] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f246e94] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f246e29]:
+        - button "Use my location" [ref=f246e30]
+        - button "Filters" [ref=f246e33]
+        - button "Weather forecast" [ref=f246e38]
+        - button "Help" [ref=f246e44]
+      - button "Search a commune or wilaya" [ref=f246e47]
+      - region "List" [ref=f246e51]:
+        - button "Collapse list" [expanded] [active] [ref=f246e95]
+        - generic [ref=f246e54]:
+          - generic [ref=f246e55]:
+            - heading "Across Algeria" [level=1] [ref=f246e56]
+            - paragraph [ref=f246e57]: "Reports: 2"
+          - link "Report" [ref=f246e58] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=f246e62]
+        - generic [ref=f246e96]:
+          - generic [ref=f246e97]:
+            - searchbox "Search a commune or wilaya" [ref=f246e99]
+            - generic "Filters" [ref=f246e100]:
+              - button "All" [pressed] [ref=f246e101]
+              - button "Fire" [ref=f246e105]
+              - button "Weather" [ref=f246e108]
+              - button "Road" [ref=f246e112]
+              - button "Other" [ref=f246e117]
+          - generic [ref=f246e122]:
+            - heading "Media, observations and citizen reports" [level=2] [ref=f246e123]
+            - generic [ref=f246e124]:
+              - button "Citizen report Weather · 36.715, 4.060 Unverified — shown as received, with its age. Moderators can confirm or remove it. 36.715, 4.060 this minute" [ref=f246e125]:
+                - generic [ref=f246e131]:
+                  - generic [ref=f246e132]: Citizen report
+                  - generic [ref=f246e133]: Weather · 36.715, 4.060
+                  - generic [ref=f246e134]: Unverified — shown as received, with its age. Moderators can confirm or remove it.
+                - generic [ref=f246e135]:
+                  - generic [ref=f246e136]: 36.715, 4.060
+                  - time [ref=f246e137]: this minute
+              - button "Citizen report Weather · 36.700, 4.050 Unverified — shown as received, with its age. Moderators can confirm or remove it. 36.700, 4.050 6 minutes ago" [ref=f246e138]:
+                - generic [ref=f246e144]:
+                  - generic [ref=f246e145]: Citizen report
+                  - generic [ref=f246e146]: Weather · 36.700, 4.050
+                  - generic [ref=f246e147]: Unverified — shown as received, with its age. Moderators can confirm or remove it.
+                - generic [ref=f246e148]:
+                  - generic [ref=f246e149]: 36.700, 4.050
+                  - time [ref=f246e150]: 6 minutes ago
+          - button "Some sources are delayed or unavailable" [ref=f246e151]
+  - navigation "Live map" [ref=f246e66]:
+    - link "Live map" [ref=f246e67] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f246e71] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f246e74] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f246e78] [cursor=pointer]:
+      - /url: /settings

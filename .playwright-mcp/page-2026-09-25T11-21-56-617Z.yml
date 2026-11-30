@@ -1,0 +1,83 @@
+- generic [ref=f217e1]:
+  - generic [ref=f217e2]:
+    - banner [ref=f217e3]:
+      - generic [ref=f217e4]:
+        - link "Nadhir Local hazards and alerts for Algeria" [ref=f217e5] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f217e7]: Nadhir
+          - generic [ref=f217e8]: Local hazards and alerts for Algeria
+        - navigation "Live map" [ref=f217e9]:
+          - link "Live map" [ref=f217e10] [cursor=pointer]:
+            - /url: /
+          - link "Forecast" [ref=f217e11] [cursor=pointer]:
+            - /url: /forecast
+          - link "History" [ref=f217e12] [cursor=pointer]:
+            - /url: /history
+          - link "Sources" [ref=f217e13] [cursor=pointer]:
+            - /url: /status
+          - link "About" [ref=f217e14] [cursor=pointer]:
+            - /url: /about
+          - link "Contribute" [ref=f217e15] [cursor=pointer]:
+            - /url: /contribute
+        - generic [ref=f217e16]:
+          - 'button "Language: English" [ref=f217e17]': EN
+          - button "Area alerts" [ref=f217e18]
+          - 'button "Theme: dark — switch to follow your device" [ref=f217e22]'
+          - link "Sign in" [ref=f217e60] [cursor=pointer]:
+            - /url: /auth?returnTo=%2Fzones
+    - main [ref=f217e29]:
+      - generic [ref=f217e30]:
+        - heading "Hazard forecast" [level=1] [ref=f217e31]
+        - combobox "Commune" [expanded] [ref=f217e61] [cursor=pointer]:
+          - generic [ref=f217e62]: Choose a commune
+        - generic [ref=f217e35]:
+          - heading "Choose a commune" [level=2] [ref=f217e36]
+          - generic [ref=f217e63]:
+            - paragraph [ref=f217e64]: Choose a commune to see its next six days
+            - paragraph [ref=f217e65]: Pick any commune in Algeria. When you are signed in, the page opens on your first zone.
+        - region [ref=f217e42]:
+          - heading "Where it is worst across Algeria" [level=2] [ref=f217e43]
+          - paragraph [ref=f217e44]: "Today and tomorrow: every ONM warning, and fire danger from High upward."
+          - list [ref=f217e66]:
+            - listitem [ref=f217e67]:
+              - button "Oran Fire danger Extreme" [ref=f217e68]:
+                - generic [aria-hidden] [ref=f217e69]: "5"
+                - generic [ref=f217e70]: Oran
+                - generic [ref=f217e71]: Fire danger Extreme
+            - listitem [ref=f217e73]:
+              - button "Tizi Ouzou Fire danger Very high" [ref=f217e74]:
+                - generic [aria-hidden] [ref=f217e75]: "4"
+                - generic [ref=f217e76]: Tizi Ouzou
+                - generic [ref=f217e77]: Fire danger Very high
+            - listitem [ref=f217e79]:
+              - 'button "Ouargla Moderate: Rain Fire danger High" [ref=f217e80]':
+                - generic [aria-hidden] [ref=f217e81]: "3"
+                - generic [ref=f217e82]: Ouargla
+                - generic [ref=f217e83]:
+                  - generic [ref=f217e84]: "Moderate: Rain"
+                  - generic [ref=f217e85]: Fire danger High
+            - listitem [ref=f217e86]:
+              - 'button "Blida Severe: Storms" [ref=f217e87]':
+                - generic [aria-hidden] [ref=f217e88]: "3"
+                - generic [ref=f217e89]: Blida
+                - generic [ref=f217e90]: "Severe: Storms"
+    - contentinfo [ref=f217e50]:
+      - generic [ref=f217e51]:
+        - generic [ref=f217e52]: Nadhir
+        - link "About" [ref=f217e53] [cursor=pointer]:
+          - /url: /about
+        - link "API" [ref=f217e54] [cursor=pointer]:
+          - /url: /developers
+        - link "Sources" [ref=f217e55] [cursor=pointer]:
+          - /url: /status
+        - link "Contribute" [ref=f217e56] [cursor=pointer]:
+          - /url: /contribute
+        - link "Terms of use" [ref=f217e57] [cursor=pointer]:
+          - /url: /terms
+        - link "Privacy" [ref=f217e58] [cursor=pointer]:
+          - /url: /privacy
+        - generic [ref=f217e59]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - dialog [ref=f217e93]:
+    - generic [ref=f217e94]:
+      - combobox [expanded] [active] [ref=f217e100]
+      - listbox "Suggestions"

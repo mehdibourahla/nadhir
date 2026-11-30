@@ -1,0 +1,419 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e5]:
+    - navigation [ref=f1e7]:
+      - link [ref=f1e9] [cursor=pointer]:
+        - /url: https://mobbin.com/
+      - generic [ref=f1e14]:
+        - link "Pricing" [ref=f1e16] [cursor=pointer]:
+          - /url: /pricing
+        - link "MCP" [ref=f1e18] [cursor=pointer]:
+          - /url: /mcp
+        - link "Log in" [ref=f1e20] [cursor=pointer]:
+          - /url: /login
+  - generic [ref=f1e21]:
+    - generic [ref=f1e23]:
+      - generic [ref=f1e25]:
+        - generic [ref=f1e38]:
+          - heading "Discover real-world design inspiration." [level=1] [ref=f1e40]
+          - paragraph [ref=f1e43]: Featuring over 1,000 iOS & Web apps, and 200 sites — New content weekly.
+        - generic [ref=f1e45]:
+          - link "Join for free" [ref=f1e48] [cursor=pointer]:
+            - /url: /signup
+          - link "See our plans" [ref=f1e52] [cursor=pointer]:
+            - /url: /pricing
+      - paragraph [ref=f1e61]: Trusted by design teams at
+    - generic [ref=f1e92]:
+      - heading "A growing library of" [level=2] [ref=f1e95]
+      - paragraph [ref=f1e98]: 1,428 apps
+      - paragraph [ref=f1e101]: 621,500+ screens
+      - paragraph [ref=f1e104]: 323,900 flows
+    - generic [ref=f1e110]:
+      - generic [ref=f1e112]:
+        - heading "Find design patterns in seconds." [level=2] [ref=f1e115]
+        - generic [ref=f1e118]:
+          - generic [ref=f1e119] [cursor=pointer]: Screens
+          - generic [ref=f1e120] [cursor=pointer]: UI Elements
+          - generic [ref=f1e121] [cursor=pointer]: Flows
+          - generic [ref=f1e122] [cursor=pointer]: Text in Screenshots
+      - generic [ref=f1e124]:
+        - list [ref=f1e127]:
+          - listitem [ref=f1e128]:
+            - paragraph [ref=f1e132]: Collections
+          - listitem [ref=f1e135]:
+            - paragraph [ref=f1e139]: Checkout
+          - listitem [ref=f1e142]:
+            - paragraph [ref=f1e146]: Settings
+          - listitem [ref=f1e149]:
+            - paragraph [ref=f1e153]: Login
+          - listitem [ref=f1e156]:
+            - paragraph [ref=f1e160]: Subscription & Paywall
+          - listitem [ref=f1e163]:
+            - paragraph [ref=f1e167]: Home
+          - listitem [ref=f1e170]:
+            - paragraph [ref=f1e174]: Account Setup
+          - listitem [ref=f1e177]:
+            - paragraph [ref=f1e181]: Welcome
+          - listitem [ref=f1e184]:
+            - paragraph [ref=f1e188]: Wallet
+          - listitem [ref=f1e191]:
+            - paragraph [ref=f1e195]: Profile
+        - generic [ref=f1e198]:
+          - generic:
+            - list:
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Slider
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Carousel
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Sidebar
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Bottom Sheet
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Icon
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Toast
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Progress Indicator
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Dialog
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Tab
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Button
+        - generic [ref=f1e199]:
+          - generic:
+            - list:
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Adding & Creating
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Adding to Cart
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Listening to Audio
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Searching
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Browsing Home
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Starting & Completing
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Browsing Tutorial
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Chatting
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Subscribing
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Onboarding
+        - generic [ref=f1e200]:
+          - generic:
+            - list:
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Follow
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Recommend
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Explore
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Refund
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Payment
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Cashback
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Category
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Pro
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Show All
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic:
+                      - paragraph: Pay Later
+    - generic [ref=f1e202]:
+      - generic [ref=f1e206]:
+        - heading "Explore entire user" [level=2] [ref=f1e207]
+        - heading "journeys with flows." [level=2] [ref=f1e208]
+      - generic [ref=f1e210]:
+        - generic [ref=f1e216]:
+          - heading "Video" [level=3] [ref=f1e218]
+          - paragraph [ref=f1e220]: Experience flows in their natural form complete with micro-interactions, animations and more.
+        - generic [ref=f1e226]:
+          - heading "Prototype" [level=3] [ref=f1e228]
+          - paragraph [ref=f1e230]: Go through screen by screen using the interactive hotspots at your own preferred pace.
+    - generic [ref=f1e232]:
+      - heading "From inspiration to creation." [level=2] [ref=f1e237]
+      - generic [ref=f1e239]:
+        - generic [ref=f1e244]:
+          - heading "Copy to Figma" [level=3] [ref=f1e246]
+          - paragraph [ref=f1e248]:
+            - text: Download designs you like or copy it straight into Figma with our new
+            - link "Figma plugin" [ref=f1e249] [cursor=pointer]:
+              - /url: https://www.figma.com/community/plugin/1332649462188834894/mobbin
+            - text: .
+        - generic [ref=f1e254]:
+          - heading "Save to collections" [level=3] [ref=f1e256]
+          - paragraph [ref=f1e258]: Collect your favorite designs and upload your own screenshots into one place.
+        - generic [ref=f1e263]:
+          - heading "Leave comments" [level=3] [ref=f1e265]
+          - paragraph [ref=f1e267]: Take notes upon saving so you'll never forget the context in the future.
+    - generic [ref=f1e269]:
+      - heading "What our users are saying." [level=2] [ref=f1e274]
+      - generic [ref=f1e278]:
+        - generic [ref=f1e279]:
+          - generic [ref=f1e282]:
+            - generic [ref=f1e289]:
+              - paragraph [ref=f1e291]: Sebastian Speier
+              - paragraph [ref=f1e293]: Shop
+            - paragraph [ref=f1e295]: Mobbin is a great resource and it always comes in handy to see what the best practices or standards are for mobile patterns in our current landscape.
+          - generic [ref=f1e298]:
+            - paragraph [ref=f1e305]: Oykun Yilmaz
+            - paragraph [ref=f1e307]: Designing feasible solutions based on real-world products is crucial for our design careers. Mobbin provides the best resources for this approach. I use it daily!
+          - generic [ref=f1e310]:
+            - generic [ref=f1e317]:
+              - paragraph [ref=f1e319]: Josiah Gulden
+              - paragraph [ref=f1e321]: Compound Labs
+            - paragraph [ref=f1e323]: Mobbin is one of the best ways to stay on top of the latest patterns, modalities, and visual trends in mobile product design... it’s an essential resources for my team.
+        - generic [ref=f1e324]:
+          - generic [ref=f1e327]:
+            - generic [ref=f1e334]:
+              - paragraph [ref=f1e336]: Haerin Song
+              - paragraph [ref=f1e338]: Visa
+            - paragraph [ref=f1e340]: By using the Mobbin app, I save both my research time and space in my photo galleries filled with random screenshots. I love how easy it is to search for different patterns and copy and paste flows into Figma. It is a wonderful design tool you cannot live without!
+          - generic [ref=f1e343]:
+            - generic [ref=f1e350]:
+              - paragraph [ref=f1e352]: Taha Hossain
+              - paragraph [ref=f1e354]: Daybreak
+            - paragraph [ref=f1e356]: We can’t imagine a product design process without Mobbin. The quality, clarity and precision it provides make it just as valuable as it is intuitive
+          - generic [ref=f1e359]:
+            - generic [ref=f1e366]:
+              - paragraph [ref=f1e368]: John Bai
+              - paragraph [ref=f1e370]: Plaid
+            - paragraph [ref=f1e372]: All my homies love Mobbin. I mean that. I finally deleted that folder of 1,866 unorganized screenshots and haven’t looked back since. Shout out to Jiho and the team for doing God’s work.
+        - generic [ref=f1e373]:
+          - generic [ref=f1e376]:
+            - generic [ref=f1e383]:
+              - paragraph [ref=f1e385]: Marco Cornacchia
+              - paragraph [ref=f1e387]: Figma
+            - paragraph [ref=f1e389]: Mobbin is one of my favorite resources for product design and ui inspo. I love having access to a ton of "real world examples" to see how different apps and companies handle specific UI patterns and flows
+          - generic [ref=f1e392]:
+            - generic [ref=f1e399]:
+              - paragraph [ref=f1e401]: Meng To
+              - paragraph [ref=f1e403]: DesignCode
+            - paragraph [ref=f1e405]: Mobbin is a game-changer for designers looking to step up their understanding of UX and UI design patterns. It’s so massive, meticulously organized, has deep user flows and even a figma plugin! It’s indispensable in the modern designer’s toolbox.
+          - generic [ref=f1e408]:
+            - generic [ref=f1e415]:
+              - paragraph [ref=f1e417]: Axel Lindmarker
+              - paragraph [ref=f1e419]: Light
+            - paragraph [ref=f1e421]: Mobbin is one of my main tools for finding flows to gain UX and UI insights from. Going there saves me a lot of time from having to do it myself.
+        - generic [ref=f1e422]:
+          - generic [ref=f1e425]:
+            - generic [ref=f1e432]:
+              - paragraph [ref=f1e434]: Daryl Ginn
+              - paragraph [ref=f1e436]: Endless
+            - paragraph [ref=f1e438]: Mobbin has quickly become our favourite inspiration resource for designing mobile apps at endless.design, their advanced filtering is unmatched in the inspiration space.
+          - generic [ref=f1e441]:
+            - generic [ref=f1e448]:
+              - paragraph [ref=f1e450]: Bobby Giangeruso
+              - paragraph [ref=f1e452]: Heart Hands, Inc
+            - paragraph [ref=f1e454]: Mobbin is one of those tabs I never close. It’s the largest up-to-date library of app screens.
+          - generic [ref=f1e457]:
+            - paragraph [ref=f1e464]: Rachel How
+            - paragraph [ref=f1e466]: Mobbin is my go-to reference for app & web design. Apart from saving countless hours, it gives me insights on the design patterns, copywriting, and user flows of world-class products. A must-have for creative inspiration and efficiency!
+    - generic [ref=f1e470]:
+      - generic [ref=f1e472]:
+        - generic [ref=f1e473]:
+          - heading "Never run out of inspiration again." [level=2] [ref=f1e475]
+          - paragraph [ref=f1e477]: Use Mobbin for free as long as you like or get full access with any of our paid plans.
+        - generic [ref=f1e478]:
+          - link "Join for free" [ref=f1e480] [cursor=pointer]:
+            - /url: /signup
+          - link "See our plans" [ref=f1e483] [cursor=pointer]:
+            - /url: /pricing
+      - generic [ref=f1e488]:
+        - list [ref=f1e490]:
+          - listitem [ref=f1e491]:
+            - paragraph [ref=f1e496]: Coinbase
+          - listitem [ref=f1e497]:
+            - paragraph [ref=f1e502]: Wise
+          - listitem [ref=f1e503]:
+            - paragraph [ref=f1e508]: Headspace
+          - listitem [ref=f1e509]:
+            - paragraph [ref=f1e514]: Airbnb
+          - listitem [ref=f1e515]:
+            - paragraph [ref=f1e520]: Uber
+          - listitem [ref=f1e521]:
+            - paragraph [ref=f1e526]: Nike
+          - listitem [ref=f1e527]:
+            - paragraph [ref=f1e532]: Pinterest
+        - list [ref=f1e534]:
+          - listitem [ref=f1e535]:
+            - paragraph [ref=f1e540]: ChatGPT
+          - listitem [ref=f1e541]:
+            - paragraph [ref=f1e546]: Shopify
+          - listitem [ref=f1e547]:
+            - paragraph [ref=f1e552]: Loom
+          - listitem [ref=f1e553]:
+            - paragraph [ref=f1e558]: Creme
+          - listitem [ref=f1e559]:
+            - paragraph [ref=f1e564]: Mailchimp
+          - listitem [ref=f1e565]:
+            - paragraph [ref=f1e570]: Twitch
+        - list [ref=f1e572]:
+          - listitem [ref=f1e573]:
+            - paragraph [ref=f1e578]: Spotify
+          - listitem [ref=f1e579]:
+            - paragraph [ref=f1e584]: Apple TV
+          - listitem [ref=f1e585]:
+            - paragraph [ref=f1e590]: Shop
+          - listitem [ref=f1e591]:
+            - paragraph [ref=f1e596]: Cosmos
+          - listitem [ref=f1e597]:
+            - paragraph [ref=f1e602]: Retro
+          - listitem [ref=f1e603]:
+            - paragraph [ref=f1e608]: Notion
+          - listitem [ref=f1e609]:
+            - paragraph [ref=f1e614]: Dropbox
+  - contentinfo [ref=f1e617]:
+    - generic [ref=f1e618]:
+      - paragraph [ref=f1e622]: Design better digital experiences with Mobbin.
+      - generic [ref=f1e623]:
+        - generic [ref=f1e624]:
+          - link "Explore" [ref=f1e626] [cursor=pointer]:
+            - /url: /explore
+          - paragraph [ref=f1e628]:
+            - link "Glossary" [ref=f1e629] [cursor=pointer]:
+              - /url: ./glossary
+          - link "Awards" [ref=f1e631] [cursor=pointer]:
+            - /url: /awards
+          - link "Pricing" [ref=f1e633] [cursor=pointer]:
+            - /url: /pricing
+          - paragraph [ref=f1e635]:
+            - link "Changelog" [ref=f1e636] [cursor=pointer]:
+              - /url: ./changelog
+          - paragraph [ref=f1e638]:
+            - link "Blog" [ref=f1e639] [cursor=pointer]:
+              - /url: ./blog
+          - paragraph [ref=f1e641]:
+            - link "Colors" [ref=f1e642] [cursor=pointer]:
+              - /url: ./colors
+          - paragraph [ref=f1e644]:
+            - link "MCP" [ref=f1e645] [cursor=pointer]:
+              - /url: ./mcp
+          - paragraph [ref=f1e647]:
+            - link "Finance+" [ref=f1e648] [cursor=pointer]:
+              - /url: ./finance
+        - generic [ref=f1e649]:
+          - paragraph [ref=f1e651]:
+            - link "Contact" [ref=f1e652] [cursor=pointer]:
+              - /url: mailto:support@mobbin.com
+          - paragraph [ref=f1e654]:
+            - link "Help center" [ref=f1e655] [cursor=pointer]:
+              - /url: https://help.mobbin.com/
+          - paragraph [ref=f1e657]:
+            - link "Careers" [ref=f1e658] [cursor=pointer]:
+              - /url: https://careers.mobbin.com/
+          - paragraph [ref=f1e660]:
+            - link "Merch" [ref=f1e661] [cursor=pointer]:
+              - /url: https://merch.mobbin.com/
+          - paragraph [ref=f1e663]:
+            - link "X (Twitter)" [ref=f1e664] [cursor=pointer]:
+              - /url: https://x.com/mobbin
+          - paragraph [ref=f1e666]:
+            - link "LinkedIn" [ref=f1e667] [cursor=pointer]:
+              - /url: https://linkedin.com/company/mobbin
+    - generic [ref=f1e668]:
+      - generic [ref=f1e669]: © Mobbin 2018-2026
+      - generic [ref=f1e672]:
+        - paragraph [ref=f1e675]:
+          - link "Privacy policy" [ref=f1e676] [cursor=pointer]:
+            - /url: ./privacy
+        - paragraph [ref=f1e679]:
+          - link "Terms" [ref=f1e680] [cursor=pointer]:
+            - /url: ./terms

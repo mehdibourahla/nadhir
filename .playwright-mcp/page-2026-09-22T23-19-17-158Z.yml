@@ -1,0 +1,49 @@
+- generic [ref=f21e2]:
+  - banner [ref=f21e3]:
+    - generic [ref=f21e4]:
+      - link "نذير" [ref=f21e5] [cursor=pointer]:
+        - /url: /
+      - navigation "الخريطة المباشرة" [ref=f21e8]:
+        - link "الخريطة المباشرة" [ref=f21e9] [cursor=pointer]:
+          - /url: /
+        - link "التوقعات" [ref=f21e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "الأرشيف" [ref=f21e11] [cursor=pointer]:
+          - /url: /history
+        - link "المصادر" [ref=f21e12] [cursor=pointer]:
+          - /url: /status
+        - link "حول" [ref=f21e13] [cursor=pointer]:
+          - /url: /about
+        - link "المساهمة" [ref=f21e14] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f21e15]:
+        - 'button "اللغة: العربية" [ref=f21e16]': AR
+        - button "تنبيهات منطقتك" [ref=f21e17]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=f21e21]'
+        - status [ref=f21e24]:
+          - generic [ref=f21e27]: جارٍ التحميل
+  - main [ref=f21e28]:
+    - generic [ref=f21e29]:
+      - link "العودة إلى الخريطة" [ref=f21e30] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f21e33]:
+        - heading "مرحبًا بعودتك" [level=1] [ref=f21e38]
+        - paragraph [ref=f21e39]: سجّل الدخول لإدارة مناطقك وتنبيهاتك وحسابك.
+        - status [ref=f21e40]: جارٍ التحقّق من جلستك…
+      - paragraph [ref=f21e43]: الخريطة والتوقعات ودليل النجاة من الحرائق متاحة دون حساب.
+  - contentinfo [ref=f21e44]:
+    - generic [ref=f21e45]:
+      - generic [ref=f21e46]: نذير
+      - link "حول" [ref=f21e47] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=f21e48] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=f21e49] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=f21e50] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=f21e51] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=f21e52] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f21e53]: "المصادر: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

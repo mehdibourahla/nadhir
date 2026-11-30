@@ -1,0 +1,51 @@
+- generic [ref=f215e2]:
+  - banner [ref=f215e3]:
+    - generic [ref=f215e4]:
+      - link "نذير" [ref=f215e5] [cursor=pointer]:
+        - /url: /
+      - navigation "الخريطة المباشرة" [ref=f215e8]:
+        - link "الخريطة المباشرة" [ref=f215e9] [cursor=pointer]:
+          - /url: /
+        - link "التوقعات" [ref=f215e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "الأرشيف" [ref=f215e11] [cursor=pointer]:
+          - /url: /history
+        - link "المصادر" [ref=f215e12] [cursor=pointer]:
+          - /url: /status
+        - link "حول" [ref=f215e13] [cursor=pointer]:
+          - /url: /about
+        - link "المساهمة" [ref=f215e14] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f215e15]:
+        - 'button "اللغة: العربية" [ref=f215e16]': AR
+        - button "تنبيهات منطقتك" [ref=f215e17]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=f215e21]'
+        - status [ref=f215e24]:
+          - generic [ref=f215e27]: جارٍ التحميل
+  - main [ref=f215e28]:
+    - generic [ref=f215e29]:
+      - heading "توقعات المخاطر" [level=1] [ref=f215e30]
+      - status [ref=f215e32]
+      - generic [ref=f215e34]:
+        - heading "اختر بلدية" [level=2] [ref=f215e35]
+        - status [ref=f215e36]
+      - region [ref=f215e41]:
+        - heading "أين الوضع أسوأ في الجزائر" [level=2] [ref=f215e42]
+        - paragraph [ref=f215e43]: "اليوم وغدًا: كل تنبيهات الأرصاد الجوية، وخطر الحرائق من مستوى مرتفع فما فوق."
+        - status [ref=f215e44]
+  - contentinfo [ref=f215e49]:
+    - generic [ref=f215e50]:
+      - generic [ref=f215e51]: نذير
+      - link "حول" [ref=f215e52] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=f215e53] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=f215e54] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=f215e55] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=f215e56] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=f215e57] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f215e58]: "المصادر: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

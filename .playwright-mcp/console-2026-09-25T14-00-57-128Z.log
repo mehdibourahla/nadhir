@@ -1,0 +1,312 @@
+[     504ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:14335
+[     735ms] [ERROR] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <SafeFragment>
+      <SafeFragment fallback={null}>
+        <SafeFragment getResetKey={function getResetKey} errorComponent={undefined} onCatch={function onCatch}>
+          <SafeFragment fallback={function fallback}>
+            <MatchInnerImpl match={{id:"//",ssr:true, ...}}>
+              <Lazy>
+                <LiveMapPage>
+                  <div ref={{current:null}} className="civil-map-...">
+                    <section>
+                    <div>
+                    <button>
+                    <MapWorkspacePanel expanded={false} onExpandedChange={function bound dispatchSetState}>
+                      <section aria-label="List" className="map-worksp...">
+                        <button>
+                        <div>
+                        <div className="hidden min...">
+                          <div className="shrink-0 b...">
+                            <div className="relative f...">
+                              <Search>
+                              <input
+                                ref={{current:null}}
+                                type="search"
+                                value=""
+                                onChange={function onChange}
+                                onFocus={function onFocus}
+                                aria-label="Search a commune or wilaya"
+                                aria-expanded={false}
+                                aria-controls="map-place-results"
+                                placeholder="Search a commune or wilaya"
+                                className="h-11 min-w-0 flex-1 rounded-xl border bg-muted/40 pe-3 ps-10 text-sm focus:..."
+-                               style={{}}
+                              >
+                            ...
+                          ...
+                        ...
+                    ...
+ @ http://localhost:5199/@vite/client:532
+[    2421ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    3437ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    5487ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   10497ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   20517ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   30550ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   35754ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[   35923ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:181) @ http://localhost:5199/@vite/client:532
+[   35924ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:181) @ http://localhost:5199/@vite/client:532
+[   35925ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) @ http://localhost:5199/@vite/client:532
+[   35925ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) @ http://localhost:5199/@vite/client:532
+[   35927ms] [ERROR] %o
+
+%s
+
+%s
+ ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) The above error occurred in the <LiveMapPage> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://localhost:5199/@vite/client:532
+[   35928ms] [WARNING] Warning: Error in route match: __root__/ @ http://localhost:5199/@vite/client:532
+[   40577ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   45560ms] ReferenceError: document is not defined
+    at http://localhost:5199/@vite/client:980:27
+    at Array.map (<anonymous>)
+    at handleMessage (http://localhost:5199/@vite/client:976:38)
+[   45737ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:181) @ http://localhost:5199/@vite/client:532
+[   45737ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:181) @ http://localhost:5199/@vite/client:532
+[   45744ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) @ http://localhost:5199/@vite/client:532
+[   45744ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) @ http://localhost:5199/@vite/client:532
+[   45745ms] [ERROR] %o
+
+%s
+
+%s
+ ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) The above error occurred in the <LiveMapPage> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://localhost:5199/@vite/client:532
+[   45745ms] [WARNING] Warning: Error in route match: __root__/ @ http://localhost:5199/@vite/client:532
+[   45751ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:181) @ http://localhost:5199/@vite/client:532
+[   45751ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:181) @ http://localhost:5199/@vite/client:532
+[   45757ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) @ http://localhost:5199/@vite/client:532
+[   45757ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) @ http://localhost:5199/@vite/client:532
+[   45757ms] [ERROR] %o
+
+%s
+
+%s
+ ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) The above error occurred in the <LiveMapPage> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://localhost:5199/@vite/client:532
+[   45757ms] [WARNING] Warning: Error in route match: __root__/ @ http://localhost:5199/@vite/client:532
+[   45763ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:181) @ http://localhost:5199/@vite/client:532
+[   45763ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:181) @ http://localhost:5199/@vite/client:532
+[   45768ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) @ http://localhost:5199/@vite/client:532
+[   45769ms] [ERROR] ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) @ http://localhost:5199/@vite/client:532
+[   45769ms] [ERROR] %o
+
+%s
+
+%s
+ ReferenceError: Megaphone is not defined
+    at LiveMapPage (http://localhost:5199/src/routes/index.tsx?t=1790344892881&tsr-split=component:586:43)
+    at Object.react_stack_bottom_frame (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:12866:12)
+    at renderWithHooks (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:4213:19)
+    at updateFunctionComponent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:5569:16)
+    at beginWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6140:20)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8429:92)
+    at workLoopSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8325:37)
+    at renderRootSync (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8309:6)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7994:27) The above error occurred in the <LiveMapPage> component. React will try to recreate this component tree from scratch using the error boundary you provided, CatchBoundary. @ http://localhost:5199/@vite/client:532
+[   45769ms] [WARNING] Warning: Error in route match: __root__/ @ http://localhost:5199/@vite/client:532
+[   50600ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   60626ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028

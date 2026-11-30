@@ -1,0 +1,39 @@
+- generic [ref=f16e2]:
+  - banner [ref=f16e3]:
+    - generic [ref=f16e4]:
+      - link "نذير" [ref=f16e5] [cursor=pointer]:
+        - /url: /
+      - navigation "الخريطة المباشرة" [ref=f16e8]:
+        - link "الخريطة المباشرة" [ref=f16e9] [cursor=pointer]:
+          - /url: /
+        - link "التوقعات" [ref=f16e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "الأرشيف" [ref=f16e11] [cursor=pointer]:
+          - /url: /history
+        - link "المصادر" [ref=f16e12] [cursor=pointer]:
+          - /url: /status
+        - link "حول" [ref=f16e13] [cursor=pointer]:
+          - /url: /about
+        - link "المساهمة" [ref=f16e14] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f16e15]:
+        - 'button "اللغة: العربية" [ref=f16e16]': AR
+        - button "تنبيهات منطقتك" [ref=f16e17]
+        - 'button "المظهر: حسب جهازك — بدّل إلى الفاتح" [ref=f16e21]'
+        - status [ref=f16e24]:
+          - generic [ref=f16e27]: جارٍ التحميل
+  - main [ref=f16e28]:
+    - generic [ref=f16e29]:
+      - region "المخاطر والتحذيرات من حولك" [ref=f16e30]:
+        - status "جارٍ التحميل" [ref=f16e31]
+      - generic "عوامل التصفية" [ref=f16e32]:
+        - button "استخدام موقعي" [disabled] [ref=f16e33]
+        - button "عوامل التصفية" [ref=f16e36]
+        - button "توقعات الطقس" [ref=f16e41]
+        - button "مساعدة" [ref=f16e47]
+      - region "القائمة" [ref=f16e50]:
+        - generic [ref=f16e51]:
+          - generic [ref=f16e52]:
+            - heading "في أنحاء الجزائر" [level=1] [ref=f16e53]
+            - paragraph [ref=f16e54]: لا توجد حالات جارية
+          - button "تلقي تنبيهات المنطقة" [ref=f16e55]

@@ -1,0 +1,58 @@
+[     672ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:14335
+[     859ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[     866ms] Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <Suspense fallback={null}>
+      <MatchImpl routeId="/history">
+        <MatchView router={{...}} match={{id:"/histo...", ...}}>
+          <SafeFragment>
+            <SafeFragment fallback={null}>
+              <SafeFragment getResetKey={function getResetKey} errorComponent={undefined} onCatch={function onCatch}>
+                <SafeFragment fallback={function fallback}>
+                  <MatchInnerImpl match={{id:"/histo...", ...}}>
+                    <Lazy>
+                      <HistoryPage>
+                        <div className="mx-auto ma...">
+                          <div>
+                          <div className="mt-4 flex ...">
+                            <label className="flex items...">
+                              <span className="text-muted-foreground">
++                               Hazard
+-                               history.filterHazard
+                              ...
+                            ...
+                          ...
+
+    at throwOnHydrationMismatch (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:2968:51)
+    at prepareToHydrateHostInstance (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:3021:18)
+    at completeWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:6332:46)
+    at runWithFiberInDEV (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:851:66)
+    at completeUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8492:15)
+    at performUnitOfWork (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8431:23)
+    at workLoopConcurrentByScheduler (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8425:55)
+    at renderRootConcurrent (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:8408:64)
+    at performWorkOnRoot (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:7957:145)
+    at performWorkOnRootViaSchedulerTask (http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:9059:4)
+[    1872ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    3879ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[    8890ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   18907ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   19619ms] [ERROR] WebSocket connection to 'ws://localhost:5199/?token=f0mfDxxnWGpf' failed:  @ http://localhost:5199/@vite/client:871
+[   19620ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5199/@vite/client:1002
+[   29348ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5199/node_modules/.vite/deps/react-dom_client.js?v=5fd11a3d:14335
+[   29458ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   30463ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   32467ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   37475ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028
+[   47488ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:55321/realtime/v1/websocket?apikey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0&vsn=2.0.0' failed: Error during WebSocket handshake: Unexpected response code: 503 @ http://localhost:5199/node_modules/.vite/deps/dist-SDUj4LBO.js?v=5fd11a3d:6028

@@ -1,0 +1,17 @@
+[    5824ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[    6068ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ http://localhost:3090/api/public/v1/weather?commune=0603:0
+[   46942ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3090/@vite/client:1002
+[   48724ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[   48874ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ http://localhost:3090/api/public/v1/weather?commune=0603:0
+[   57230ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3090/@vite/client:1002
+[   59727ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[   70270ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:3090/@vite/client:1002
+[   73438ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[   88045ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[  636089ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[  646215ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[  646312ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3090/api/public/v1/weather?commune=0603:0
+[  646798ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3090/api/public/v1/weather?commune=1701:0
+[  662046ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[  830643ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335
+[ 1164712ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3090/node_modules/.vite/deps/react-dom_client.js?v=c09499bf:14335

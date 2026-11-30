@@ -1,0 +1,63 @@
+- generic [ref=f254e2]:
+  - banner [ref=f254e3]:
+    - generic [ref=f254e4]:
+      - button "القائمة" [ref=f254e5]
+      - link "نذير" [ref=f254e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f254e10]:
+        - 'button "اللغة: العربية" [ref=f254e11]': AR
+        - button "تنبيهات منطقتك" [ref=f254e12]
+        - 'button "المظهر: داكن. اتبع جهازك" [ref=f254e16]'
+        - button "قائمة حساب local-admin" [ref=f254e19]:
+          - generic [aria-hidden] [ref=f254e20]: L
+  - main [ref=f254e21]:
+    - generic [ref=f254e22]:
+      - button "رجوع" [ref=f254e23]
+      - region [ref=f254e95]:
+        - heading "أين هو؟" [level=1] [ref=f254e96]
+        - paragraph [ref=f254e97]: حرّك الخريطة حتى يكون الدبوس فوق الخطر.
+        - generic [ref=f254e98]:
+          - application "أين هو؟" [ref=f254e100]:
+            - region "Map" [ref=f254e101]
+            - generic:
+              - generic [ref=f254e102]:
+                - button "Zoom in" [ref=f254e103] [cursor=pointer]
+                - button "Zoom out" [ref=f254e105] [cursor=pointer]
+              - group [ref=f254e107]:
+                - generic "Toggle attribution" [ref=f254e108] [cursor=pointer]
+                - generic [ref=f254e109]:
+                  - text: ©
+                  - link "CARTO" [ref=f254e110] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f254e111] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+          - button "جارٍ تحديد الموقع…" [disabled]
+        - paragraph [ref=f254e112]: تيزي وزو
+        - button "الدبوس فوق المكان" [ref=f254e115] [cursor=pointer]
+  - contentinfo [ref=f254e69]:
+    - generic [ref=f254e70]:
+      - generic [ref=f254e71]: نذير
+      - link "حول" [ref=f254e72] [cursor=pointer]:
+        - /url: /about
+      - link "الواجهة البرمجية" [ref=f254e73] [cursor=pointer]:
+        - /url: /developers
+      - link "المصادر" [ref=f254e74] [cursor=pointer]:
+        - /url: /status
+      - link "المساهمة" [ref=f254e75] [cursor=pointer]:
+        - /url: /contribute
+      - link "شروط الاستخدام" [ref=f254e76] [cursor=pointer]:
+        - /url: /terms
+      - link "الخصوصية" [ref=f254e77] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f254e78]: "المصادر: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "الخريطة المباشرة" [ref=f254e79]:
+    - link "الخريطة المباشرة" [ref=f254e80] [cursor=pointer]:
+      - /url: /
+    - link "التوقعات" [ref=f254e84] [cursor=pointer]:
+      - /url: /forecast
+    - link "تنبيهاتي" [ref=f254e87] [cursor=pointer]:
+      - /url: /alerts
+    - link "الإعدادات" [ref=f254e91] [cursor=pointer]:
+      - /url: /settings

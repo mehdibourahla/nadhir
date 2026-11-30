@@ -1,0 +1,68 @@
+- generic [ref=f243e2]:
+  - banner [ref=f243e3]:
+    - generic [ref=f243e4]:
+      - button "Menu" [ref=f243e5]
+      - link "Nadhir" [ref=f243e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f243e10]:
+        - 'button "Language: English" [ref=f243e11]': EN
+        - button "Area alerts" [ref=f243e12]
+        - 'button "Theme: light. Switch to dark" [ref=f243e16]'
+        - button "Account menu for local-admin" [ref=f243e23]:
+          - generic [aria-hidden] [ref=f243e24]: L
+  - main [ref=f243e25]:
+    - region [ref=f243e68]:
+      - heading "Your report is on the map" [level=1] [ref=f243e72]
+      - paragraph [ref=f243e73]: When someone nearby taps “I see it too”, your report is confirmed and alerts people who follow this area.
+      - paragraph [ref=f243e74]: You earn 10 points when someone confirms it.
+      - region [ref=f243e75]:
+        - generic [ref=f243e76]:
+          - heading "Observer" [level=2] [ref=f243e77]
+          - generic [ref=f243e78]: 0 points
+        - progressbar "Observer" [ref=f243e79]
+        - paragraph [ref=f243e80]: 30 points to Witness
+        - paragraph [ref=f243e81]: "Next badge: Three kinds of hazard, 1 of 3"
+        - list [ref=f243e82]:
+          - listitem [ref=f243e83]: First confirmed report
+          - listitem [ref=f243e87]: Five confirmations given
+          - listitem [ref=f243e91]: Three kinds of hazard
+          - listitem [ref=f243e95]: Alerted your neighbours
+        - list [ref=f243e99]:
+          - listitem [ref=f243e100]:
+            - generic [ref=f243e101]: "0"
+            - text: Reports confirmed
+          - listitem [ref=f243e102]:
+            - generic [ref=f243e103]: "0"
+            - text: Confirmations you gave
+          - listitem [ref=f243e104]:
+            - generic [ref=f243e105]: "0"
+            - text: People alerted
+        - paragraph [ref=f243e106]: "Points come only from what others confirm: 10 when your report is confirmed, 3 when you confirm a report that someone else confirms too."
+      - generic [ref=f243e107]:
+        - button "Done" [ref=f243e108] [cursor=pointer]
+        - button "Report something else" [ref=f243e109] [cursor=pointer]
+  - contentinfo [ref=f243e26]:
+    - generic [ref=f243e27]:
+      - generic [ref=f243e28]: Nadhir
+      - link "About" [ref=f243e29] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f243e30] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f243e31] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f243e32] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f243e33] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f243e34] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f243e35]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "Live map" [ref=f243e36]:
+    - link "Live map" [ref=f243e37] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f243e41] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f243e44] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f243e48] [cursor=pointer]:
+      - /url: /settings

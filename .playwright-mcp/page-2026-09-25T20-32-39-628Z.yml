@@ -1,0 +1,88 @@
+- generic [ref=f281e2]:
+  - banner [ref=f281e3]:
+    - generic [ref=f281e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f281e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f281e7]: Nadhir
+        - generic [ref=f281e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f281e9]:
+        - link "Live map" [ref=f281e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f281e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f281e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f281e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f281e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f281e15] [cursor=pointer]:
+          - /url: /contribute
+        - link "Admin" [ref=f281e16] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=f281e17]:
+        - 'button "Language: English" [ref=f281e18]': EN
+        - button "Area alerts" [ref=f281e19]
+        - 'button "Theme: light. Switch to dark" [ref=f281e23]'
+        - button "Account menu for local-admin" [ref=f281e30]:
+          - generic [aria-hidden] [ref=f281e31]: L
+          - generic [ref=f281e32]: local-admin
+  - main [ref=f281e35]:
+    - generic [ref=f281e36]:
+      - region "Hazards and warnings around you" [ref=f281e37]:
+        - region "Live map" [ref=f281e38]:
+          - generic [ref=f281e39]:
+            - region "Map" [ref=f281e40]
+            - generic:
+              - generic [ref=f281e41]:
+                - button "Zoom in" [ref=f281e42] [cursor=pointer]
+                - button "Zoom out" [ref=f281e44] [cursor=pointer]
+              - group [ref=f281e46]:
+                - generic "Toggle attribution" [ref=f281e47] [cursor=pointer]
+                - generic [ref=f281e48]:
+                  - text: ©
+                  - link "CARTO" [ref=f281e49] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f281e50] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f281e51]:
+        - button "Use my location" [ref=f281e52]
+        - button "Filters" [ref=f281e55]
+        - button "Weather forecast" [ref=f281e60]
+        - button "Help" [ref=f281e66]
+      - region "List" [ref=f281e69]:
+        - generic [ref=f281e70]:
+          - generic [ref=f281e71]:
+            - heading "Tizi Ouzou" [level=1] [ref=f281e1187]
+            - paragraph [ref=f281e73]: No current situation
+          - link "Report" [ref=f281e233] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=f281e237]
+          - button "Collapse list" [ref=f281e82]
+        - generic [ref=f281e86]:
+          - generic [ref=f281e241]:
+            - generic [ref=f281e242]:
+              - searchbox "Search a commune or wilaya" [ref=f281e243]
+              - button "Save this place" [ref=f281e1188]
+            - generic "Filters" [ref=f281e1191]:
+              - button "All" [pressed] [ref=f281e1192]
+              - button "Fire" [ref=f281e1196]
+              - button "Weather" [ref=f281e1199]
+              - button "Road" [ref=f281e1203]
+              - button "Earthquake" [ref=f281e1208]
+              - button "Other" [ref=f281e1211]
+          - generic [ref=f281e113]:
+            - paragraph [ref=f281e1214]: Citizen reports within 20 km of a commune centre are nearby reports, not verified administrative matches.
+            - generic [ref=f281e1216]:
+              - heading "Media, observations and citizen reports" [level=2] [ref=f281e1217]
+              - button "Satellite Fire · Draa Ben Khedda No new detections Draa Ben Khedda 41 hours ago" [ref=f281e1219]:
+                - generic [ref=f281e1224]:
+                  - generic [ref=f281e1225]: Satellite
+                  - generic [ref=f281e1226]: Fire · Draa Ben Khedda
+                  - generic [ref=f281e1227]: No new detections
+                - generic [ref=f281e1228]:
+                  - generic [ref=f281e1229]: Draa Ben Khedda
+                  - time [ref=f281e1230]: 41 hours ago
+          - button "Some sources are delayed or unavailable" [ref=f281e117]

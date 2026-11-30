@@ -1,0 +1,80 @@
+- generic [ref=f263e2]:
+  - banner [ref=f263e3]:
+    - generic [ref=f263e4]:
+      - button "Menu" [ref=f263e5]
+      - link "Nadhir" [ref=f263e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f263e10]:
+        - 'button "Language: English" [ref=f263e11]': EN
+        - button "Area alerts" [ref=f263e12]
+        - 'button "Theme: light. Switch to dark" [ref=f263e80]'
+        - button "Account menu for local-admin" [ref=f263e87]:
+          - generic [aria-hidden] [ref=f263e88]: L
+  - main [ref=f263e23]:
+    - generic [ref=f263e24]:
+      - region "Hazards and warnings around you" [ref=f263e25]:
+        - region "Live map" [ref=f263e89]:
+          - generic [ref=f263e90]:
+            - region "Map" [ref=f263e91]
+            - generic:
+              - generic [ref=f263e92]:
+                - button "Zoom in" [ref=f263e93] [cursor=pointer]
+                - button "Zoom out" [ref=f263e95] [cursor=pointer]
+              - group [ref=f263e97]:
+                - generic "Toggle attribution" [ref=f263e98] [cursor=pointer]
+                - generic [ref=f263e99]:
+                  - text: ©
+                  - link "CARTO" [ref=f263e100] [cursor=pointer]:
+                    - /url: https://carto.com/about-carto/
+                  - text: ", ©"
+                  - link "OpenStreetMap" [ref=f263e101] [cursor=pointer]:
+                    - /url: http://www.openstreetmap.org/about/
+                  - text: contributors
+      - generic "Filters" [ref=f263e27]:
+        - button "Use my location" [ref=f263e28]
+        - button "Filters" [ref=f263e31]
+        - button "Weather forecast" [ref=f263e36]
+        - button "Help" [ref=f263e42]
+      - button "Search a commune or wilaya" [ref=f263e45]
+      - region "List" [ref=f263e49]:
+        - button "Collapse list" [expanded] [ref=f263e102]
+        - generic [ref=f263e52]:
+          - button "Back" [active] [ref=f263e156]
+          - generic [ref=f263e53]:
+            - heading "Road · Tizi Ouzou" [level=1] [ref=f263e159]
+            - paragraph [ref=f263e55]: Around you
+        - generic [ref=f263e104]:
+          - generic [ref=f263e131]:
+            - paragraph [ref=f263e160]: Area boundary unavailable. The marker identifies the reported area centre.
+            - paragraph [ref=f263e161]: Area-level information. The marker shows the area centre, not the exact incident location.
+            - generic [ref=f263e162]:
+              - paragraph [ref=f263e163]: Official report
+              - heading "Tizi Ouzou" [level=2] [ref=f263e164]
+              - paragraph [ref=f263e165]: Wilaya Tizi Ouzou · الطريق الوطني رقم 12
+              - generic [ref=f263e166]:
+                - term [ref=f263e167]: Hazard
+                - definition [ref=f263e168]: Road blocked
+                - term [ref=f263e169]: Status
+                - definition [ref=f263e170]: Ongoing
+                - term [ref=f263e171]: As of
+                - definition [ref=f263e172]:
+                  - time [ref=f263e173]: 1 hour ago
+                - term [ref=f263e174]: Reports
+                - definition [ref=f263e175]: "1"
+                - term [ref=f263e176]: Source
+                - definition [ref=f263e177]: Protection Civile (DGPC) Telegram
+              - blockquote [ref=f263e178]: الطريق الوطني رقم 12 مقطوع بسبب ارتفاع منسوب مياه وادي سيباو
+              - link "View the original post" [ref=f263e179] [cursor=pointer]:
+                - /url: https://t.me/DGPCDZ/qa-flood
+              - paragraph [ref=f263e180]: "Relayed from Protection Civile, shown at the precision of the report: the shaded area is the commune, not the exact spot. Nadhir adds nothing to the wording."
+            - button "Share" [ref=f263e181]
+          - button "Some sources are delayed or unavailable" [ref=f263e152]
+  - navigation "Live map" [ref=f263e64]:
+    - link "Live map" [ref=f263e65] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f263e69] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f263e72] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f263e76] [cursor=pointer]:
+      - /url: /settings

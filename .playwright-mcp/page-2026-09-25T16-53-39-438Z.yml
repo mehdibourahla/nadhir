@@ -1,0 +1,40 @@
+- generic [ref=f262e2]:
+  - banner [ref=f262e3]:
+    - generic [ref=f262e4]:
+      - button "Menu" [ref=f262e5]
+      - link "Nadhir" [ref=f262e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f262e10]:
+        - 'button "Language: English" [ref=f262e11]': EN
+        - button "Area alerts" [ref=f262e12]
+        - 'button "Theme: follows your device. Switch to light" [ref=f262e16]'
+        - status [ref=f262e19]:
+          - generic [ref=f262e22]: Loading
+  - main [ref=f262e23]:
+    - generic [ref=f262e24]:
+      - region "Hazards and warnings around you" [ref=f262e25]:
+        - status "Loading" [ref=f262e26]
+      - generic "Filters" [ref=f262e27]:
+        - button "Use my location" [disabled] [ref=f262e28]
+        - button "Filters" [ref=f262e31]
+        - button "Weather forecast" [ref=f262e36]
+        - button "Help" [ref=f262e42]
+      - button "Search a commune or wilaya" [ref=f262e45]
+      - region "List" [ref=f262e49]:
+        - button "Expand list" [ref=f262e50]
+        - generic [ref=f262e52]:
+          - generic [ref=f262e53]:
+            - heading "Across Algeria" [level=1] [ref=f262e54]
+            - paragraph [ref=f262e55]: Loading
+          - link "Report" [ref=f262e56] [cursor=pointer]:
+            - /url: /report
+          - button "Receive area alerts" [ref=f262e60]
+  - navigation "Live map" [ref=f262e64]:
+    - link "Live map" [ref=f262e65] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f262e69] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f262e72] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f262e76] [cursor=pointer]:
+      - /url: /settings

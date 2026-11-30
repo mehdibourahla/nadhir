@@ -1,0 +1,41 @@
+- generic [ref=f35e2]:
+  - banner [ref=f35e3]:
+    - generic [ref=f35e4]:
+      - link "Nadhir" [ref=f35e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Live map" [ref=f35e8]:
+        - link "Live map" [ref=f35e9] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f35e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f35e11] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f35e12] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f35e13] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f35e14] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f35e15]:
+        - 'button "Language: English" [ref=f35e16]': EN
+        - button "Area alerts" [ref=f35e17]
+        - 'button "Theme: follows your device — switch to light" [ref=f35e21]'
+        - status [ref=f35e24]:
+          - generic [ref=f35e27]: Loading
+  - main [ref=f35e28]
+  - contentinfo [ref=f35e29]:
+    - generic [ref=f35e30]:
+      - generic [ref=f35e31]: Nadhir
+      - link "About" [ref=f35e32] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f35e33] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f35e34] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f35e35] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f35e36] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f35e37] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f35e38]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

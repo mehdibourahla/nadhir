@@ -1,0 +1,41 @@
+- generic [ref=f22e2]:
+  - banner [ref=f22e3]:
+    - generic [ref=f22e4]:
+      - link "Nadhir" [ref=f22e5] [cursor=pointer]:
+        - /url: /
+      - navigation "Carte en direct" [ref=f22e8]:
+        - link "Carte en direct" [ref=f22e9] [cursor=pointer]:
+          - /url: /
+        - link "Prévision" [ref=f22e10] [cursor=pointer]:
+          - /url: /forecast
+        - link "Historique" [ref=f22e11] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f22e12] [cursor=pointer]:
+          - /url: /status
+        - link "À propos" [ref=f22e13] [cursor=pointer]:
+          - /url: /about
+        - link "Contribuer" [ref=f22e14] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f22e15]:
+        - 'button "Langue: Français" [ref=f22e16]': FR
+        - button "Alertes de votre zone" [ref=f22e17]
+        - 'button "Thème : suit votre appareil — passer en clair" [ref=f22e21]'
+        - status [ref=f22e24]:
+          - generic [ref=f22e27]: Chargement
+  - main [ref=f22e28]
+  - contentinfo [ref=f22e29]:
+    - generic [ref=f22e30]:
+      - generic [ref=f22e31]: Nadhir
+      - link "À propos" [ref=f22e32] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f22e33] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f22e34] [cursor=pointer]:
+        - /url: /status
+      - link "Contribuer" [ref=f22e35] [cursor=pointer]:
+        - /url: /contribute
+      - link "Conditions d'utilisation" [ref=f22e36] [cursor=pointer]:
+        - /url: /terms
+      - link "Confidentialité" [ref=f22e37] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f22e38]: "Sources : NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

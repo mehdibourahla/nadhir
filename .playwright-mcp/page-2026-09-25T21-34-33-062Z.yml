@@ -1,0 +1,222 @@
+- generic [ref=f288e2]:
+  - banner [ref=f288e3]:
+    - generic [ref=f288e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f288e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f288e7]: Nadhir
+        - generic [ref=f288e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f288e9]:
+        - link "Live map" [ref=f288e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f288e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f288e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f288e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f288e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f288e15] [cursor=pointer]:
+          - /url: /contribute
+      - generic [ref=f288e16]:
+        - 'button "Language: English" [ref=f288e17]': EN
+        - button "Area alerts" [ref=f288e18]
+        - 'button "Theme: follows your device. Switch to light" [ref=f288e22]'
+        - status [ref=f288e25]:
+          - generic [ref=f288e28]: Loading
+  - main [ref=f288e29]:
+    - generic [ref=f288e30]:
+      - link "Back to Contribute" [ref=f288e31] [cursor=pointer]:
+        - /url: /contribute
+      - generic [ref=f288e34]:
+        - heading "Review the French translation" [level=1] [ref=f288e35]
+        - paragraph [ref=f288e36]: Every string in the app, beside its English source. Suggest a better wording, or confirm one reads correctly. No account needed, and your work is kept in this browser until you send it.
+      - generic [ref=f288e37]:
+        - generic [ref=f288e38]:
+          - generic [ref=f288e39]: 0 of 1204 strings reviewed
+          - generic [ref=f288e40]: 0%
+        - paragraph [ref=f288e42]: Your changes stay in this browser until you send them. You can close the tab and come back.
+      - generic [ref=f288e43]:
+        - textbox "Search the strings" [ref=f288e45]
+        - button "All" [pressed] [ref=f288e46]
+        - button "Not yet reviewed" [ref=f288e47]
+        - button "Changed" [ref=f288e48]
+        - button "Confirmed" [ref=f288e49]
+        - button "Sent by you" [ref=f288e50]
+      - generic [ref=f288e51]:
+        - button "translate.group_authKit authKit 0 / 58" [ref=f288e53]:
+          - generic [ref=f288e56]:
+            - generic [ref=f288e57]: translate.group_authKit
+            - generic [ref=f288e58]: authKit
+          - generic [ref=f288e59]: 0 / 58
+        - button "Shared words — buttons, loading, errors common 0 / 25" [ref=f288e61]:
+          - generic [ref=f288e64]:
+            - generic [ref=f288e65]: Shared words — buttons, loading, errors
+            - generic [ref=f288e66]: common
+          - generic [ref=f288e67]: 0 / 25
+        - button "translate.group_meta meta 0 / 2" [ref=f288e69]:
+          - generic [ref=f288e72]:
+            - generic [ref=f288e73]: translate.group_meta
+            - generic [ref=f288e74]: meta
+          - generic [ref=f288e75]: 0 / 2
+        - button "translate.group_notFound notFound 0 / 4" [ref=f288e77]:
+          - generic [ref=f288e80]:
+            - generic [ref=f288e81]: translate.group_notFound
+            - generic [ref=f288e82]: notFound
+          - generic [ref=f288e83]: 0 / 4
+        - button "translate.group_errorPage errorPage 0 / 2" [ref=f288e85]:
+          - generic [ref=f288e88]:
+            - generic [ref=f288e89]: translate.group_errorPage
+            - generic [ref=f288e90]: errorPage
+          - generic [ref=f288e91]: 0 / 2
+        - button "Survival Mode — shown to someone in danger survival 0 / 123" [ref=f288e93]:
+          - generic [ref=f288e96]:
+            - generic [ref=f288e97]: Survival Mode — shown to someone in danger
+            - generic [ref=f288e98]: survival
+          - generic [ref=f288e99]: 0 / 123
+        - button "Navigation and header nav 0 / 21" [ref=f288e101]:
+          - generic [ref=f288e104]:
+            - generic [ref=f288e105]: Navigation and header
+            - generic [ref=f288e106]: nav
+          - generic [ref=f288e107]: 0 / 21
+        - button "Emergency numbers emergency 0 / 4" [ref=f288e109]:
+          - generic [ref=f288e112]:
+            - generic [ref=f288e113]: Emergency numbers
+            - generic [ref=f288e114]: emergency
+          - generic [ref=f288e115]: 0 / 4
+        - button "translate.group_civilMap civilMap 0 / 111" [ref=f288e117]:
+          - generic [ref=f288e120]:
+            - generic [ref=f288e121]: translate.group_civilMap
+            - generic [ref=f288e122]: civilMap
+          - generic [ref=f288e123]: 0 / 111
+        - button "Live map map 0 / 31" [ref=f288e125]:
+          - generic [ref=f288e128]:
+            - generic [ref=f288e129]: Live map
+            - generic [ref=f288e130]: map
+          - generic [ref=f288e131]: 0 / 31
+        - button "translate.group_official official 0 / 20" [ref=f288e133]:
+          - generic [ref=f288e136]:
+            - generic [ref=f288e137]: translate.group_official
+            - generic [ref=f288e138]: official
+          - generic [ref=f288e139]: 0 / 20
+        - button "Fire detail page fire 0 / 41" [ref=f288e141]:
+          - generic [ref=f288e144]:
+            - generic [ref=f288e145]: Fire detail page
+            - generic [ref=f288e146]: fire
+          - generic [ref=f288e147]: 0 / 41
+        - button "translate.group_evidence evidence 0 / 5" [ref=f288e149]:
+          - generic [ref=f288e152]:
+            - generic [ref=f288e153]: translate.group_evidence
+            - generic [ref=f288e154]: evidence
+          - generic [ref=f288e155]: 0 / 5
+        - button "translate.group_stage stage 0 / 3" [ref=f288e157]:
+          - generic [ref=f288e160]:
+            - generic [ref=f288e161]: translate.group_stage
+            - generic [ref=f288e162]: stage
+          - generic [ref=f288e163]: 0 / 3
+        - button "Fire state labels state 0 / 5" [ref=f288e165]:
+          - generic [ref=f288e168]:
+            - generic [ref=f288e169]: Fire state labels
+            - generic [ref=f288e170]: state
+          - generic [ref=f288e171]: 0 / 5
+        - button "Explainer tooltips explain 0 / 15" [ref=f288e173]:
+          - generic [ref=f288e176]:
+            - generic [ref=f288e177]: Explainer tooltips
+            - generic [ref=f288e178]: explain
+          - generic [ref=f288e179]: 0 / 15
+        - button "Fire danger scale risk 0 / 26" [ref=f288e181]:
+          - generic [ref=f288e184]:
+            - generic [ref=f288e185]: Fire danger scale
+            - generic [ref=f288e186]: risk
+          - generic [ref=f288e187]: 0 / 26
+        - button "History and archive history 0 / 48" [ref=f288e189]:
+          - generic [ref=f288e192]:
+            - generic [ref=f288e193]: History and archive
+            - generic [ref=f288e194]: history
+          - generic [ref=f288e195]: 0 / 48
+        - button "Data sources and status status 0 / 39" [ref=f288e197]:
+          - generic [ref=f288e200]:
+            - generic [ref=f288e201]: Data sources and status
+            - generic [ref=f288e202]: status
+          - generic [ref=f288e203]: 0 / 39
+        - button "About page about 0 / 17" [ref=f288e205]:
+          - generic [ref=f288e208]:
+            - generic [ref=f288e209]: About page
+            - generic [ref=f288e210]: about
+          - generic [ref=f288e211]: 0 / 17
+        - button "Alerts feed alerts 0 / 27" [ref=f288e213]:
+          - generic [ref=f288e216]:
+            - generic [ref=f288e217]: Alerts feed
+            - generic [ref=f288e218]: alerts
+          - generic [ref=f288e219]: 0 / 27
+        - button "Account, zones and settings account 0 / 98" [ref=f288e221]:
+          - generic [ref=f288e224]:
+            - generic [ref=f288e225]: Account, zones and settings
+            - generic [ref=f288e226]: account
+          - generic [ref=f288e227]: 0 / 98
+        - button "translate.group_station station 0 / 10" [ref=f288e229]:
+          - generic [ref=f288e232]:
+            - generic [ref=f288e233]: translate.group_station
+            - generic [ref=f288e234]: station
+          - generic [ref=f288e235]: 0 / 10
+        - button "translate.group_quake quake 0 / 14" [ref=f288e237]:
+          - generic [ref=f288e240]:
+            - generic [ref=f288e241]: translate.group_quake
+            - generic [ref=f288e242]: quake
+          - generic [ref=f288e243]: 0 / 14
+        - button "Citizen fire reports reports 0 / 114" [ref=f288e245]:
+          - generic [ref=f288e248]:
+            - generic [ref=f288e249]: Citizen fire reports
+            - generic [ref=f288e250]: reports
+          - generic [ref=f288e251]: 0 / 114
+        - button "Contribute page contribute 0 / 119" [ref=f288e253]:
+          - generic [ref=f288e256]:
+            - generic [ref=f288e257]: Contribute page
+            - generic [ref=f288e258]: contribute
+          - generic [ref=f288e259]: 0 / 119
+        - button "translate.group_translate translate 0 / 58" [ref=f288e261]:
+          - generic [ref=f288e264]:
+            - generic [ref=f288e265]: translate.group_translate
+            - generic [ref=f288e266]: translate
+          - generic [ref=f288e267]: 0 / 58
+        - button "Webhooks webhooks 0 / 27" [ref=f288e269]:
+          - generic [ref=f288e272]:
+            - generic [ref=f288e273]: Webhooks
+            - generic [ref=f288e274]: webhooks
+          - generic [ref=f288e275]: 0 / 27
+        - button "Developer and API pages dev 0 / 14" [ref=f288e277]:
+          - generic [ref=f288e280]:
+            - generic [ref=f288e281]: Developer and API pages
+            - generic [ref=f288e282]: dev
+          - generic [ref=f288e283]: 0 / 14
+        - button "Terms and privacy legal 0 / 32" [ref=f288e285]:
+          - generic [ref=f288e288]:
+            - generic [ref=f288e289]: Terms and privacy
+            - generic [ref=f288e290]: legal
+          - generic [ref=f288e291]: 0 / 32
+        - button "translate.group_broadcastAdmin broadcastAdmin 0 / 55" [ref=f288e293]:
+          - generic [ref=f288e296]:
+            - generic [ref=f288e297]: translate.group_broadcastAdmin
+            - generic [ref=f288e298]: broadcastAdmin
+          - generic [ref=f288e299]: 0 / 55
+        - button "translate.group_push push 0 / 36" [ref=f288e301]:
+          - generic [ref=f288e304]:
+            - generic [ref=f288e305]: translate.group_push
+            - generic [ref=f288e306]: push
+          - generic [ref=f288e307]: 0 / 36
+  - contentinfo [ref=f288e308]:
+    - generic [ref=f288e309]:
+      - generic [ref=f288e310]: Nadhir
+      - link "About" [ref=f288e311] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f288e312] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f288e313] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f288e314] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f288e315] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f288e316] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f288e317]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

@@ -1,0 +1,352 @@
+- generic [ref=f287e2]:
+  - banner [ref=f287e3]:
+    - generic [ref=f287e4]:
+      - link "Nadhir Local hazards and alerts for Algeria" [ref=f287e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f287e7]: Nadhir
+        - generic [ref=f287e8]: Local hazards and alerts for Algeria
+      - navigation "Live map" [ref=f287e9]:
+        - link "Live map" [ref=f287e10] [cursor=pointer]:
+          - /url: /
+        - link "Forecast" [ref=f287e11] [cursor=pointer]:
+          - /url: /forecast
+        - link "History" [ref=f287e12] [cursor=pointer]:
+          - /url: /history
+        - link "Sources" [ref=f287e13] [cursor=pointer]:
+          - /url: /status
+        - link "About" [ref=f287e14] [cursor=pointer]:
+          - /url: /about
+        - link "Contribute" [ref=f287e15] [cursor=pointer]:
+          - /url: /contribute
+        - link "Admin" [ref=f287e40] [cursor=pointer]:
+          - /url: /admin
+      - generic [ref=f287e16]:
+        - 'button "Language: English" [ref=f287e17]': EN
+        - button "Area alerts" [ref=f287e18]
+        - 'button "Theme: light. Switch to dark" [ref=f287e41]'
+        - button "Account menu for local-admin" [ref=f287e48]:
+          - generic [aria-hidden] [ref=f287e49]: L
+          - generic [ref=f287e50]: local-admin
+  - main [ref=f287e29]:
+    - generic [ref=f287e53]:
+      - generic [ref=f287e54]:
+        - complementary [ref=f287e55]:
+          - navigation "Operations" [ref=f287e56]:
+            - list [ref=f287e58]:
+              - listitem [ref=f287e59]:
+                - link "Overview" [ref=f287e60] [cursor=pointer]:
+                  - /url: /admin
+            - generic [ref=f287e65]:
+              - paragraph [ref=f287e66]: Review
+              - list [ref=f287e67]:
+                - listitem [ref=f287e68]:
+                  - link "ITA publications 1" [ref=f287e69] [cursor=pointer]:
+                    - /url: /admin/ita
+                    - generic [ref=f287e73]: ITA publications
+                    - generic [ref=f287e74]: "1"
+                - listitem [ref=f287e75]:
+                  - link "Fires 21" [ref=f287e76] [cursor=pointer]:
+                    - /url: /admin/fires
+                    - generic [ref=f287e79]: Fires
+                    - generic [ref=f287e80]: "21"
+                - listitem [ref=f287e81]:
+                  - link "Citizen reports 2" [ref=f287e82] [cursor=pointer]:
+                    - /url: /admin/reports
+                    - generic [ref=f287e85]: Citizen reports
+                    - generic [ref=f287e86]: "2"
+                - listitem [ref=f287e87]:
+                  - link "Translations" [ref=f287e88] [cursor=pointer]:
+                    - /url: /admin/translations
+                - listitem [ref=f287e94]:
+                  - link "Ideas" [ref=f287e95] [cursor=pointer]:
+                    - /url: /admin/ideas
+            - generic [ref=f287e99]:
+              - paragraph [ref=f287e100]: Operations
+              - list [ref=f287e101]:
+                - listitem [ref=f287e102]:
+                  - link "Sources 4" [ref=f287e103] [cursor=pointer]:
+                    - /url: /admin/sources
+                    - generic [ref=f287e106]: Sources
+                    - generic [ref=f287e107]: "4"
+                - listitem [ref=f287e108]:
+                  - link "Broadcasts" [ref=f287e109] [cursor=pointer]:
+                    - /url: /admin/broadcasts
+                - listitem [ref=f287e114]:
+                  - link "Risk" [ref=f287e115] [cursor=pointer]:
+                    - /url: /admin/risk
+            - generic [ref=f287e120]:
+              - paragraph [ref=f287e121]: Reference
+              - list [ref=f287e122]:
+                - listitem [ref=f287e123]:
+                  - link "Incidents" [ref=f287e124] [cursor=pointer]:
+                    - /url: /admin/incidents
+                - listitem [ref=f287e131]:
+                  - link "Places" [ref=f287e132] [cursor=pointer]:
+                    - /url: /admin/places
+            - generic [ref=f287e137]:
+              - paragraph [ref=f287e138]: Administration
+              - list [ref=f287e139]:
+                - listitem [ref=f287e140]:
+                  - link "People" [ref=f287e141] [cursor=pointer]:
+                    - /url: /admin/people
+                - listitem [ref=f287e148]:
+                  - link "Tools" [ref=f287e149] [cursor=pointer]:
+                    - /url: /admin/tools
+                - listitem [ref=f287e153]:
+                  - link "Audit" [ref=f287e154] [cursor=pointer]:
+                    - /url: /admin/audit
+        - main [ref=f287e159]:
+          - generic [ref=f287e160]:
+            - generic [ref=f287e162]:
+              - heading "Fires awaiting resolution" [level=1] [ref=f287e163]
+              - paragraph [ref=f287e164]: Satellite fires nobody has closed out yet, strongest evidence first.
+            - generic [ref=f287e165]:
+              - checkbox "Only fires at 60 % confidence or more" [active] [ref=f287e166] [cursor=pointer]
+              - text: Only fires at 60 % confidence or more
+            - generic [ref=f287e167]:
+              - list [ref=f287e169]:
+                - listitem [ref=f287e170]:
+                  - button "Active DZR6LWS 36 hours ago Ferkane — Bir El Ater 92 %" [ref=f287e171]:
+                    - generic [ref=f287e172]:
+                      - generic [ref=f287e173]: Active
+                      - generic [ref=f287e175]: DZR6LWS
+                      - time [ref=f287e177]: 36 hours ago
+                    - generic [ref=f287e178]:
+                      - generic [ref=f287e179]: Ferkane — Bir El Ater
+                      - generic [ref=f287e180]: 92 %
+                - listitem [ref=f287e181]:
+                  - button "Probably contained DZWC2FJ 42 hours ago Draa Ben Khedda — Tizi Ouzou 89 %" [ref=f287e182]:
+                    - generic [ref=f287e183]:
+                      - generic [ref=f287e184]: Probably contained
+                      - generic [ref=f287e186]: DZWC2FJ
+                      - time [ref=f287e188]: 42 hours ago
+                    - generic [ref=f287e189]:
+                      - generic [ref=f287e190]: Draa Ben Khedda — Tizi Ouzou
+                      - generic [ref=f287e191]: 89 %
+                - listitem [ref=f287e192]:
+                  - button "Probably contained DZLEZLE 43 hours ago Larbaa — Blida 88 %" [ref=f287e193]:
+                    - generic [ref=f287e194]:
+                      - generic [ref=f287e195]: Probably contained
+                      - generic [ref=f287e197]: DZLEZLE
+                      - time [ref=f287e199]: 43 hours ago
+                    - generic [ref=f287e200]:
+                      - generic [ref=f287e201]: Larbaa — Blida
+                      - generic [ref=f287e202]: 88 %
+                - listitem [ref=f287e203]:
+                  - button "Active DZH9AGV 33 hours ago Tamlouka — Guelma 86 %" [ref=f287e204]:
+                    - generic [ref=f287e205]:
+                      - generic [ref=f287e206]: Active
+                      - generic [ref=f287e208]: DZH9AGV
+                      - time [ref=f287e210]: 33 hours ago
+                    - generic [ref=f287e211]:
+                      - generic [ref=f287e212]: Tamlouka — Guelma
+                      - generic [ref=f287e213]: 86 %
+                - listitem [ref=f287e214]:
+                  - button "Probably contained DZZ6PZ2 43 hours ago Baraki — Algiers 82 %" [ref=f287e215]:
+                    - generic [ref=f287e216]:
+                      - generic [ref=f287e217]: Probably contained
+                      - generic [ref=f287e219]: DZZ6PZ2
+                      - time [ref=f287e221]: 43 hours ago
+                    - generic [ref=f287e222]:
+                      - generic [ref=f287e223]: Baraki — Algiers
+                      - generic [ref=f287e224]: 82 %
+                - listitem [ref=f287e225]:
+                  - button "Probably contained DZB68Q5 44 hours ago Ahmer El Aïn — Tipaza 81 %" [ref=f287e226]:
+                    - generic [ref=f287e227]:
+                      - generic [ref=f287e228]: Probably contained
+                      - generic [ref=f287e230]: DZB68Q5
+                      - time [ref=f287e232]: 44 hours ago
+                    - generic [ref=f287e233]:
+                      - generic [ref=f287e234]: Ahmer El Aïn — Tipaza
+                      - generic [ref=f287e235]: 81 %
+                - listitem [ref=f287e236]:
+                  - button "Active DZAXZRX 33 hours ago Mecheria — Naâma 81 %" [ref=f287e237]:
+                    - generic [ref=f287e238]:
+                      - generic [ref=f287e239]: Active
+                      - generic [ref=f287e241]: DZAXZRX
+                      - time [ref=f287e243]: 33 hours ago
+                    - generic [ref=f287e244]:
+                      - generic [ref=f287e245]: Mecheria — Naâma
+                      - generic [ref=f287e246]: 81 %
+                - listitem [ref=f287e247]:
+                  - button "Probably contained DZKBV4X 2 days ago Sidi Damed — Ksar El Boukhari 78 %" [ref=f287e248]:
+                    - generic [ref=f287e249]:
+                      - generic [ref=f287e250]: Probably contained
+                      - generic [ref=f287e252]: DZKBV4X
+                      - time [ref=f287e254]: 2 days ago
+                    - generic [ref=f287e255]:
+                      - generic [ref=f287e256]: Sidi Damed — Ksar El Boukhari
+                      - generic [ref=f287e257]: 78 %
+                - listitem [ref=f287e258]:
+                  - button "Active DZ62ACB 31 hours ago 36.725, 9.368 77 %" [ref=f287e259]:
+                    - generic [ref=f287e260]:
+                      - generic [ref=f287e261]: Active
+                      - generic [ref=f287e263]: DZ62ACB
+                      - time [ref=f287e265]: 31 hours ago
+                    - generic [ref=f287e266]:
+                      - generic [ref=f287e267]: 36.725, 9.368
+                      - generic [ref=f287e268]: 77 %
+                - listitem [ref=f287e269]:
+                  - button "Probably contained DZBSB8E 38 hours ago Oued El Alleug — Blida 73 %" [ref=f287e270]:
+                    - generic [ref=f287e271]:
+                      - generic [ref=f287e272]: Probably contained
+                      - generic [ref=f287e274]: DZBSB8E
+                      - time [ref=f287e276]: 38 hours ago
+                    - generic [ref=f287e277]:
+                      - generic [ref=f287e278]: Oued El Alleug — Blida
+                      - generic [ref=f287e279]: 73 %
+                - listitem [ref=f287e280]:
+                  - button "Probably contained DZRQ49X 38 hours ago Bourkika — Tipaza 73 %" [ref=f287e281]:
+                    - generic [ref=f287e282]:
+                      - generic [ref=f287e283]: Probably contained
+                      - generic [ref=f287e285]: DZRQ49X
+                      - time [ref=f287e287]: 38 hours ago
+                    - generic [ref=f287e288]:
+                      - generic [ref=f287e289]: Bourkika — Tipaza
+                      - generic [ref=f287e290]: 73 %
+                - listitem [ref=f287e291]:
+                  - button "Active DZRDGY2 33 hours ago Khemissa — Souk Ahras 72 %" [ref=f287e292]:
+                    - generic [ref=f287e293]:
+                      - generic [ref=f287e294]: Active
+                      - generic [ref=f287e296]: DZRDGY2
+                      - time [ref=f287e298]: 33 hours ago
+                    - generic [ref=f287e299]:
+                      - generic [ref=f287e300]: Khemissa — Souk Ahras
+                      - generic [ref=f287e301]: 72 %
+                - listitem [ref=f287e302]:
+                  - button "Active DZ445Z6 31 hours ago Sidi Maarouf — Jijel 70 %" [ref=f287e303]:
+                    - generic [ref=f287e304]:
+                      - generic [ref=f287e305]: Active
+                      - generic [ref=f287e307]: DZ445Z6
+                      - time [ref=f287e309]: 31 hours ago
+                    - generic [ref=f287e310]:
+                      - generic [ref=f287e311]: Sidi Maarouf — Jijel
+                      - generic [ref=f287e312]: 70 %
+                - listitem [ref=f287e313]:
+                  - button "Active DZCQABD 33 hours ago Roknia — Guelma 67 %" [ref=f287e314]:
+                    - generic [ref=f287e315]:
+                      - generic [ref=f287e316]: Active
+                      - generic [ref=f287e318]: DZCQABD
+                      - time [ref=f287e320]: 33 hours ago
+                    - generic [ref=f287e321]:
+                      - generic [ref=f287e322]: Roknia — Guelma
+                      - generic [ref=f287e323]: 67 %
+                - listitem [ref=f287e324]:
+                  - button "Probably contained DZH55AP 44 hours ago 33.366, 8.548 67 %" [ref=f287e325]:
+                    - generic [ref=f287e326]:
+                      - generic [ref=f287e327]: Probably contained
+                      - generic [ref=f287e329]: DZH55AP
+                      - time [ref=f287e331]: 44 hours ago
+                    - generic [ref=f287e332]:
+                      - generic [ref=f287e333]: 33.366, 8.548
+                      - generic [ref=f287e334]: 67 %
+                - listitem [ref=f287e335]:
+                  - button "Probably contained DZ6QF83 43 hours ago Mostaganem — Mostaganem 64 %" [ref=f287e336]:
+                    - generic [ref=f287e337]:
+                      - generic [ref=f287e338]: Probably contained
+                      - generic [ref=f287e340]: DZ6QF83
+                      - time [ref=f287e342]: 43 hours ago
+                    - generic [ref=f287e343]:
+                      - generic [ref=f287e344]: Mostaganem — Mostaganem
+                      - generic [ref=f287e345]: 64 %
+                - listitem [ref=f287e346]:
+                  - button "Probably contained DZRGPJN 2 days ago Hassi Fedoul — Aïn Oussara 63 %" [ref=f287e347]:
+                    - generic [ref=f287e348]:
+                      - generic [ref=f287e349]: Probably contained
+                      - generic [ref=f287e351]: DZRGPJN
+                      - time [ref=f287e353]: 2 days ago
+                    - generic [ref=f287e354]:
+                      - generic [ref=f287e355]: Hassi Fedoul — Aïn Oussara
+                      - generic [ref=f287e356]: 63 %
+                - listitem [ref=f287e357]:
+                  - button "Active DZJ8JLN 32 hours ago Beni Slimane — Médéa 63 %" [ref=f287e358]:
+                    - generic [ref=f287e359]:
+                      - generic [ref=f287e360]: Active
+                      - generic [ref=f287e362]: DZJ8JLN
+                      - time [ref=f287e364]: 32 hours ago
+                    - generic [ref=f287e365]:
+                      - generic [ref=f287e366]: Beni Slimane — Médéa
+                      - generic [ref=f287e367]: 63 %
+                - listitem [ref=f287e368]:
+                  - button "Probably contained DZFZFQS 2 days ago Amira Arrès — Mila 62 %" [ref=f287e369]:
+                    - generic [ref=f287e370]:
+                      - generic [ref=f287e371]: Probably contained
+                      - generic [ref=f287e373]: DZFZFQS
+                      - time [ref=f287e375]: 2 days ago
+                    - generic [ref=f287e376]:
+                      - generic [ref=f287e377]: Amira Arrès — Mila
+                      - generic [ref=f287e378]: 62 %
+                - listitem [ref=f287e379]:
+                  - button "Unconfirmed DZFHG28 35 hours ago Setif — Setif 60 %" [ref=f287e380]:
+                    - generic [ref=f287e381]:
+                      - generic [ref=f287e382]: Unconfirmed
+                      - generic [ref=f287e384]: DZFHG28
+                      - time [ref=f287e386]: 35 hours ago
+                    - generic [ref=f287e387]:
+                      - generic [ref=f287e388]: Setif — Setif
+                      - generic [ref=f287e389]: 60 %
+                - listitem [ref=f287e390]:
+                  - button "Active DZ4Q2S4 33 hours ago El Khroub — Constantine 60 %" [ref=f287e391]:
+                    - generic [ref=f287e392]:
+                      - generic [ref=f287e393]: Active
+                      - generic [ref=f287e395]: DZ4Q2S4
+                      - time [ref=f287e397]: 33 hours ago
+                    - generic [ref=f287e398]:
+                      - generic [ref=f287e399]: El Khroub — Constantine
+                      - generic [ref=f287e400]: 60 %
+                - listitem [ref=f287e401]:
+                  - button "Active DZ53TA6 36 hours ago 36.514, 8.538 57 %" [ref=f287e402]:
+                    - generic [ref=f287e403]:
+                      - generic [ref=f287e404]: Active
+                      - generic [ref=f287e406]: DZ53TA6
+                      - time [ref=f287e408]: 36 hours ago
+                    - generic [ref=f287e409]:
+                      - generic [ref=f287e410]: 36.514, 8.538
+                      - generic [ref=f287e411]: 57 %
+                - listitem [ref=f287e412]:
+                  - button "Probably contained DZRCF98 2 days ago Serghine — Ksar Chellala 57 %" [ref=f287e413]:
+                    - generic [ref=f287e414]:
+                      - generic [ref=f287e415]: Probably contained
+                      - generic [ref=f287e417]: DZRCF98
+                      - time [ref=f287e419]: 2 days ago
+                    - generic [ref=f287e420]:
+                      - generic [ref=f287e421]: Serghine — Ksar Chellala
+                      - generic [ref=f287e422]: 57 %
+                - listitem [ref=f287e423]:
+                  - button "Unconfirmed DZ4EEGS 36 hours ago Aïn Babouche — Oum El Bouaghi 56 %" [ref=f287e424]:
+                    - generic [ref=f287e425]:
+                      - generic [ref=f287e426]: Unconfirmed
+                      - generic [ref=f287e428]: DZ4EEGS
+                      - time [ref=f287e430]: 36 hours ago
+                    - generic [ref=f287e431]:
+                      - generic [ref=f287e432]: Aïn Babouche — Oum El Bouaghi
+                      - generic [ref=f287e433]: 56 %
+                - listitem [ref=f287e434]:
+                  - button "Unconfirmed DZY8L9B 35 hours ago Serghine — Ksar Chellala 56 %" [ref=f287e435]:
+                    - generic [ref=f287e436]:
+                      - generic [ref=f287e437]: Unconfirmed
+                      - generic [ref=f287e439]: DZY8L9B
+                      - time [ref=f287e441]: 35 hours ago
+                    - generic [ref=f287e442]:
+                      - generic [ref=f287e443]: Serghine — Ksar Chellala
+                      - generic [ref=f287e444]: 56 %
+              - complementary "Fire" [ref=f287e445]:
+                - paragraph [ref=f287e446]: Select a fire to see its evidence and resolve it.
+            - button "Show more" [ref=f287e447] [cursor=pointer]
+      - region "Notifications alt+T"
+  - contentinfo [ref=f287e30]:
+    - generic [ref=f287e31]:
+      - generic [ref=f287e32]: Nadhir
+      - link "About" [ref=f287e33] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f287e34] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f287e35] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f287e36] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f287e37] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f287e38] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f287e39]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"

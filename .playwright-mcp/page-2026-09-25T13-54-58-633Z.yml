@@ -1,0 +1,58 @@
+- generic [ref=f241e2]:
+  - banner [ref=f241e3]:
+    - generic [ref=f241e4]:
+      - button "Menu" [ref=f241e5]
+      - link "Nadhir" [ref=f241e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f241e10]:
+        - 'button "Language: English" [ref=f241e11]': EN
+        - button "Area alerts" [ref=f241e12]
+        - 'button "Theme: light. Switch to dark" [ref=f241e50]'
+        - button "Account menu for local-admin" [ref=f241e57]:
+          - generic [aria-hidden] [ref=f241e58]: L
+  - main [ref=f241e23]:
+    - main [ref=f241e59]:
+      - button "Back" [ref=f241e60]
+      - region [ref=f241e63]:
+        - heading "What do you see?" [level=1] [ref=f241e64]
+        - list [ref=f241e65]:
+          - listitem [ref=f241e66]:
+            - button "Fire or smoke" [ref=f241e67]
+          - listitem [ref=f241e70]:
+            - button "Flooding" [ref=f241e71]
+          - listitem [ref=f241e76]:
+            - button "Storm damage" [ref=f241e77]
+          - listitem [ref=f241e81]:
+            - button "Road blocked" [ref=f241e82]
+          - listitem [ref=f241e88]:
+            - button "Earthquake damage" [ref=f241e89]
+          - listitem [ref=f241e92]:
+            - button "Person trapped" [ref=f241e93]
+          - listitem [ref=f241e101]:
+            - button "Something else" [ref=f241e102]
+        - paragraph [ref=f241e105]: Call Civil Protection on 14 first if people or homes are at risk. Nadhir is not an emergency service.
+  - contentinfo [ref=f241e24]:
+    - generic [ref=f241e25]:
+      - generic [ref=f241e26]: Nadhir
+      - link "About" [ref=f241e27] [cursor=pointer]:
+        - /url: /about
+      - link "API" [ref=f241e28] [cursor=pointer]:
+        - /url: /developers
+      - link "Sources" [ref=f241e29] [cursor=pointer]:
+        - /url: /status
+      - link "Contribute" [ref=f241e30] [cursor=pointer]:
+        - /url: /contribute
+      - link "Terms of use" [ref=f241e31] [cursor=pointer]:
+        - /url: /terms
+      - link "Privacy" [ref=f241e32] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=f241e33]: "Sources: NASA FIRMS · EUMETSAT · Copernicus · Open-Meteo · ONM · DGPC · OpenStreetMap"
+  - navigation "Live map" [ref=f241e34]:
+    - link "Live map" [ref=f241e35] [cursor=pointer]:
+      - /url: /
+    - link "Forecast" [ref=f241e39] [cursor=pointer]:
+      - /url: /forecast
+    - link "Alerts" [ref=f241e42] [cursor=pointer]:
+      - /url: /alerts
+    - link "Settings" [ref=f241e46] [cursor=pointer]:
+      - /url: /settings
