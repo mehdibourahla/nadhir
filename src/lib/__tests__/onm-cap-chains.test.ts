@@ -247,6 +247,7 @@ describe("ONM Atom & CAP detail chain parsing + ingestion", () => {
     const sameTs = "2026-11-24T11:00:00Z";
     const feed = `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+  <updated>2026-11-24T11:00:01Z</updated>
   <entry>
     <id>urn:oid:c3</id>
     <title>Rain Cancel for ALGER</title>
@@ -417,6 +418,7 @@ describe("ONM Atom & CAP detail chain parsing + ingestion", () => {
   it("preserves CAP-detail-enriched fields across two Atom polls by omitting cap_detail_fetched_at from upserts", async () => {
     const atomWithoutDetailFields = `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+  <updated>2026-11-24T11:00:01Z</updated>
   <entry>
     <id>urn:oid:onm.two.poll</id>
     <title>Rain Severe warning for ALGER</title>

@@ -1,10 +1,11 @@
--- ONM publishes a valid Atom feed with zero entries when no warning is in force:
--- a newer empty feed retires every live warning instead of being refused.
--- An empty feed adds no row, so max(sent) alone cannot refuse a later replay of an
--- older listing: the newest accepted listing time is kept as a watermark.
+-- ONM publishes a valid Atom feed with zero entries when no warning is in force.
+-- Every pass is dated by the feed's own <updated>, never by a bulletin's sent: one clock
+-- for the watermark, so a listing republished after an empty feed revives its warnings.
+-- A lone empty feed retires nothing; two distinct empty feeds 15 min apart in a row do.
 create table public.onm_feed_state (
   singleton boolean primary key default true check (singleton),
-  accepted_through timestamptz
+  accepted_through timestamptz,
+  empty_since timestamptz
 );
 insert into public.onm_feed_state(singleton) values (true);
 alter table public.onm_feed_state enable row level security;
@@ -17,18 +18,28 @@ language plpgsql
 set search_path = ''
 as $$
 declare
+  _empty_since timestamptz;
   _stamped integer;
 begin
   if _feed_cap_ids is null or _feed_sent is null then
     raise exception 'a supersession pass needs a feed listing and its timestamp' using errcode = '22023';
   end if;
-  if _feed_sent < greatest(
-    (select max(sent) from public.onm_vigilance),
-    (select accepted_through from public.onm_feed_state where singleton)
-  ) then
+  _feed_sent := least(_feed_sent, clock_timestamp() + interval '5 minutes');
+
+  update public.onm_feed_state
+     set accepted_through = _feed_sent,
+         empty_since = case when cardinality(_feed_cap_ids) = 0
+                            then coalesce(empty_since, _feed_sent) end
+   where singleton
+     and (accepted_through is null or accepted_through <= _feed_sent)
+  returning empty_since into _empty_since;
+  if not found then
     return 0;
   end if;
-  update public.onm_feed_state set accepted_through = _feed_sent where singleton;
+  if cardinality(_feed_cap_ids) = 0 and _feed_sent < _empty_since + interval '15 minutes' then
+    return 0;
+  end if;
+
   update public.onm_vigilance
      set superseded_at = null
    where superseded_at is not null

@@ -271,17 +271,29 @@ export function parseOnmFeed(xml: string): OnmEntry[] {
   return out;
 }
 
-/** The feed's own timestamp when it is a valid ONM Atom feed listing no entry at all. */
-export function emptyOnmFeedUpdated(xml: string): string | null {
-  if (
-    !xml.includes("<feed") ||
-    !xml.trimEnd().endsWith("</feed>") ||
-    !xml.includes("urn:oasis:names:tc:emergency:cap:1.2") ||
-    xml.includes("<entry")
-  )
-    return null;
-  const updated = tag(xml, "updated");
+const CAP_NS = "urn:oasis:names:tc:emergency:cap:1.2";
+const ENTRY_OPEN = /<(?:[\w.-]+:)?entry[\s/>]/;
+
+/** The feed-level <updated>: the only clock a supersession pass is dated by. */
+export function onmFeedUpdated(xml: string): string | null {
+  const firstEntry = xml.search(ENTRY_OPEN);
+  const updated = tag(
+    firstEntry === -1 ? xml : xml.slice(0, firstEntry),
+    "updated",
+  );
   return updated && isValidObservedAt(updated) ? updated : null;
+}
+
+export function isCompleteEmptyOnmFeed(xml: string): boolean {
+  const start = xml.indexOf("<feed");
+  const openEnd = start === -1 ? -1 : xml.indexOf(">", start);
+  return (
+    openEnd !== -1 &&
+    xml.slice(start, openEnd).includes('xmlns="http://www.w3.org/2005/Atom"') &&
+    xml.includes(CAP_NS) &&
+    xml.trimEnd().endsWith("</feed>") &&
+    !ENTRY_OPEN.test(xml)
+  );
 }
 
 export function normalizeName(name: string): string {
@@ -538,9 +550,10 @@ export async function ingestOnm(): Promise<OnmRun> {
   }
 
   const entries = parseOnmFeed(xml);
+  const feedUpdated = onmFeedUpdated(xml);
   if (!entries.length) {
-    const feedUpdated = emptyOnmFeedUpdated(xml);
-    if (feedUpdated) return supersedeOnEmptyFeed(feedUpdated);
+    if (feedUpdated && isCompleteEmptyOnmFeed(xml))
+      return supersedeOnEmptyFeed(feedUpdated);
     return {
       fetched: 0,
       stored: 0,
@@ -548,6 +561,13 @@ export async function ingestOnm(): Promise<OnmRun> {
       error: "ONM feed returned no CAP entries",
     };
   }
+  if (!feedUpdated)
+    return {
+      fetched: entries.length,
+      stored: 0,
+      unmatched: 0,
+      error: "ONM feed has no valid <updated>",
+    };
 
   const wilayas = await fetchAllPages<{
     id: string;
@@ -589,12 +609,9 @@ export async function ingestOnm(): Promise<OnmRun> {
       };
   }
 
-  const newest = entries.reduce((a, b) =>
-    Date.parse(b.sent) > Date.parse(a.sent) ? b : a,
-  );
   const { data: superseded, error: supersedeError } = await supabaseAdmin.rpc(
     "supersede_onm_absent",
-    { _feed_cap_ids: entries.map((e) => e.cap_id), _feed_sent: newest.sent },
+    { _feed_cap_ids: entries.map((e) => e.cap_id), _feed_sent: feedUpdated },
   );
   if (supersedeError)
     return {

@@ -50,13 +50,13 @@ beforeEach(() => {
   state.fetch.mockReset().mockImplementation(async () => new Response(feed));
 });
 
-it("hands every feed id and its newest bulletin to the supersession pass", async () => {
+it("dates the supersession pass by the feed-level <updated>, not a bulletin", async () => {
   const run = await ingestOnm();
   expect(state.upserts).toHaveLength(4);
   expect(state.upserts.every((row) => !("superseded_at" in row))).toBe(true);
   expect(state.rpc).toHaveBeenCalledWith("supersede_onm_absent", {
     _feed_cap_ids: state.upserts.map((row) => row["cap_id"]),
-    _feed_sent: "2026-08-30T15:54:22Z",
+    _feed_sent: "2026-08-30T15:54:23Z",
   });
   expect(run.superseded).toBe(3);
   expect(run.error).toBeUndefined();
@@ -68,7 +68,7 @@ it("reports a failed supersession pass instead of swallowing it", async () => {
   expect(run.error).toBe("ONM supersession failed: denied");
 });
 
-it("treats a valid feed with no warnings as success and retires live warnings", async () => {
+it("treats a valid feed with no warnings as success and hands it to the supersession pass", async () => {
   state.fetch.mockImplementation(async () => new Response(emptyFeed));
   const run = await ingestOnm();
   expect(state.rpc).toHaveBeenCalledWith("supersede_onm_absent", {
@@ -93,6 +93,36 @@ it("never treats a truncated feed as empty", async () => {
   const run = await ingestOnm();
   expect(state.rpc).not.toHaveBeenCalled();
   expect(run.error).toBe("ONM feed returned no CAP entries");
+});
+
+it.each([
+  [
+    "a prefixed Atom entry",
+    emptyFeed.replace(
+      "<rights>",
+      "<atom:entry><id>x</id></atom:entry><rights>",
+    ),
+  ],
+  [
+    "a feed outside the Atom namespace",
+    emptyFeed.replace(' xmlns="http://www.w3.org/2005/Atom"', ""),
+  ],
+])("never treats %s as empty", async (_label, body) => {
+  state.fetch.mockImplementation(async () => new Response(body));
+  const run = await ingestOnm();
+  expect(state.rpc).not.toHaveBeenCalled();
+  expect(run.error).toBe("ONM feed returned no CAP entries");
+});
+
+it("refuses a feed with entries but no feed-level <updated>", async () => {
+  state.fetch.mockImplementation(
+    async () =>
+      new Response(feed.replace("<updated>2026-08-30T15:54:23Z</updated>", "")),
+  );
+  const run = await ingestOnm();
+  expect(state.upserts).toHaveLength(0);
+  expect(state.rpc).not.toHaveBeenCalled();
+  expect(run.error).toBe("ONM feed has no valid <updated>");
 });
 
 it("keeps an unreachable feed an error", async () => {
