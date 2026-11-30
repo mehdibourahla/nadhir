@@ -273,6 +273,7 @@ export function parseOnmFeed(xml: string): OnmEntry[] {
 
 const CAP_NS = "urn:oasis:names:tc:emergency:cap:1.2";
 const ENTRY_OPEN = /<(?:[\w.-]+:)?entry[\s/>]/;
+const PREFIXED_ENTRY_OPEN = /<[\w.-]+:entry[\s/>]/;
 
 /** The feed-level <updated>: the only clock a supersession pass is dated by. */
 export function onmFeedUpdated(xml: string): string | null {
@@ -284,7 +285,7 @@ export function onmFeedUpdated(xml: string): string | null {
   return updated && isValidObservedAt(updated) ? updated : null;
 }
 
-export function isCompleteEmptyOnmFeed(xml: string): boolean {
+function isCompleteOnmFeed(xml: string): boolean {
   const start = xml.indexOf("<feed");
   const openEnd = start === -1 ? -1 : xml.indexOf(">", start);
   return (
@@ -292,8 +293,19 @@ export function isCompleteEmptyOnmFeed(xml: string): boolean {
     xml.slice(start, openEnd).includes('xmlns="http://www.w3.org/2005/Atom"') &&
     xml.includes(CAP_NS) &&
     xml.trimEnd().endsWith("</feed>") &&
-    !ENTRY_OPEN.test(xml)
+    !PREFIXED_ENTRY_OPEN.test(xml)
   );
+}
+
+export function isCompleteEmptyOnmFeed(xml: string): boolean {
+  return isCompleteOnmFeed(xml) && !ENTRY_OPEN.test(xml);
+}
+
+// An entry the parser rejects is still listed by ONM: absence, not a bad parse, retires.
+function listedOnmCapIds(xml: string): string[] {
+  return extractEntries(xml)
+    .map((entry) => tag(entry, "id"))
+    .filter((id): id is string => !!id);
 }
 
 export function normalizeName(name: string): string {
@@ -568,6 +580,13 @@ export async function ingestOnm(): Promise<OnmRun> {
       unmatched: 0,
       error: "ONM feed has no valid <updated>",
     };
+  if (!isCompleteOnmFeed(xml))
+    return {
+      fetched: entries.length,
+      stored: 0,
+      unmatched: 0,
+      error: "ONM feed is incomplete",
+    };
 
   const wilayas = await fetchAllPages<{
     id: string;
@@ -611,7 +630,7 @@ export async function ingestOnm(): Promise<OnmRun> {
 
   const { data: superseded, error: supersedeError } = await supabaseAdmin.rpc(
     "supersede_onm_absent",
-    { _feed_cap_ids: entries.map((e) => e.cap_id), _feed_sent: feedUpdated },
+    { _feed_cap_ids: listedOnmCapIds(xml), _feed_sent: feedUpdated },
   );
   if (supersedeError)
     return {

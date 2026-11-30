@@ -1,6 +1,6 @@
 begin;
 set local search_path = public, extensions;
-select plan(21);
+select plan(29);
 
 insert into public.onm_vigilance(cap_id,title,event,severity,urgency,certainty,onset,expires,sent,area_desc) values
  ('sup-morning','Rain','Rain','Severe','Immediate','Observed',now(),now()+interval '6 hours',now()-interval '10 hours','A'),
@@ -46,6 +46,18 @@ select ok((select bool_and(superseded_at is null) from public.onm_vigilance wher
 select public.supersede_onm_absent(array[]::text[], (select at + interval '50 minutes' from t0));
 select public.supersede_onm_absent(array['sup-kept','sup-newer'], (select at + interval '60 minutes' from t0));
 select is(public.supersede_onm_absent(array[]::text[], (select at + interval '70 minutes' from t0)),0,'a listing between two empty feeds breaks the streak');
+
+select is(public.supersede_onm_absent(array[]::text[], (select at + interval '80 minutes' from t0)),0,'the same empty <updated> replayed twice retires nothing');
+select is(public.supersede_onm_absent(array[]::text[], (select at + interval '80 minutes' from t0)),0,'a replayed empty feed is never a second distinct feed');
+select is(public.supersede_onm_absent(array[]::text[], (select at + interval '65 minutes' from t0)),0,'an empty feed older than the watermark retires nothing');
+select ok((select accepted_through = (select at + interval '80 minutes' from t0) and empty_since = (select at + interval '70 minutes' from t0) from public.onm_feed_state),'an empty feed older than the watermark moves neither the watermark nor the streak');
+select ok((select bool_and(superseded_at is null) from public.onm_vigilance where cap_id in ('sup-kept','sup-newer')),'warnings stay live through replayed and stale empty feeds');
+
+insert into public.onm_vigilance(cap_id,title,event,severity,urgency,certainty,onset,expires,sent,area_desc)
+  select 'sup-late','Rain','Rain','Severe','Immediate','Observed',now(),now()+interval '6 hours',at + interval '100 minutes','A' from t0;
+select is(public.supersede_onm_absent(array[]::text[], (select at + interval '90 minutes' from t0)),2,'a second distinct empty feed 15 minutes on retires the warnings it predates');
+select ok((select superseded_at is null from public.onm_vigilance where cap_id='sup-late'),'a warning issued after the empty feed was generated stays live');
+select ok((select superseded_at is null and expires < now() from public.onm_vigilance where cap_id='sup-expired'),'an expired warning keeps its own expiry, never a supersession stamp');
 
 select public.supersede_onm_absent(array['sup-kept','sup-newer'], now() + interval '1 year');
 select ok((select accepted_through <= clock_timestamp() + interval '5 minutes' from public.onm_feed_state),'a future feed timestamp is capped at five minutes ahead');

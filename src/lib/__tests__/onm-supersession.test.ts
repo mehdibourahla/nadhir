@@ -140,3 +140,62 @@ it("reports a failed empty-feed supersession pass", async () => {
   const run = await ingestOnm();
   expect(run.error).toBe("ONM supersession failed: denied");
 });
+
+it.each([
+  [
+    "an HTML error page served with 200",
+    "<!doctype html><html><body><h1>Service indisponible</h1></body></html>",
+  ],
+  [
+    "a feed declaring CAP 1.1 instead of 1.2",
+    emptyFeed.replace("emergency:cap:1.2", "emergency:cap:1.1"),
+  ],
+  ["an empty body", ""],
+])("never retires anything on %s", async (_label, body) => {
+  state.fetch.mockImplementation(async () => new Response(body));
+  const run = await ingestOnm();
+  expect(state.rpc).not.toHaveBeenCalled();
+  expect(run.error).toBe("ONM feed returned no CAP entries");
+});
+
+it("refuses a feed cut after its first warnings instead of retiring the rest", async () => {
+  state.fetch.mockImplementation(
+    async () =>
+      new Response(
+        feed.slice(0, feed.indexOf("<entry>", feed.indexOf("</entry>"))),
+      ),
+  );
+  const run = await ingestOnm();
+  expect(state.upserts).toHaveLength(0);
+  expect(state.rpc).not.toHaveBeenCalled();
+  expect(run.error).toBe("ONM feed is incomplete");
+});
+
+it("refuses a listing hiding a prefixed Atom entry", async () => {
+  state.fetch.mockImplementation(
+    async () =>
+      new Response(
+        feed.replace("</feed>", "<atom:entry><id>x</id></atom:entry></feed>"),
+      ),
+  );
+  const run = await ingestOnm();
+  expect(state.rpc).not.toHaveBeenCalled();
+  expect(run.error).toBe("ONM feed is incomplete");
+});
+
+it("keeps a listed warning live even when its entry fails to parse", async () => {
+  const broken = feed.replace(
+    "<cap:onset>2026-08-30T18:00:00Z</cap:onset>",
+    "<cap:onset>not-a-date</cap:onset>",
+  );
+  state.fetch.mockImplementation(async () => new Response(broken));
+  await ingestOnm();
+  expect(state.upserts).toHaveLength(3);
+  expect(state.rpc).toHaveBeenCalledWith("supersede_onm_absent", {
+    _feed_cap_ids: expect.arrayContaining([
+      "urn:oid:2.49.0.1.12.0.2026.8.30.15.54.22.25497",
+    ]),
+    _feed_sent: "2026-08-30T15:54:23Z",
+  });
+  expect(state.rpc.mock.calls[0]![1]._feed_cap_ids).toHaveLength(4);
+});
