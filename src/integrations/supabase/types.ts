@@ -5904,7 +5904,7 @@ export type Database = {
         Returns: undefined;
       };
       supersede_onm_absent: {
-        Args: { _feed_cap_ids: string[]; _feed_sent: string };
+        Args: { _feed_cap_ids: string[]; _feed_sent?: string };
         Returns: number;
       };
       text_array_distinct: { Args: { _values: string[] }; Returns: boolean };

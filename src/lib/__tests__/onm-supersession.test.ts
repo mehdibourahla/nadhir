@@ -114,17 +114,20 @@ it.each([
   expect(run.error).toBe("ONM feed returned no CAP entries");
 });
 
-it("stores a feed with entries but no feed-level <updated> and skips only supersession", async () => {
+it("stores a feed with entries but no feed-level <updated> and sends it undated so it ends the empty streak", async () => {
   state.fetch.mockImplementation(
     async () =>
       new Response(feed.replace("<updated>2026-08-30T15:54:23Z</updated>", "")),
   );
+  state.rpc.mockImplementation(async (fn: string) => ({
+    data: fn === "supersede_onm_absent" ? 0 : 3,
+    error: null,
+  }));
   const run = await ingestOnm();
   expect(state.upserts).toHaveLength(4);
-  expect(state.rpc).not.toHaveBeenCalledWith(
-    "supersede_onm_absent",
-    expect.anything(),
-  );
+  expect(state.rpc).toHaveBeenCalledWith("supersede_onm_absent", {
+    _feed_cap_ids: state.upserts.map((row) => row["cap_id"]),
+  });
   expect(run.error).toBeUndefined();
   expect(run.superseded).toBe(0);
 });

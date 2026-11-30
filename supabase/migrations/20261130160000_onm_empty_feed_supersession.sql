@@ -12,7 +12,7 @@ alter table public.onm_feed_state enable row level security;
 revoke all on public.onm_feed_state from public, anon, authenticated, service_role;
 grant select, update on public.onm_feed_state to service_role;
 
-create or replace function public.supersede_onm_absent(_feed_cap_ids text[], _feed_sent timestamptz)
+create or replace function public.supersede_onm_absent(_feed_cap_ids text[], _feed_sent timestamptz default null)
 returns integer
 language plpgsql
 set search_path = ''
@@ -23,8 +23,13 @@ declare
   _seen timestamptz;
   _stamped integer;
 begin
-  if _feed_cap_ids is null or _feed_sent is null then
+  if _feed_cap_ids is null or (_empty and _feed_sent is null) then
     raise exception 'a supersession pass needs a feed listing and its timestamp' using errcode = '22023';
+  end if;
+  -- An undated listing cannot be ordered, but ONM still lists warnings: the empty streak ends.
+  if _feed_sent is null then
+    update public.onm_feed_state set empty_since = null, empty_seen_at = null where singleton;
+    return 0;
   end if;
   _feed_sent := least(_feed_sent, clock_timestamp() + interval '5 minutes');
 

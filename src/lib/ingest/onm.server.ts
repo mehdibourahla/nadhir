@@ -621,12 +621,13 @@ export async function ingestOnm(): Promise<OnmRun> {
       };
   }
 
-  const { data: superseded, error: supersedeError } = feedUpdated
-    ? await supabaseAdmin.rpc("supersede_onm_absent", {
-        _feed_cap_ids: listedOnmCapIds(xml),
-        _feed_sent: feedUpdated,
-      })
-    : { data: 0, error: null };
+  const { data: superseded, error: supersedeError } = await supabaseAdmin.rpc(
+    "supersede_onm_absent",
+    {
+      _feed_cap_ids: listedOnmCapIds(xml),
+      ...(feedUpdated ? { _feed_sent: feedUpdated } : {}),
+    },
+  );
   if (supersedeError)
     return {
       fetched: entries.length,
