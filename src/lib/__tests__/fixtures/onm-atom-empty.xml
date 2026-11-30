@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<?xml-stylesheet type="text/xsl" href="https://ametvigilance.meteo.dz/rss/cap-atom-viewer.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+  <id>urn:oid:2.49.0.1.12.0</id>
+  <title>Weather Alerts by National Meteorological Office - Algeria</title>
+  <link rel="self" type="application/atom+xml" href="https://ametvigilance.meteo.dz/rss/rss_meteo_dz.xml"/>
+  <updated>2026-11-29T16:00:55Z</updated>
+  <author>
+    <name>National Meteorological Office - Algeria</name>
+  </author>
+  <rights>Copyright, National Meteorological Office. Licensed under CC BY 4.0.</rights>
+</feed>

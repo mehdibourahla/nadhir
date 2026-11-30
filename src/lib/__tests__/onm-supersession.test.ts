@@ -39,6 +39,10 @@ const feed = readFileSync(
   new URL("./fixtures/onm-atom-sample.xml", import.meta.url),
   "utf8",
 );
+const emptyFeed = readFileSync(
+  new URL("./fixtures/onm-atom-empty.xml", import.meta.url),
+  "utf8",
+);
 
 beforeEach(() => {
   state.upserts = [];
@@ -64,8 +68,36 @@ it("reports a failed supersession pass instead of swallowing it", async () => {
   expect(run.error).toBe("ONM supersession failed: denied");
 });
 
-it("never runs a supersession pass on an empty feed", async () => {
+it("treats a valid feed with no warnings as success and retires live warnings", async () => {
+  state.fetch.mockImplementation(async () => new Response(emptyFeed));
+  const run = await ingestOnm();
+  expect(state.rpc).toHaveBeenCalledWith("supersede_onm_absent", {
+    _feed_cap_ids: [],
+    _feed_sent: "2026-11-29T16:00:55Z",
+  });
+  expect(state.upserts).toHaveLength(0);
+  expect(run).toEqual({ fetched: 0, stored: 0, unmatched: 0, superseded: 3 });
+});
+
+it("never runs a supersession pass on a body that is not an ONM feed", async () => {
   state.fetch.mockImplementation(async () => new Response("<feed></feed>"));
-  await ingestOnm();
+  const run = await ingestOnm();
   expect(state.rpc).not.toHaveBeenCalled();
+  expect(run.error).toBe("ONM feed returned no CAP entries");
+});
+
+it("keeps an unreachable feed an error", async () => {
+  state.fetch.mockImplementation(async () => {
+    throw new TypeError("fetch failed");
+  });
+  const run = await ingestOnm();
+  expect(state.rpc).not.toHaveBeenCalled();
+  expect(run.error).toBe("fetch failed");
+});
+
+it("reports a failed empty-feed supersession pass", async () => {
+  state.fetch.mockImplementation(async () => new Response(emptyFeed));
+  state.rpc.mockResolvedValue({ data: null, error: { message: "denied" } });
+  const run = await ingestOnm();
+  expect(run.error).toBe("ONM supersession failed: denied");
 });

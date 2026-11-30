@@ -80,8 +80,7 @@ export function publicReasonForError(error: string): PublicSourceReason {
   )
     return "upstream_unreachable";
 
-  if (message.includes("provider") || message.includes("feed"))
-    return "upstream_unreachable";
+  if (message.includes("provider")) return "upstream_unreachable";
 
   return "internal_error";
 }

@@ -271,6 +271,18 @@ export function parseOnmFeed(xml: string): OnmEntry[] {
   return out;
 }
 
+/** The feed's own timestamp when it is a valid ONM Atom feed listing no entry at all. */
+export function emptyOnmFeedUpdated(xml: string): string | null {
+  if (
+    !xml.includes("<feed") ||
+    !xml.includes("urn:oasis:names:tc:emergency:cap:1.2") ||
+    xml.includes("<entry")
+  )
+    return null;
+  const updated = tag(xml, "updated");
+  return updated && isValidObservedAt(updated) ? updated : null;
+}
+
 export function normalizeName(name: string): string {
   return name
     .normalize("NFD")
@@ -484,6 +496,21 @@ function parseChainResult(raw: unknown): {
   };
 }
 
+async function supersedeOnEmptyFeed(feedUpdated: string): Promise<OnmRun> {
+  const { data, error } = await supabaseAdmin.rpc("supersede_onm_absent", {
+    _feed_cap_ids: [],
+    _feed_sent: feedUpdated,
+  });
+  if (error)
+    return {
+      fetched: 0,
+      stored: 0,
+      unmatched: 0,
+      error: `ONM supersession failed: ${error.message}`,
+    };
+  return { fetched: 0, stored: 0, unmatched: 0, superseded: data ?? 0 };
+}
+
 export async function ingestOnm(): Promise<OnmRun> {
   let xml: string;
   try {
@@ -510,13 +537,16 @@ export async function ingestOnm(): Promise<OnmRun> {
   }
 
   const entries = parseOnmFeed(xml);
-  if (!entries.length)
+  if (!entries.length) {
+    const feedUpdated = emptyOnmFeedUpdated(xml);
+    if (feedUpdated) return supersedeOnEmptyFeed(feedUpdated);
     return {
       fetched: 0,
       stored: 0,
       unmatched: 0,
       error: "ONM feed returned no CAP entries",
     };
+  }
 
   const wilayas = await fetchAllPages<{
     id: string;
