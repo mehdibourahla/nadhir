@@ -1,6 +1,6 @@
 begin;
 set local search_path = public, extensions;
-select plan(14);
+select plan(16);
 
 insert into public.onm_vigilance(cap_id,title,event,severity,urgency,certainty,onset,expires,sent,area_desc) values
  ('sup-morning','Rain','Rain','Severe','Immediate','Observed',now(),now()+interval '6 hours',now()-interval '10 hours','A'),
@@ -31,6 +31,8 @@ select ok((select superseded_at is null from public.onm_vigilance where cap_id='
 select throws_ok($$select public.supersede_onm_absent(null, now())$$,'22023',null,'a pass without a feed listing is refused');
 select is(public.supersede_onm_absent(array[]::text[], now()-interval '2 hours'),0,'an empty feed older than the newest bulletin changes nothing');
 select is(public.supersede_onm_absent(array[]::text[], now()+interval '1 minute'),2,'a newer empty feed retires every live warning');
+select is(public.supersede_onm_absent(array['sup-kept','sup-newer'], now()),0,'an older listing replayed after an empty feed changes nothing');
+select ok((select superseded_at is not null from public.onm_vigilance where cap_id='sup-kept'),'a replayed older listing never revives what an empty feed retired');
 
 set local role authenticated;
 select throws_ok($$select public.supersede_onm_absent(array['x'], now())$$,'42501',null,'only the service role can supersede');

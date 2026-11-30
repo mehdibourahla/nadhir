@@ -275,6 +275,7 @@ export function parseOnmFeed(xml: string): OnmEntry[] {
 export function emptyOnmFeedUpdated(xml: string): string | null {
   if (
     !xml.includes("<feed") ||
+    !xml.trimEnd().endsWith("</feed>") ||
     !xml.includes("urn:oasis:names:tc:emergency:cap:1.2") ||
     xml.includes("<entry")
   )

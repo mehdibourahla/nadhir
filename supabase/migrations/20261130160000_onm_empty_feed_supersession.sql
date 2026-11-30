@@ -1,5 +1,16 @@
 -- ONM publishes a valid Atom feed with zero entries when no warning is in force:
 -- a newer empty feed retires every live warning instead of being refused.
+-- An empty feed adds no row, so max(sent) alone cannot refuse a later replay of an
+-- older listing: the newest accepted listing time is kept as a watermark.
+create table public.onm_feed_state (
+  singleton boolean primary key default true check (singleton),
+  accepted_through timestamptz
+);
+insert into public.onm_feed_state(singleton) values (true);
+alter table public.onm_feed_state enable row level security;
+revoke all on public.onm_feed_state from public, anon, authenticated, service_role;
+grant select, update on public.onm_feed_state to service_role;
+
 create or replace function public.supersede_onm_absent(_feed_cap_ids text[], _feed_sent timestamptz)
 returns integer
 language plpgsql
@@ -11,9 +22,13 @@ begin
   if _feed_cap_ids is null or _feed_sent is null then
     raise exception 'a supersession pass needs a feed listing and its timestamp' using errcode = '22023';
   end if;
-  if _feed_sent < (select max(sent) from public.onm_vigilance) then
+  if _feed_sent < greatest(
+    (select max(sent) from public.onm_vigilance),
+    (select accepted_through from public.onm_feed_state where singleton)
+  ) then
     return 0;
   end if;
+  update public.onm_feed_state set accepted_through = _feed_sent where singleton;
   update public.onm_vigilance
      set superseded_at = null
    where superseded_at is not null

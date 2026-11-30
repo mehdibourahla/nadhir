@@ -86,6 +86,15 @@ it("never runs a supersession pass on a body that is not an ONM feed", async () 
   expect(run.error).toBe("ONM feed returned no CAP entries");
 });
 
+it("never treats a truncated feed as empty", async () => {
+  state.fetch.mockImplementation(
+    async () => new Response(emptyFeed.slice(0, emptyFeed.indexOf("<author>"))),
+  );
+  const run = await ingestOnm();
+  expect(state.rpc).not.toHaveBeenCalled();
+  expect(run.error).toBe("ONM feed returned no CAP entries");
+});
+
 it("keeps an unreachable feed an error", async () => {
   state.fetch.mockImplementation(async () => {
     throw new TypeError("fetch failed");
