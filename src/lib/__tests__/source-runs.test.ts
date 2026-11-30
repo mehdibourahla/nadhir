@@ -24,6 +24,8 @@ describe("publicReasonForError", () => {
     ],
     ["malformed provider payload", "schema_invalid"],
     ["unexpected database failure", "internal_error"],
+    ["ONM feed returned no CAP entries", "internal_error"],
+    ["ONM feed 503", "upstream_unreachable"],
     // Bun's Response.json() message when a body is not JSON: an error page from a
     // flaky upstream, not a verdict that the upstream changed its schema
     ["Failed to parse JSON", "internal_error"],

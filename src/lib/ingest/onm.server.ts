@@ -271,6 +271,43 @@ export function parseOnmFeed(xml: string): OnmEntry[] {
   return out;
 }
 
+const CAP_NS = "urn:oasis:names:tc:emergency:cap:1.2";
+const ENTRY_OPEN = /<(?:[\w.-]+:)?entry[\s/>]/;
+const PREFIXED_ENTRY_OPEN = /<[\w.-]+:entry[\s/>]/;
+
+/** The feed-level <updated>: orders supersession passes; the empty streak is timed on our clock. */
+export function onmFeedUpdated(xml: string): string | null {
+  const firstEntry = xml.search(ENTRY_OPEN);
+  const updated = tag(
+    firstEntry === -1 ? xml : xml.slice(0, firstEntry),
+    "updated",
+  );
+  return updated && isValidObservedAt(updated) ? updated : null;
+}
+
+function isCompleteOnmFeed(xml: string): boolean {
+  const start = xml.indexOf("<feed");
+  const openEnd = start === -1 ? -1 : xml.indexOf(">", start);
+  return (
+    openEnd !== -1 &&
+    xml.slice(start, openEnd).includes('xmlns="http://www.w3.org/2005/Atom"') &&
+    xml.includes(CAP_NS) &&
+    xml.trimEnd().endsWith("</feed>") &&
+    !PREFIXED_ENTRY_OPEN.test(xml)
+  );
+}
+
+export function isCompleteEmptyOnmFeed(xml: string): boolean {
+  return isCompleteOnmFeed(xml) && !ENTRY_OPEN.test(xml);
+}
+
+// An entry the parser rejects is still listed by ONM: absence, not a bad parse, retires.
+function listedOnmCapIds(xml: string): string[] {
+  return extractEntries(xml)
+    .map((entry) => tag(entry, "id"))
+    .filter((id): id is string => !!id);
+}
+
 export function normalizeName(name: string): string {
   return name
     .normalize("NFD")
@@ -484,7 +521,46 @@ function parseChainResult(raw: unknown): {
   };
 }
 
+async function supersedeOnEmptyFeed(feedUpdated: string): Promise<OnmRun> {
+  const { data, error } = await supabaseAdmin.rpc("supersede_onm_absent", {
+    _feed_cap_ids: [],
+    _feed_sent: feedUpdated,
+  });
+  if (error)
+    return {
+      fetched: 0,
+      stored: 0,
+      unmatched: 0,
+      error: `ONM supersession failed: ${error.message}`,
+    };
+  return { fetched: 0, stored: 0, unmatched: 0, superseded: data ?? 0 };
+}
+
+async function resetOnmEmptySeries(): Promise<void> {
+  try {
+    const { error } = await supabaseAdmin.rpc("reset_onm_empty_series");
+    if (error) throw new Error(error.message);
+  } catch (error) {
+    console.error(
+      `ONM empty series reset failed: ${error instanceof Error ? error.message : String(error)}`,
+    );
+  }
+}
+
+// Any failed pass breaks the empty streak: only consecutive valid empty feeds may retire warnings.
 export async function ingestOnm(): Promise<OnmRun> {
+  let run: OnmRun;
+  try {
+    run = await runOnmPass();
+  } catch (error) {
+    await resetOnmEmptySeries();
+    throw error;
+  }
+  if (run.error) await resetOnmEmptySeries();
+  return run;
+}
+
+async function runOnmPass(): Promise<OnmRun> {
   let xml: string;
   try {
     const res = await archivedFetch("onm", "atom_feed", FEED_URL, {
@@ -510,12 +586,23 @@ export async function ingestOnm(): Promise<OnmRun> {
   }
 
   const entries = parseOnmFeed(xml);
-  if (!entries.length)
+  const feedUpdated = onmFeedUpdated(xml);
+  if (!entries.length) {
+    if (feedUpdated && isCompleteEmptyOnmFeed(xml))
+      return supersedeOnEmptyFeed(feedUpdated);
     return {
       fetched: 0,
       stored: 0,
       unmatched: 0,
       error: "ONM feed returned no CAP entries",
+    };
+  }
+  if (!isCompleteOnmFeed(xml))
+    return {
+      fetched: entries.length,
+      stored: 0,
+      unmatched: 0,
+      error: "ONM feed is incomplete",
     };
 
   const wilayas = await fetchAllPages<{
@@ -558,12 +645,12 @@ export async function ingestOnm(): Promise<OnmRun> {
       };
   }
 
-  const newest = entries.reduce((a, b) =>
-    Date.parse(b.sent) > Date.parse(a.sent) ? b : a,
-  );
   const { data: superseded, error: supersedeError } = await supabaseAdmin.rpc(
     "supersede_onm_absent",
-    { _feed_cap_ids: entries.map((e) => e.cap_id), _feed_sent: newest.sent },
+    {
+      _feed_cap_ids: listedOnmCapIds(xml),
+      ...(feedUpdated ? { _feed_sent: feedUpdated } : {}),
+    },
   );
   if (supersedeError)
     return {

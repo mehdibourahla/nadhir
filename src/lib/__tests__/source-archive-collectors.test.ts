@@ -24,6 +24,7 @@ import { runTextSource } from "@/lib/text-sources/pipeline.server";
 
 beforeEach(() => {
   vi.clearAllMocks();
+  rpc.mockResolvedValue({ data: 0, error: null });
   vi.stubEnv("FIRMS_MAP_KEY", "secret-map-key");
 });
 afterEach(() => vi.unstubAllEnvs());
