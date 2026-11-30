@@ -1,11 +1,11 @@
 -- ONM publishes a valid Atom feed with zero entries when no warning is in force.
--- Every pass is dated by the feed's own <updated>, never by a bulletin's sent: one clock
--- for the watermark, so a listing republished after an empty feed revives its warnings.
--- A lone empty feed retires nothing; two distinct empty feeds 15 min apart in a row do.
+-- The feed's <updated> orders passes (watermark); the empty streak is timed on our clock,
+-- since ONM rewrites the file only on publication and an unchanged empty feed keeps its <updated>.
 create table public.onm_feed_state (
   singleton boolean primary key default true check (singleton),
   accepted_through timestamptz,
-  empty_since timestamptz
+  empty_since timestamptz,
+  empty_seen_at timestamptz
 );
 insert into public.onm_feed_state(singleton) values (true);
 alter table public.onm_feed_state enable row level security;
@@ -18,7 +18,9 @@ language plpgsql
 set search_path = ''
 as $$
 declare
-  _empty_since timestamptz;
+  _empty boolean := cardinality(_feed_cap_ids) = 0;
+  _accepted timestamptz;
+  _seen timestamptz;
   _stamped integer;
 begin
   if _feed_cap_ids is null or _feed_sent is null then
@@ -26,17 +28,21 @@ begin
   end if;
   _feed_sent := least(_feed_sent, clock_timestamp() + interval '5 minutes');
 
-  update public.onm_feed_state
-     set accepted_through = _feed_sent,
-         empty_since = case when cardinality(_feed_cap_ids) = 0
-                            then coalesce(empty_since, _feed_sent) end
-   where singleton
-     and (accepted_through is null or accepted_through <= _feed_sent)
-  returning empty_since into _empty_since;
-  if not found then
+  select accepted_through, empty_seen_at into _accepted, _seen
+    from public.onm_feed_state where singleton for update;
+  if not _empty then
+    update public.onm_feed_state set empty_since = null, empty_seen_at = null where singleton;
+  end if;
+  if _accepted > _feed_sent then
     return 0;
   end if;
-  if cardinality(_feed_cap_ids) = 0 and _feed_sent < _empty_since + interval '15 minutes' then
+
+  update public.onm_feed_state
+     set accepted_through = _feed_sent,
+         empty_since = case when _empty then coalesce(empty_since, _feed_sent) end,
+         empty_seen_at = case when _empty then coalesce(empty_seen_at, clock_timestamp()) end
+   where singleton;
+  if _empty and (_seen is null or clock_timestamp() < _seen + interval '15 minutes') then
     return 0;
   end if;
 

@@ -275,7 +275,7 @@ const CAP_NS = "urn:oasis:names:tc:emergency:cap:1.2";
 const ENTRY_OPEN = /<(?:[\w.-]+:)?entry[\s/>]/;
 const PREFIXED_ENTRY_OPEN = /<[\w.-]+:entry[\s/>]/;
 
-/** The feed-level <updated>: the only clock a supersession pass is dated by. */
+/** The feed-level <updated>: orders supersession passes; the empty streak is timed on our clock. */
 export function onmFeedUpdated(xml: string): string | null {
   const firstEntry = xml.search(ENTRY_OPEN);
   const updated = tag(
@@ -573,13 +573,6 @@ export async function ingestOnm(): Promise<OnmRun> {
       error: "ONM feed returned no CAP entries",
     };
   }
-  if (!feedUpdated)
-    return {
-      fetched: entries.length,
-      stored: 0,
-      unmatched: 0,
-      error: "ONM feed has no valid <updated>",
-    };
   if (!isCompleteOnmFeed(xml))
     return {
       fetched: entries.length,
@@ -628,10 +621,12 @@ export async function ingestOnm(): Promise<OnmRun> {
       };
   }
 
-  const { data: superseded, error: supersedeError } = await supabaseAdmin.rpc(
-    "supersede_onm_absent",
-    { _feed_cap_ids: listedOnmCapIds(xml), _feed_sent: feedUpdated },
-  );
+  const { data: superseded, error: supersedeError } = feedUpdated
+    ? await supabaseAdmin.rpc("supersede_onm_absent", {
+        _feed_cap_ids: listedOnmCapIds(xml),
+        _feed_sent: feedUpdated,
+      })
+    : { data: 0, error: null };
   if (supersedeError)
     return {
       fetched: entries.length,

@@ -26,14 +26,14 @@ const locked = Promise.withResolvers<void>(),
   release = Promise.withResolvers<void>();
 const work: Promise<unknown>[] = [];
 const [saved] =
-  await control`select accepted_through, empty_since from onm_feed_state`;
+  await control`select accepted_through, empty_since, empty_seen_at from onm_feed_state`;
 try {
   for (const db of [control, first, second])
     await db`set statement_timeout='8s'`;
   await control`insert into onm_vigilance(cap_id,title,event,severity,urgency,certainty,onset,expires,sent,area_desc)
     values(${capId},'Rain','Rain','Severe','Immediate','Observed',now(),now()+interval '6 hours',now()-interval '3 hours','A')`;
   // A streak already 20 minutes old: the next empty feed alone would retire the warning.
-  await control`update onm_feed_state set accepted_through = now()-interval '2 hours', empty_since = now()-interval '140 minutes'`;
+  await control`update onm_feed_state set accepted_through = now()-interval '2 hours', empty_since = now()-interval '2 hours', empty_seen_at = clock_timestamp()-interval '20 minutes'`;
 
   const listing = first.begin(async (tx) => {
     await tx`select supersede_onm_absent(array[${capId}]::text[], now()-interval '1 hour')`;
@@ -79,6 +79,6 @@ try {
   release.resolve();
   await Promise.allSettled(work);
   await control`delete from onm_vigilance where cap_id=${capId}`;
-  await control`update onm_feed_state set accepted_through=${saved.accepted_through}, empty_since=${saved.empty_since}`;
+  await control`update onm_feed_state set accepted_through=${saved.accepted_through}, empty_since=${saved.empty_since}, empty_seen_at=${saved.empty_seen_at}`;
   await Promise.all([control.close(), first.close(), second.close()]);
 }
