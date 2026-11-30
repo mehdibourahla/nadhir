@@ -75,3 +75,16 @@ revoke all on function public.supersede_onm_absent(text[], timestamptz)
   from public, anon, authenticated, service_role;
 grant execute on function public.supersede_onm_absent(text[], timestamptz)
   to service_role;
+
+create or replace function public.reset_onm_empty_series()
+returns void
+language sql
+set search_path = ''
+as $$
+  update public.onm_feed_state set empty_since = null, empty_seen_at = null where singleton;
+$$;
+
+revoke all on function public.reset_onm_empty_series()
+  from public, anon, authenticated, service_role;
+grant execute on function public.reset_onm_empty_series()
+  to service_role;

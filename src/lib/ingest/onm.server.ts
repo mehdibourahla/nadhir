@@ -536,7 +536,31 @@ async function supersedeOnEmptyFeed(feedUpdated: string): Promise<OnmRun> {
   return { fetched: 0, stored: 0, unmatched: 0, superseded: data ?? 0 };
 }
 
+async function resetOnmEmptySeries(): Promise<void> {
+  try {
+    const { error } = await supabaseAdmin.rpc("reset_onm_empty_series");
+    if (error) throw new Error(error.message);
+  } catch (error) {
+    console.error(
+      `ONM empty series reset failed: ${error instanceof Error ? error.message : String(error)}`,
+    );
+  }
+}
+
+// Any failed pass breaks the empty streak: only consecutive valid empty feeds may retire warnings.
 export async function ingestOnm(): Promise<OnmRun> {
+  let run: OnmRun;
+  try {
+    run = await runOnmPass();
+  } catch (error) {
+    await resetOnmEmptySeries();
+    throw error;
+  }
+  if (run.error) await resetOnmEmptySeries();
+  return run;
+}
+
+async function runOnmPass(): Promise<OnmRun> {
   let xml: string;
   try {
     const res = await archivedFetch("onm", "atom_feed", FEED_URL, {

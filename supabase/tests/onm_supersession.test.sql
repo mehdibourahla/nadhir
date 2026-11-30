@@ -1,6 +1,6 @@
 begin;
 set local search_path = public, extensions;
-select plan(34);
+select plan(38);
 
 insert into public.onm_vigilance(cap_id,title,event,severity,urgency,certainty,onset,expires,sent,area_desc) values
  ('sup-morning','Rain','Rain','Severe','Immediate','Observed',now(),now()+interval '6 hours',now()-interval '10 hours','A'),
@@ -77,8 +77,17 @@ select is(public.supersede_onm_absent(array['sup-kept']),0,'an undated listing r
 select ok((select empty_since is null and empty_seen_at is null and accepted_through = (select at + interval '1 minute' from t1) from public.onm_feed_state),'an undated listing ends the empty streak and leaves the watermark');
 select is(public.supersede_onm_absent(array[]::text[], (select at + interval '1 minute' from t1)),0,'an empty feed after an undated listing starts a new streak');
 
+select public.supersede_onm_absent(array[]::text[], (select at + interval '2 minutes' from t1));
+create temp table t2 as select accepted_through from public.onm_feed_state;
+update public.onm_feed_state set empty_seen_at = empty_seen_at - interval '16 minutes';
+select public.reset_onm_empty_series();
+select ok((select empty_since is null and empty_seen_at is null and accepted_through = (select accepted_through from t2) from public.onm_feed_state),'a reset ends the empty streak and keeps the watermark');
+select is(public.supersede_onm_absent(array[]::text[], (select at + interval '2 minutes' from t1)),0,'empty, reset, then empty 16 minutes on retires nothing');
+select ok((select superseded_at is null from public.onm_vigilance where cap_id='sup-kept'),'a failed pass between empty feeds keeps warnings live');
+
 set local role authenticated;
 select throws_ok($$select public.supersede_onm_absent(array['x'], now())$$,'42501',null,'only the service role can supersede');
+select throws_ok($$select public.reset_onm_empty_series()$$,'42501',null,'only the service role can reset the empty streak');
 reset role;
 
 select * from finish();

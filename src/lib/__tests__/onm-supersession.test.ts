@@ -3,6 +3,8 @@ import { beforeEach, expect, it, vi } from "vitest";
 
 const state = vi.hoisted(() => ({
   upserts: [] as Record<string, unknown>[],
+  upsertError: null as { message: string } | null,
+  readError: null as Error | null,
   rpc: vi.fn(),
   fetch: vi.fn(),
 }));
@@ -19,11 +21,18 @@ vi.mock("@/integrations/supabase/client.server", () => ({
         limit: () => query,
         range: () => query,
         upsert: async (rows: Record<string, unknown>[]) => {
+          if (state.upsertError) return { error: state.upsertError };
           state.upserts.push(...rows);
           return { error: null };
         },
-        then: (resolve: (value: unknown) => unknown) =>
-          Promise.resolve({ data: [], error: null }).then(resolve),
+        then: (
+          resolve: (value: unknown) => unknown,
+          reject: (reason: unknown) => unknown,
+        ) =>
+          (state.readError
+            ? Promise.reject(state.readError)
+            : Promise.resolve({ data: [], error: null })
+          ).then(resolve, reject),
       };
       return query;
     },
@@ -34,6 +43,15 @@ vi.mock("@/lib/source-archive.server", () => ({
   ArchiveFailure: class extends Error {},
 }));
 import { ingestOnm } from "@/lib/ingest/onm.server";
+import { ArchiveFailure } from "@/lib/source-archive.server";
+
+const rpcCalls = (fn: string) =>
+  state.rpc.mock.calls.filter(([name]) => name === fn);
+
+function expectNothingRetiredAndStreakReset() {
+  expect(rpcCalls("supersede_onm_absent")).toHaveLength(0);
+  expect(rpcCalls("reset_onm_empty_series")).toHaveLength(1);
+}
 
 const feed = readFileSync(
   new URL("./fixtures/onm-atom-sample.xml", import.meta.url),
@@ -46,6 +64,8 @@ const emptyFeed = readFileSync(
 
 beforeEach(() => {
   state.upserts = [];
+  state.upsertError = null;
+  state.readError = null;
   state.rpc.mockReset().mockResolvedValue({ data: 3, error: null });
   state.fetch.mockReset().mockImplementation(async () => new Response(feed));
 });
@@ -66,6 +86,7 @@ it("reports a failed supersession pass instead of swallowing it", async () => {
   state.rpc.mockResolvedValue({ data: null, error: { message: "denied" } });
   const run = await ingestOnm();
   expect(run.error).toBe("ONM supersession failed: denied");
+  expect(rpcCalls("reset_onm_empty_series")).toHaveLength(1);
 });
 
 it("treats a valid feed with no warnings as success and hands it to the supersession pass", async () => {
@@ -82,7 +103,7 @@ it("treats a valid feed with no warnings as success and hands it to the superses
 it("never runs a supersession pass on a body that is not an ONM feed", async () => {
   state.fetch.mockImplementation(async () => new Response("<feed></feed>"));
   const run = await ingestOnm();
-  expect(state.rpc).not.toHaveBeenCalled();
+  expectNothingRetiredAndStreakReset();
   expect(run.error).toBe("ONM feed returned no CAP entries");
 });
 
@@ -91,7 +112,7 @@ it("never treats a truncated feed as empty", async () => {
     async () => new Response(emptyFeed.slice(0, emptyFeed.indexOf("<author>"))),
   );
   const run = await ingestOnm();
-  expect(state.rpc).not.toHaveBeenCalled();
+  expectNothingRetiredAndStreakReset();
   expect(run.error).toBe("ONM feed returned no CAP entries");
 });
 
@@ -110,7 +131,7 @@ it.each([
 ])("never treats %s as empty", async (_label, body) => {
   state.fetch.mockImplementation(async () => new Response(body));
   const run = await ingestOnm();
-  expect(state.rpc).not.toHaveBeenCalled();
+  expectNothingRetiredAndStreakReset();
   expect(run.error).toBe("ONM feed returned no CAP entries");
 });
 
@@ -137,7 +158,7 @@ it("keeps an unreachable feed an error", async () => {
     throw new TypeError("fetch failed");
   });
   const run = await ingestOnm();
-  expect(state.rpc).not.toHaveBeenCalled();
+  expectNothingRetiredAndStreakReset();
   expect(run.error).toBe("fetch failed");
 });
 
@@ -146,6 +167,7 @@ it("reports a failed empty-feed supersession pass", async () => {
   state.rpc.mockResolvedValue({ data: null, error: { message: "denied" } });
   const run = await ingestOnm();
   expect(run.error).toBe("ONM supersession failed: denied");
+  expect(rpcCalls("reset_onm_empty_series")).toHaveLength(1);
 });
 
 it.each([
@@ -161,7 +183,7 @@ it.each([
 ])("never retires anything on %s", async (_label, body) => {
   state.fetch.mockImplementation(async () => new Response(body));
   const run = await ingestOnm();
-  expect(state.rpc).not.toHaveBeenCalled();
+  expectNothingRetiredAndStreakReset();
   expect(run.error).toBe("ONM feed returned no CAP entries");
 });
 
@@ -174,7 +196,7 @@ it("refuses a feed cut after its first warnings instead of retiring the rest", a
   );
   const run = await ingestOnm();
   expect(state.upserts).toHaveLength(0);
-  expect(state.rpc).not.toHaveBeenCalled();
+  expectNothingRetiredAndStreakReset();
   expect(run.error).toBe("ONM feed is incomplete");
 });
 
@@ -186,7 +208,7 @@ it("refuses a listing hiding a prefixed Atom entry", async () => {
       ),
   );
   const run = await ingestOnm();
-  expect(state.rpc).not.toHaveBeenCalled();
+  expectNothingRetiredAndStreakReset();
   expect(run.error).toBe("ONM feed is incomplete");
 });
 
@@ -205,4 +227,63 @@ it("keeps a listed warning live even when its entry fails to parse", async () =>
     _feed_sent: "2026-08-30T15:54:23Z",
   });
   expect(state.rpc.mock.calls[0]![1]._feed_cap_ids).toHaveLength(4);
+});
+
+it.each([
+  ["a non-2xx response", async () => new Response("", { status: 503 })],
+  [
+    "an archive failure",
+    async () => {
+      throw new ArchiveFailure("archive down");
+    },
+  ],
+])("ends the empty streak on %s", async (_label, fetchImpl) => {
+  state.fetch.mockImplementation(fetchImpl);
+  await ingestOnm().catch(() => undefined);
+  expectNothingRetiredAndStreakReset();
+});
+
+it("ends the empty streak when the warnings cannot be stored", async () => {
+  state.upsertError = { message: "denied" };
+  const run = await ingestOnm();
+  expect(run.error).toBe("onm_vigilance upsert failed: denied");
+  expectNothingRetiredAndStreakReset();
+});
+
+it("ends the empty streak and rethrows when wilayas cannot be read", async () => {
+  state.readError = new Error("admin_units down");
+  await expect(ingestOnm()).rejects.toThrow("admin_units down");
+  expectNothingRetiredAndStreakReset();
+});
+
+it.each([
+  ["an empty feed", emptyFeed],
+  ["a feed with warnings", feed],
+])("leaves the streak to the supersession pass on %s", async (_label, body) => {
+  state.fetch.mockImplementation(async () => new Response(body));
+  state.rpc.mockResolvedValue({ data: 0, error: null });
+  const run = await ingestOnm();
+  expect(run.error).toBeUndefined();
+  expect(rpcCalls("reset_onm_empty_series")).toHaveLength(0);
+});
+
+it("logs a failed streak reset without masking the original error", async () => {
+  const log = vi.spyOn(console, "error").mockImplementation(() => undefined);
+  state.fetch.mockImplementation(async () => new Response("", { status: 503 }));
+  state.rpc.mockResolvedValue({ data: null, error: { message: "denied" } });
+  const run = await ingestOnm();
+  expect(run.error).toBe("ONM feed 503");
+  expect(log).toHaveBeenCalledWith("ONM empty series reset failed: denied");
+  log.mockRestore();
+});
+
+it("keeps the original exception when the streak reset itself throws", async () => {
+  const log = vi.spyOn(console, "error").mockImplementation(() => undefined);
+  state.readError = new Error("admin_units down");
+  state.rpc.mockRejectedValue(new TypeError("fetch failed"));
+  await expect(ingestOnm()).rejects.toThrow("admin_units down");
+  expect(log).toHaveBeenCalledWith(
+    "ONM empty series reset failed: fetch failed",
+  );
+  log.mockRestore();
 });

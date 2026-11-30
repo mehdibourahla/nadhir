@@ -5761,6 +5761,7 @@ export type Database = {
         Returns: undefined;
       };
       requeue_expired_source_jobs: { Args: { _now?: string }; Returns: number };
+      reset_onm_empty_series: { Args: never; Returns: undefined };
       resolve_fire: {
         Args: {
           _actor_label?: string | null;
