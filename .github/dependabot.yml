@@ -1,6 +1,7 @@
 version: 2
 updates:
-  - package-ecosystem: npm
+  # bun.lock is only rewritten by the bun ecosystem; npm left it stale and broke --frozen-lockfile
+  - package-ecosystem: bun
     directory: /
     schedule:
       interval: weekly
