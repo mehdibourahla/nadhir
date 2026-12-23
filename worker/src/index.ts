@@ -1,4 +1,5 @@
 import { supabaseAdmin } from "@/integrations/supabase/client.server";
+import { notifyOperatorOnWatchdog } from "@/lib/ingest/operator-alerts.server";
 import { runClaimedSourceJob } from "@/lib/ingest/source-executor.server";
 import { fallbackConfig } from "@/lib/llm/fallback.server";
 import {
@@ -60,6 +61,7 @@ const worker = new EUWorker(
     enqueueDue: (observedAt) =>
       enqueueDueSourceJobs(supabaseAdmin, observedAt, "worker"),
     requeueExpired: (now) => requeueExpiredSourceJobs(supabaseAdmin, now),
+    watchdog: () => notifyOperatorOnWatchdog(),
     renewLease: (input) => renewSourceJobLease(supabaseAdmin, input),
     checkDb: async () => {
       const { error } = await supabaseAdmin

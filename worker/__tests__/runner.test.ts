@@ -100,6 +100,7 @@ describe("EUWorker", () => {
         },
         enqueueDue: vi.fn().mockResolvedValue(2),
         requeueExpired: vi.fn().mockResolvedValue(1),
+        watchdog: vi.fn().mockResolvedValue({ issues: 0, notified: false }),
         renewLease: async ({ jobId }) => {
           renewed.push(jobId);
           return new Date(Date.now() + 60_000).toISOString();
@@ -173,6 +174,7 @@ describe("EUWorker", () => {
         },
         enqueueDue: vi.fn().mockResolvedValue(0),
         requeueExpired: vi.fn().mockResolvedValue(0),
+        watchdog: vi.fn().mockResolvedValue({ issues: 0, notified: false }),
         renewLease: vi.fn().mockResolvedValue("2026-11-24T12:10:00.000Z"),
         logger: () => {},
       },
@@ -224,6 +226,7 @@ describe("EUWorker", () => {
         },
         enqueueDue: vi.fn().mockResolvedValue(0),
         requeueExpired: vi.fn().mockResolvedValue(0),
+        watchdog: vi.fn().mockResolvedValue({ issues: 0, notified: false }),
         renewLease: vi.fn().mockResolvedValue("2026-11-24T12:10:00.000Z"),
         logger: () => {},
       },
@@ -282,6 +285,7 @@ describe("EUWorker", () => {
         },
         enqueueDue: vi.fn().mockResolvedValue(0),
         requeueExpired: vi.fn().mockResolvedValue(0),
+        watchdog: vi.fn().mockResolvedValue({ issues: 0, notified: false }),
         renewLease: vi.fn().mockResolvedValue("2026-11-24T12:10:00.000Z"),
         logger: () => {},
       },
@@ -318,5 +322,39 @@ describe("EUWorker", () => {
     expect(computeLeaseRenewIntervalMs(180)).toBe(30_000);
     expect(computeLeaseRenewIntervalMs(600)).toBe(30_000);
     expect(computeLeaseRenewIntervalMs(3_600)).toBe(30_000);
+  });
+
+  it("runs the watchdog while the scheduler fails, and survives a watchdog failure", async () => {
+    const logged: string[] = [];
+    const watchdog = vi.fn().mockRejectedValue(new Error("telegram down"));
+    const worker = new EUWorker(
+      {
+        workerId: "eu-worker-watchdog",
+        executionTargets: ["worker", "cloudflare"],
+        concurrency: 1,
+        pollIntervalMs: 20,
+        schedulerEnabled: true,
+        schedulerIntervalMs: 1_000,
+        leaseSeconds: 60,
+        jobTimeoutMs: 5_000,
+        drainTimeoutMs: 5_000,
+      },
+      {
+        claim: vi.fn().mockResolvedValue(null),
+        execute: vi.fn(),
+        complete: vi.fn(),
+        enqueueDue: vi.fn().mockRejectedValue(new Error("enqueue down")),
+        requeueExpired: vi.fn().mockResolvedValue(0),
+        watchdog,
+        renewLease: vi.fn(),
+        logger: (_level, message) => logged.push(message),
+      },
+    );
+
+    worker.start();
+    await vi.waitFor(() => expect(logged).toContain("source watchdog failed"));
+    expect(logged).toContain("scheduler tick failed");
+    expect(await worker.stop(2_000)).toEqual({ drained: true, remaining: 0 });
+    expect(watchdog).toHaveBeenCalledOnce();
   });
 });

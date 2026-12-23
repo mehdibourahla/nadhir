@@ -27,6 +27,7 @@ import {
 import { renderUniversalShareCardHtml } from "@/lib/share-card-html";
 import { quantizePngToIndexed } from "@/lib/share-png-quantize.server";
 import {
+  createShareCache,
   handleUniversalShareRequest,
   loadFireModel,
   loadUniversalShareModel,
@@ -1503,5 +1504,26 @@ describe("loadFireModel (ADR-0002 corroboration, multi-cluster ambiguity, mentio
       mock.client,
     );
     expect(model).toBeNull();
+  });
+});
+
+describe("createShareCache", () => {
+  it("serves the same image repeatedly and evicts the oldest past its limit", async () => {
+    const cache = createShareCache(2);
+    const url = (n: number) => new Request(`https://nadhir.app/__share/${n}`);
+    for (const n of [1, 2, 3])
+      await cache.put(
+        url(n),
+        new Response(`image-${n}`, {
+          headers: { "content-type": "image/png" },
+        }),
+      );
+
+    expect(await cache.match(url(1))).toBeUndefined();
+    for (let read = 0; read < 2; read += 1) {
+      const hit = await cache.match(url(3));
+      expect(await hit!.text()).toBe("image-3");
+      expect(hit!.headers.get("content-type")).toBe("image/png");
+    }
   });
 });

@@ -1,6 +1,5 @@
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
-import { fileURLToPath } from "node:url";
 
 import tailwindcss from "@tailwindcss/vite";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
@@ -32,19 +31,7 @@ function maplibreWorkerAsset(): Plugin {
 
 export default defineConfig(({ command, mode }) => ({
   server: { host: "::", port: 8080, strictPort: true },
-  resolve: {
-    dedupe: ["react", "react-dom", "@tanstack/react-router"],
-    // only the Workers runtime has this module; dev gets bindings-free stand-ins
-    alias:
-      command === "serve"
-        ? {
-            "cloudflare:workers": fileURLToPath(
-              new URL("./src/lib/cloudflare-workers.dev.ts", import.meta.url),
-            ),
-          }
-        : {},
-  },
-  build: { rolldownOptions: { external: [/^cloudflare:/] } },
+  resolve: { dedupe: ["react", "react-dom", "@tanstack/react-router"] },
   // maplibre spawns its worker from a sibling file the dep optimizer does not emit,
   // which silently breaks GeoJSON sources (fire layers never render)
   optimizeDeps: { exclude: ["maplibre-gl"] },
@@ -66,39 +53,14 @@ export default defineConfig(({ command, mode }) => ({
     ...(command === "build" && mode !== "native"
       ? [
           nitro({
-            preset: "cloudflare-module",
-            plugins: ["./src/lib/source-scheduler.plugin.server.ts"],
-            cloudflare: {
-              nodeCompat: true,
-              deployConfig: true,
-              wrangler: {
-                name: "nadhir",
-                compatibility_date: "2026-08-31",
-                compatibility_flags: ["global_fetch_strictly_public"],
-                triggers: { crons: ["* * * * *"] },
-                vars: {
-                  NADHIR_APP_URL: "https://nadhir.app",
-                  ...(process.env["GITHUB_SHA"]
-                    ? { NADHIR_CODE_REVISION: process.env["GITHUB_SHA"] }
-                    : {}),
-                },
-                // paid default is 50ms, which React SSR over 1536 communes exceeds
-                limits: { cpu_ms: 30000 },
-                // SSR makes several Supabase round-trips, so run near the database
-                placement: { mode: "smart" },
-                browser: { binding: "BROWSER" },
-                // Durable Object migrations are append-only: v2 deletes the class v1 created
-                migrations: [
-                  { tag: "codex-login-v1", new_sqlite_classes: ["CodexLogin"] },
-                  { tag: "codex-login-v2", deleted_classes: ["CodexLogin"] },
-                ],
-                observability: { enabled: true, head_sampling_rate: 1 },
-                routes: [
-                  { pattern: "nadhir.app", custom_domain: true },
-                  { pattern: "www.nadhir.app", custom_domain: true },
-                ],
-              },
-            },
+            preset: "node-server",
+            // these names never change, so a CDN copy would outlive a release
+            routeRules: Object.fromEntries(
+              ["/sw.js", "/firebase-messaging-sw.js", "/geo/**"].map((path) => [
+                path,
+                { headers: { "cache-control": "no-cache" } },
+              ]),
+            ),
           }),
         ]
       : []),

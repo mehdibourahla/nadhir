@@ -46,7 +46,6 @@ import {
 import { renderUniversalShareCardHtml } from "@/lib/share-card-html";
 import {
   getLocalShareBrowser,
-  isCloudflareWorkersRuntime,
   type CaptureAttempt,
 } from "@/lib/share-cdp.server";
 import { quantizePngToIndexed } from "@/lib/share-png-quantize.server";
@@ -129,41 +128,6 @@ export async function handleShareImage(input: Input, deps: ShareDeps) {
   return new Response(image, { headers });
 }
 
-export async function browserScreenshotter(): Promise<Screenshotter | null> {
-  let binding: unknown;
-  try {
-    binding = (await import("cloudflare:workers")).env["BROWSER"];
-  } catch {
-    return null;
-  }
-  if (!binding) return null;
-  const { default: puppeteer } = await import("@cloudflare/puppeteer");
-  return async (url, format) => {
-    const { width, height, type } = SHARE_FORMATS[format];
-    const browser = await puppeteer.launch(
-      binding as Parameters<typeof puppeteer.launch>[0],
-    );
-    try {
-      const page = await browser.newPage();
-      await page.setViewport({ width, height, deviceScaleFactor: 1 });
-      await page.goto(url, { waitUntil: "networkidle0", timeout: 15_000 });
-      const card = await page.waitForSelector(
-        "[data-card-ready],[data-card-error]",
-        { timeout: 15_000 },
-      );
-      if (await card?.evaluate((el) => el.hasAttribute("data-card-error")))
-        throw new Error("card reported an error");
-      return (await page.screenshot(
-        type === "jpeg"
-          ? { type: "jpeg", quality: 80 }
-          : { type: "png", omitBackground: format === "sticker" },
-      )) as Uint8Array<ArrayBuffer>;
-    } finally {
-      await browser.close();
-    }
-  };
-}
-
 /* ---------- Universal Adaptive Compression & Dual-Driver Renderer ---------- */
 
 const WEBP_STEPS: readonly CaptureAttempt[] = [
@@ -240,82 +204,10 @@ export interface RenderHtmlOptions {
   maxBytes?: number;
 }
 
-async function renderViaCloudflareBrowser(
-  html: string,
-  opts: RenderHtmlOptions,
-): Promise<Uint8Array<ArrayBuffer> | null> {
-  let binding: unknown;
-  try {
-    binding = (await import("cloudflare:workers")).env["BROWSER"];
-  } catch {
-    return null;
-  }
-  if (!binding) return null;
-
-  const { default: puppeteer } = await import("@cloudflare/puppeteer");
-  const spec = UNIVERSAL_SHARE_FORMATS[opts.format];
-  const maxBytes = opts.maxBytes ?? MAX_SHARE_CARD_BYTES;
-  const browser = await puppeteer.launch(
-    binding as Parameters<typeof puppeteer.launch>[0],
-  );
-  try {
-    const page = await browser.newPage();
-    await page.setViewport({
-      width: spec.width,
-      height: spec.height,
-      deviceScaleFactor: 1,
-    });
-    await page.setContent(html, { waitUntil: "load", timeout: 15_000 });
-    await page
-      .evaluate(() =>
-        document.fonts && document.fonts.ready ? document.fonts.ready : true,
-      )
-      .catch(() => {});
-
-    let currentScale = 1;
-    return await applyCompressionLadder(
-      opts.codec,
-      maxBytes,
-      async (attempt) => {
-        if (attempt.scale !== currentScale) {
-          await page.setViewport({
-            width: spec.width,
-            height: spec.height,
-            deviceScaleFactor: attempt.scale,
-          });
-          currentScale = attempt.scale;
-        }
-        const raw = await page.screenshot(
-          attempt.codec === "png"
-            ? { type: "png", omitBackground: spec.omitBackground }
-            : {
-                type: attempt.codec,
-                quality: attempt.quality ?? 78,
-                omitBackground: spec.omitBackground,
-              },
-        );
-        const bytes = raw as Uint8Array;
-        const out = new Uint8Array(new ArrayBuffer(bytes.byteLength));
-        out.set(bytes);
-        return out;
-      },
-    );
-  } finally {
-    await browser.close();
-  }
-}
-
 export async function renderHtmlToShareImage(
   html: string,
   opts: RenderHtmlOptions,
 ): Promise<Uint8Array<ArrayBuffer> | null> {
-  const cfResult = await renderViaCloudflareBrowser(html, opts);
-  if (cfResult) return cfResult;
-
-  if (isCloudflareWorkersRuntime()) {
-    return null;
-  }
-
   const localBrowser = await getLocalShareBrowser();
   if (!localBrowser) return null;
 
@@ -752,11 +644,26 @@ export async function safeEnforceRateLimit(
   }
 }
 
-export function defaultShareCache(): CacheLike | null {
-  if (typeof caches === "undefined") return null;
-  const candidate = (caches as unknown as { default?: Cache }).default;
-  return candidate ?? null;
+const SHARE_CACHE_ENTRIES = 100;
+
+export function createShareCache(maxEntries: number): CacheLike {
+  const entries = new Map<string, Response>();
+  const keyOf = (key: RequestInfo | URL) =>
+    key instanceof Request ? key.url : String(key);
+  return {
+    match: async (key) => entries.get(keyOf(key))?.clone(),
+    put: async (key, response) => {
+      const url = keyOf(key);
+      const body = await response.arrayBuffer();
+      entries.delete(url);
+      entries.set(url, new Response(body, { headers: response.headers }));
+      if (entries.size > maxEntries)
+        entries.delete(entries.keys().next().value!);
+    },
+  };
 }
+
+const shareCache = createShareCache(SHARE_CACHE_ENTRIES);
 
 export async function handleUniversalShareRequest(
   request: Request,
@@ -767,8 +674,7 @@ export async function handleUniversalShareRequest(
   const nowMs = deps?.now ? deps.now() : Date.now();
   const loadModel = deps?.loadModel ?? loadUniversalShareModel;
   const render = deps?.render ?? renderUniversalShareCard;
-  const cache =
-    deps && "cache" in deps ? (deps.cache ?? null) : defaultShareCache();
+  const cache = deps && "cache" in deps ? (deps.cache ?? null) : shareCache;
   const limit = deps?.limit ?? (() => safeEnforceRateLimit(request));
 
   let model: UniversalShareCardModel | null;

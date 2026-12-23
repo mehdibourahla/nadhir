@@ -2,7 +2,7 @@
 
 Stack adaptation: TanStack Start + React + Supabase (Postgres) replaces
 FastAPI/Celery/Redis. Source work runs as isolated Postgres-backed jobs consumed by
-Cloudflare Workers and GitHub Actions.
+an always-on worker and GitHub Actions.
 Geometry stored as lat/lon columns (ADR-001) instead of PostGIS.
 
 ## Live project
@@ -93,15 +93,8 @@ response, current SMTP/FCM receipt validation, then dependency refreshes and sco
 
 ## Operations
 
-- Deployed to Cloudflare Workers as `nadhir` — <https://nadhir.app> and `www`. The
-  `workers.dev` hostname is off: declaring `routes` sets `workers_dev` false.
-  Every push to `main` deploys through the CI `deploy` job (the `production` GitHub
-  environment holds `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`); manual fallback
-  is `bun run build && bunx wrangler deploy`. Requires the Workers **Paid** plan
-  (active): React SSR exceeds the free plan's 10ms CPU budget, so pages 503 there while the
-  JSON API still answers.
-- Supabase cron and Cloudflare cron independently enqueue the same normalized source slots
-  every minute. Cloudflare consumes short jobs; expired leases are recovered in Postgres.
+- Deployed on the self-hosted machine with `web/deploy.sh`; see README, Deployment.
+- The worker enqueues and consumes source slots; expired leases are recovered in Postgres.
 - Daily FWI and EFFIS run on GitHub Actions (`.github/workflows/source-jobs-github.yml`)
   because they are CPU-bound; pg_cron dispatches the workflow per due job through
   `repository_dispatch`. Each consumer drains its contract; obsolete current-only slots are audited as unrecoverable instead of running fresh

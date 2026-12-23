@@ -5,7 +5,7 @@ Standalone Bun/TypeScript ingestion worker that consumes Postgres `source_jobs` 
 1. The 720-runs/day GitHub Actions runner for `ita_facebook` (and scheduled GitHub Actions runs for `ita_website`, `dgpc_telegram`, `local_fwi`, and `effis`).
 2. The single-point-of-failure dependency on `home-m2` by pairing directly with Nadhir's automatic LLM API fallback (`src/lib/llm/fallback.server.ts`).
 
-Cloudflare Workers + R2 remain unchanged for public SSR, API endpoints, share cards, and fast edge-scheduled contracts (`execution_target = 'cloudflare'`).
+It also consumes the contracts whose `execution_target` is still named `cloudflare`: the web server moved off Cloudflare Workers on 2026-12-23 (see `README.md`), and this worker runs the source watchdog every five minutes.
 
 ## Architecture
 

@@ -35,6 +35,7 @@ export type EUWorkerDependencies = {
   ) => Promise<SourceJob>;
   enqueueDue: (observedAt: string) => Promise<number>;
   requeueExpired: (now: string) => Promise<number>;
+  watchdog: () => Promise<{ issues: number; notified: boolean }>;
   renewLease: (input: {
     jobId: string;
     workerId: string;
@@ -52,6 +53,7 @@ export type StopResult = {
   remaining: number;
 };
 
+const WATCHDOG_INTERVAL_MS = 300_000;
 const MAX_ERROR_BACKOFF_MS = 30_000;
 const MAX_DEFAULT_RENEW_INTERVAL_MS = 30_000;
 
@@ -124,6 +126,7 @@ export class EUWorker {
   private stopController: AbortController | null = null;
   private slotPromises: Promise<void>[] = [];
   private schedulerPromise: Promise<void> | null = null;
+  private watchdogPromise: Promise<void> | null = null;
   private readonly inFlightJobs = new Map<string, Promise<void>>();
   private completedJobs = 0;
   private failedJobs = 0;
@@ -154,6 +157,7 @@ export class EUWorker {
 
     if (this.options.schedulerEnabled) {
       this.schedulerPromise = this.runSchedulerLoop(this.stopController.signal);
+      this.watchdogPromise = this.runWatchdogLoop(this.stopController.signal);
     }
 
     this.slotPromises = Array.from(
@@ -206,6 +210,7 @@ export class EUWorker {
 
     const allLoops: Promise<unknown>[] = [...this.slotPromises];
     if (this.schedulerPromise) allLoops.push(this.schedulerPromise);
+    if (this.watchdogPromise) allLoops.push(this.watchdogPromise);
 
     let timedOut = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
@@ -271,6 +276,17 @@ export class EUWorker {
         );
         await interruptibleSleep(backoff, signal);
       }
+    }
+  }
+
+  private async runWatchdogLoop(signal: AbortSignal): Promise<void> {
+    while (!this.stopping && !signal.aborted) {
+      try {
+        this.logger("info", "source watchdog", await this.deps.watchdog());
+      } catch (error) {
+        this.logger("error", "source watchdog failed", { error });
+      }
+      await interruptibleSleep(WATCHDOG_INTERVAL_MS, signal);
     }
   }
 

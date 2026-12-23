@@ -412,6 +412,7 @@ try {
       enqueueDue: (observedAt) =>
         enqueueDueSourceJobs(supabase, observedAt, "worker"),
       requeueExpired: (now) => requeueExpiredSourceJobs(supabase, now),
+      watchdog: async () => ({ issues: 0, notified: false }),
       renewLease: (input) => renewSourceJobLease(supabase, input),
       checkDb: async () => {
         const { error } = await supabase
