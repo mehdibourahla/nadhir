@@ -12,7 +12,7 @@ RUN rm -f .env .env.local && bun run build && grep -rqF "$VITE_SUPABASE_URL" .ou
 
 FROM node:24-bookworm-slim
 RUN apt-get update \
-  && apt-get install -y --no-install-recommends chromium fonts-noto-core tini \
+  && apt-get install -y --no-install-recommends chromium fonts-dejavu-core tini \
   && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 ENV NODE_ENV=production PORT=3000 SHARE_CHROME_BIN=/usr/bin/chromium HOME=/tmp
