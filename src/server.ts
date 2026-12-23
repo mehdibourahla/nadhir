@@ -89,6 +89,16 @@ function withSecurityHeaders(response: Response): Response {
   });
 }
 
+// the tunnel ends TLS, so Node sees http while the visitor is on https
+export function asSeenByVisitor(request: Request): Request {
+  if (
+    request.headers.get("x-forwarded-proto") !== "https" ||
+    !request.url.startsWith("http:")
+  )
+    return request;
+  return new Request(request.url.replace(/^http:/, "https:"), request);
+}
+
 let serverEntryPromise: Promise<ServerEntry> | undefined;
 
 async function getServerEntry(): Promise<ServerEntry> {
@@ -137,7 +147,7 @@ export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const handler = await getServerEntry();
-      const response = await handler.fetch(request, env, ctx);
+      const response = await handler.fetch(asSeenByVisitor(request), env, ctx);
       return withSecurityHeaders(
         await normalizeCatastrophicSsrResponse(response),
       );
