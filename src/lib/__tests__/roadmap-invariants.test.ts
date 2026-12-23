@@ -1658,7 +1658,7 @@ describe("Invariant 10 — Cross-track integration, source contracts, Track 2 de
     expect(missing).toEqual([]);
   });
 
-  it("maintains exact 1:1 parity between all 70 route files under src/routes/ and src/routeTree.gen.ts", () => {
+  it("maintains exact 1:1 parity between all 69 route files under src/routes/ and src/routeTree.gen.ts", () => {
     const routeFiles = walkFiles(
       join(REPO_ROOT, "src/routes"),
       (rel) => /\.(?:ts|tsx)$/.test(rel) && !rel.includes("__tests__"),
@@ -1666,7 +1666,7 @@ describe("Invariant 10 — Cross-track integration, source contracts, Track 2 de
       rel.replace(/^src\/routes\//, "").replace(/\.(?:ts|tsx)$/, ""),
     );
 
-    expect(routeFiles).toHaveLength(70);
+    expect(routeFiles).toHaveLength(69);
 
     const routeTree = readRepoFile("src/routeTree.gen.ts");
     const importedRoutes = new Set<string>();
@@ -1676,7 +1676,7 @@ describe("Invariant 10 — Cross-track integration, source contracts, Track 2 de
       if (match[1]) importedRoutes.add(match[1]);
     }
 
-    expect(importedRoutes.size).toBe(70);
+    expect(importedRoutes.size).toBe(69);
     const missing = routeFiles.filter((r) => !importedRoutes.has(r));
     const stale = [...importedRoutes].filter((r) => !routeFiles.includes(r));
     expect(missing).toEqual([]);

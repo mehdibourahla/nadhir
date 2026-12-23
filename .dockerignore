@@ -1,0 +1,9 @@
+.git
+node_modules
+.output
+dist
+android
+ios
+*.env
+.env*
+.agent

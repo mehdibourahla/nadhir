@@ -44,10 +44,8 @@ yet. CI runs `scripts/test-auth-integration.ts` (signup, sign-in, recovery) agai
 local stack. `scripts/test-account-deletion.ts` needs the app running on
 `http://127.0.0.1:4193` and a local admin, so run it by hand before changing account
 deletion, with `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` and `SUPABASE_SERVICE_ROLE_KEY`
-from `supabase status` and `ACCOUNT_TEST_DATABASE_URL` pointing at its database. Add your own FIRMS/EUMETSAT keys and any string as `NADHIR_CRON_SECRET` to exercise
-isolated source jobs end to end. Supabase and Cloudflare enqueue normalized slots; Workers
-claim one short job at a time, while `local_fwi` and `effis` are claimed by separate GitHub
-Actions consumers.
+from `supabase status` and `ACCOUNT_TEST_DATABASE_URL` pointing at its database. Add your own FIRMS/EUMETSAT keys to
+exercise isolated source jobs end to end with `bun run worker:start`.
 
 Queue, lease, gap, watchdog, and raw-run data are service-role-only. Exact interval replay is
 currently supported for FIRMS (10 days) and FCI (90 days). To replay a supported gap inside its
@@ -64,7 +62,7 @@ unsupported gaps; once a supported gap ages beyond provider retention, it become
 ## Migrations
 
 Write the migration file (see the ledger traps in `GAPS.md` §5), test it against your
-local stack, and open the PR. On merge, CI applies it to the live database **before**
+local stack, and open the PR. An operator applies it to the live database **before**
 deploying the code — so migrations must be additive during the deploy window: new tables
 and new columns with defaults are fine; a rename or drop needs a two-step release
 (add-and-migrate first, remove later). You never need the production database password.
@@ -74,18 +72,17 @@ and new columns with defaults are fine; a rename or drop needs a two-step releas
 - **Ingestion work** (FIRMS, EUMETSAT): register your **own** free keys
   ([FIRMS](https://firms.modaps.eosdis.nasa.gov/api/), [EUMETSAT](https://eoportal.eumetsat.int/)).
   Project keys are never shared.
-- **Deploys and live migrations**: fully automatic — CI applies pending migrations and
-  deploys on every merge to `main` (secrets live in the `production` environment). Only
-  live _seeds_ and ad-hoc database surgery remain operator work.
+- **Deploys, live migrations and live seeds**: operator work on the host (README, Deployment).
+  Merging to `main` changes nothing in production.
 
 ## Access tiers
 
-| Tier        | How                                     | Grants                                                                            |
-| ----------- | --------------------------------------- | --------------------------------------------------------------------------------- |
-| Contributor | Fork + PR                               | Everything above — no access needed                                               |
-| Maintainer  | Repo invite                             | Review and merge; `main` is protected and requires a reviewed PR                  |
-| Deployer    | Merge rights + `production` environment | Merging to `main` deploys via CI; the environment holds the only Cloudflare token |
-| Operator    | Supabase/Cloudflare account roles       | Live database and DNS — deliberately near-singular                                |
+| Tier        | How                                     | Grants                                                           |
+| ----------- | --------------------------------------- | ---------------------------------------------------------------- |
+| Contributor | Fork + PR                               | Everything above — no access needed                              |
+| Maintainer  | Repo invite                             | Review and merge; `main` is protected and requires a reviewed PR |
+| Deployer    | Merge rights + `production` environment | SSH to the host, where `web/deploy.sh` releases a commit         |
+| Operator    | Supabase/Cloudflare account roles       | Live database and DNS — deliberately near-singular               |
 
 ## Ground rules for changes
 

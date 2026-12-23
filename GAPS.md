@@ -578,13 +578,10 @@ Remaining release evidence includes real channel receipt, partial-send/retry beh
 operator failure drills and browser journeys; a green unit suite alone cannot establish these.
 The held-out screening confusion matrix remains a separate workflow (`screening-gate.yml`).
 
-### 4.4 Hosting needs the Workers Paid plan
+### 4.4 One machine carries the site, the database and ingestion
 
-React SSR costs more than the Cloudflare free plan's 10 ms CPU budget. On the free plan roughly
-70% of page loads return 503 `exceededCpu` while the JSON API and static assets keep returning
-200 — that asymmetry is the signature of the CPU limit, not a broken deploy. The paid plan's
-default is 50 ms, which is also too low; the deployed limit is set explicitly to 30 s in
-`vite.config.ts`.
+Since 2026-12-23 the site no longer runs on Cloudflare Workers. If the host is down, everything
+is down, and nothing outside it reports the outage to users.
 
 ### 4.5 Open PR review — 2026-09-08
 

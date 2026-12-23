@@ -26,7 +26,7 @@ Survival Mode is not flood guidance.
 | EUMETSAT MTG FCI                                | connected — fire-radiative-power points from EUMETSAT's public WFS ingest every 10 minutes                     |
 | EFFIS / GWIS                                    | connected — daily danger-class comparison sampled from the EFFIS WMS                                           |
 | Copernicus Sentinel-3 SLSTR                     | ingested through EUMETSAT's public WFS                                                                         |
-| ONM                                            | official weather warnings from its vigilance RSS feed, attributed separately from model forecasts              |
+| ONM                                             | official weather warnings from its vigilance RSS feed, attributed separately from model forecasts              |
 | Protection Civile (DGPC)                        | official incidents from its public Telegram bulletins, preserving source attribution                           |
 
 Geography is 69 wilayas, 1536 communes and 10257 settlements, taken from OpenStreetMap via
@@ -35,8 +35,8 @@ Overpass rather than geoBoundaries or GADM — those have incomplete Algerian AD
 ## Stack
 
 TanStack Start (SSR React) with TypeScript and Tailwind, on Supabase Postgres. Source work
-runs as isolated per-contract jobs from a durable Postgres queue. Cloudflare Workers consumes
-short jobs; GitHub Actions consumes the CPU-heavy daily FWI and EFFIS jobs. Geometry is stored
+runs as isolated per-contract jobs from a durable Postgres queue. An always-on worker
+consumes them; GitHub Actions consumes the Facebook jobs. Geometry is stored
 as plain lat/lon columns instead of PostGIS (ADR-001), so distance work happens in application
 code.
 
@@ -107,9 +107,8 @@ a fresh commune set is therefore rate-limited by the Open-Meteo free tier, which
 `bootstrap:fwi` exists to work around: it retries in passes, and progress is durable because
 each batch is flushed as it completes.
 
-Supabase cron and Cloudflare's minute Cron Trigger independently enqueue the same normalized
-contract slots. A unique contract/slot key makes duplicate triggers harmless. Cloudflare
-dispatches bounded one-job Worker requests; expired leases are recovered in Postgres. An
+The worker enqueues normalized contract slots every minute. A unique contract/slot key makes
+duplicate triggers harmless, and expired leases are recovered in Postgres. An
 independent GitHub Actions watchdog reads the private queue view twice an hour. A watchdog
 failure means the database has evidence of a breached contract—such as a late job, expired lease,
 or missing run—not that it has inferred which process failed. Retries are bounded by each
@@ -129,36 +128,24 @@ server-derived health model used by the UI. The risk endpoint takes `?commune=<c
 
 ## Deployment
 
-Runs on Cloudflare Workers, built by nitro's `cloudflare-module` preset. The worker name is
-set in `vite.config.ts`; nitro regenerates `.output/server/wrangler.json` on every build, so
-edits there are lost.
+The site is a Node server in Docker on the same machine as the self-hosted Supabase
+(`db.nadhir.app`). A Cloudflare Tunnel (free plan) carries `nadhir.app` and `www` to it; no port
+is open to the Internet. On the host:
 
 ```sh
-bun run build
-bunx wrangler deploy
+cd ~/nadhir-worker && web/deploy.sh origin/main
 ```
 
-Live at <https://nadhir.app> (plus `www`). The custom domains are declared as `routes` in
-`vite.config.ts`, so Cloudflare re-attaches them on every deploy and issues the certificate
-itself — there are no DNS records to add.
+The script builds and starts the site and the ingestion worker, and fails if either is not
+healthy. To roll back, run it with the previous commit. Merging to `main` does not deploy, and
+migrations are applied to `db.nadhir.app` by hand before the code that needs them.
 
-Declaring `routes` also flips wrangler's `workers_dev` default to false, so
-`nadhir.mehdibrhl4.workers.dev` now returns 404 (Cloudflare error 1042). That is deliberate:
-scheduled Worker dispatch uses the canonical `NADHIR_APP_URL` configured in `vite.config.ts`.
+`web.env` holds `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` (both also baked into the client),
+`SUPABASE_SERVICE_ROLE_KEY` and the optional keys of `.env.example`; `worker.env` is described in
+`worker/README.md`. Share cards are drawn by the Chromium installed in the image.
 
-**This needs the Workers Paid plan.** React SSR costs more than the free plan's 10ms CPU
-budget, so on the free plan roughly 70% of page loads return 503 `exceededCpu` while the JSON
-API and static assets — which never render React — keep returning 200. That asymmetry is the
-signature of the CPU limit rather than a broken deploy.
-
-`VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` are baked into the client bundle at
-build time. Everything else is a runtime secret set with `wrangler secret put <NAME>`:
-`SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `FIRMS_MAP_KEY`,
-`EUMETSAT_CONSUMER_KEY`, `EUMETSAT_CONSUMER_SECRET`, `NADHIR_CRON_SECRET`.
-
-`NADHIR_CRON_SECRET` authenticates only the private one-job execution route. There are no
-`/api/public/cron/*` execution endpoints. `source_jobs`, `source_job_leases`, `source_gaps`,
-raw runs, and replay controls are service-role-only.
+`source_jobs`, `source_job_leases`, `source_gaps`, raw runs, and replay controls are
+service-role-only.
 
 The daily FWI and EFFIS jobs are CPU-bound, so they run on GitHub Actions
 (`.github/workflows/source-jobs-github.yml`). `private.dispatch_github_source_jobs()` runs from pg_cron every minute and fires a

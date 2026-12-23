@@ -17,13 +17,6 @@ export type CaptureDecision = {
   bytes: Uint8Array<ArrayBuffer>;
 };
 
-export function isCloudflareWorkersRuntime(): boolean {
-  return (
-    typeof globalThis.navigator !== "undefined" &&
-    globalThis.navigator?.userAgent === "Cloudflare-Workers"
-  );
-}
-
 async function discoverChromeBinary(): Promise<string | null> {
   const [{ existsSync, readdirSync }, os, path] = await Promise.all([
     import("node:fs"),
@@ -422,7 +415,6 @@ function registerProcessCleanup(): void {
 }
 
 async function launchLocalBrowser(): Promise<LocalCdpBrowser | null> {
-  if (isCloudflareWorkersRuntime()) return null;
   if (typeof WebSocket !== "function") return null;
 
   const chromeBin = await discoverChromeBinary();
@@ -531,7 +523,6 @@ async function launchLocalBrowser(): Promise<LocalCdpBrowser | null> {
 }
 
 export async function getLocalShareBrowser(): Promise<LocalCdpBrowser | null> {
-  if (isCloudflareWorkersRuntime()) return null;
   if (sharedBrowser && sharedBrowser.isAlive()) {
     return sharedBrowser;
   }

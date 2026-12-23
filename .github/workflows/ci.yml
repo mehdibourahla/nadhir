@@ -30,7 +30,13 @@ jobs:
       # the Android/iOS bundle: a server-only import leaking into the SPA fails here
       - run: cp .env.example .env.local
       - run: bun run build:native
-      - run: grep -rq "kuukthyenirwgdfkltlm" dist/client/assets
+      - run: grep -rqF "https://db.nadhir.app" dist/client/assets
+      - run: bun run build
+      - name: The built server answers
+        run: |
+          set -a; . ./.env.local; set +a
+          PORT=3000 node .output/server/index.mjs &
+          curl --fail --silent --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:3000/privacy | grep -q "<html"
 
   db-tests:
     runs-on: ubuntu-latest
@@ -93,43 +99,3 @@ jobs:
       - run: bun run scripts/test-onm-supersession-concurrency.ts
         env:
           DELIVERY_TEST_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:54322/postgres
-
-  deploy:
-    # Deploys are gated by the "production" environment: its secrets and any
-    # required reviewers live there, so deploy rights are a GitHub permission.
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    needs: [check, db-tests]
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: production
-      url: https://nadhir.app
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-
-      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
-        with:
-          bun-version: 1.3.14
-
-      - run: bun install --frozen-lockfile
-
-      # Schema before code: new code must never meet the old schema. The window
-      # where old code meets new schema requires additive migrations (CONTRIBUTING).
-      - run: bunx supabase@2.116.0 link --project-ref kuukthyenirwgdfkltlm
-        env:
-          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
-      - run: bunx supabase@2.116.0 db push -p "$SUPABASE_DB_PASSWORD"
-        env:
-          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
-          SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
-
-      # VITE_* values bake into the client at build time and CI has no .env.local;
-      # the example ships the real public values, so it IS the build config here.
-      - run: cp .env.example .env.local
-      - run: bun run build
-      # A client built without Supabase config throws on every navigation.
-      - run: grep -q "kuukthyenirwgdfkltlm" .output/public/assets/client-*.js
-      - run: bunx wrangler deploy
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
